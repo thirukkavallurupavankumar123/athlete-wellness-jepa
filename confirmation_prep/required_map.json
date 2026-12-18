@@ -1,0 +1,176 @@
+{
+ "enc16_s0": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/best_checkpoint.pt"
+ ],
+ "ridge16_s0": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz"
+ ],
+ "mlp16_s0_p0": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_0/selected_mlp.pt"
+ ],
+ "mlp16_s0_p1": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_1/selected_mlp.pt"
+ ],
+ "mlp16_s0_p2": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_2/selected_mlp.pt"
+ ],
+ "enc16_s1": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/best_checkpoint.pt"
+ ],
+ "ridge16_s1": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz"
+ ],
+ "mlp16_s1_p0": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_0/selected_mlp.pt"
+ ],
+ "mlp16_s1_p1": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_1/selected_mlp.pt"
+ ],
+ "mlp16_s1_p2": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_2/selected_mlp.pt"
+ ],
+ "enc16_s2": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/best_checkpoint.pt"
+ ],
+ "ridge16_s2": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz"
+ ],
+ "mlp16_s2_p0": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_0/selected_mlp.pt"
+ ],
+ "mlp16_s2_p1": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_1/selected_mlp.pt"
+ ],
+ "mlp16_s2_p2": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_2/selected_mlp.pt"
+ ],
+ "enc64_s0": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/best_checkpoint.pt"
+ ],
+ "ridge64_s0": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz"
+ ],
+ "mlp64_s0_p0": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_0/selected_mlp.pt"
+ ],
+ "mlp64_s0_p1": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_1/selected_mlp.pt"
+ ],
+ "mlp64_s0_p2": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_2/selected_mlp.pt"
+ ],
+ "enc64_s1": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/best_checkpoint.pt"
+ ],
+ "ridge64_s1": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz"
+ ],
+ "mlp64_s1_p0": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_0/selected_mlp.pt"
+ ],
+ "mlp64_s1_p1": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_1/selected_mlp.pt"
+ ],
+ "mlp64_s1_p2": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_2/selected_mlp.pt"
+ ],
+ "enc64_s2": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/best_checkpoint.pt"
+ ],
+ "ridge64_s2": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz"
+ ],
+ "mlp64_s2_p0": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_0/selected_mlp.pt"
+ ],
+ "mlp64_s2_p1": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_1/selected_mlp.pt"
+ ],
+ "mlp64_s2_p2": [
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_2/selected_mlp.pt"
+ ],
+ "input_normalizer": [
+  "analysis/jepa_attention_h7/normalization.json"
+ ],
+ "target_sds": [
+  "analysis/jepa_attention_h7/normalization.json"
+ ],
+ "latent_probe_transforms": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz"
+ ],
+ "ridge_alphas": [
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz"
+ ],
+ "selected_epochs": [
+  "analysis/v1/stage2_capacity/run_002/checkpoint_manifest.json",
+  "analysis/v1/stage2_capacity/run_002/fit_scores.csv"
+ ],
+ "config16": [
+  "synth/configs/v1/stage2_16d_reference.json",
+  "analysis/v1/stage2_capacity/run_002/stage2_16d_reference.json",
+  "synth/configs/v1/stage2_matrix.json"
+ ],
+ "config64": [
+  "synth/configs/v1/stage2_64d_core.json",
+  "analysis/v1/stage2_capacity/run_002/stage2_64d_core.json",
+  "synth/configs/v1/stage2_matrix.json"
+ ],
+ "feature_order": [
+  "synth/synth_v0/calendar_pipeline.py",
+  "synth/synth_v0/supervised_gru.py",
+  "analysis/pipeline_h7/pipeline_contract.json"
+ ],
+ "missingness_rules": [
+  "synth/synth_v0/soccermon.py",
+  "synth/synth_v0/calendar_pipeline.py",
+  "synth/synth_v0/calendar_features.py"
+ ],
+ "window_builder_source": [
+  "synth/synth_v0/calendar_pipeline.py",
+  "synth/run_calendar_baselines.py"
+ ],
+ "metadata_builder_source": [
+  "synth/synth_v0/calendar_pipeline.py"
+ ],
+ "metric_source": [
+  "synth/synth_v0/calendar_metrics.py",
+  "synth/synth_v1/stage1_metrics.py",
+  "synth/synth_v1/stage2/evaluation.py"
+ ],
+ "persistence_source": [
+  "synth/synth_v0/calendar_baselines.py"
+ ],
+ "rolling_mean_source": [
+  "synth/synth_v0/calendar_baselines.py"
+ ],
+ "rolling_mean_fallback_state": [
+  "analysis/baselines_h7/athlete_training_means.csv",
+  "analysis/baselines_h7/verification.json"
+ ],
+ "environment_lock": [
+  "confirmation_prep/env_lock/venv_mlp.json",
+  "confirmation_prep/env_lock/venv_mlp.txt",
+  "confirmation_prep/env_lock/main_codex_runtime.json",
+  "confirmation_prep/env_lock/main_codex_runtime.txt"
+ ],
+ "_notes": {
+  "environment_lock": "Captured read-only in the freeze pass by confirmation_prep/env_capture.py from both interpreters used for Stage-2 work (.venv-mlp and its base codex runtime, whose site-packages .venv-mlp inherits). Discrepancies vs recorded versions: confirmation_prep/env_lock/discrepancies.md.",
+  "input_normalizer": "Ambiguous copies: analysis/jepa_attention_h7/normalization.json (loaded by Stage-2, synth_v1/stage2/data.py:86) and analysis/baselines_h7/normalization.json; byte-identical (sha256 1ed17900...). Mapped to the copy Stage-2 loads.",
+  "target_sds": "No separate file: target SDs are DayStandardizer.wellness_scale = scale[3:] of the input normalizer (synth_v0/calendar_features.py:87-89).",
+  "latent_probe_transforms": "feature_mean/feature_scale fields inside the six FrozenProbe npz files (synth_v1/stage2/probes.py:129-143); MLP checkpoints embed copies (run.py:339).",
+  "ridge_alphas": "alphas field inside the six FrozenProbe npz files (per-variable, 7 values each).",
+  "config16/config64": "Canonical config, the byte-identical run copy, and the shared matrix config; also enforced by synth_v1/stage2/config.py architecture().",
+  "rolling_mean_fallback_state": "Athlete means only. Population mean is NOT a saved artifact; MeanReference.fit recomputes it at run time (calendar_baselines.py:33-38). verification.json included because it records the athlete-means hash at creation.",
+  "window_builder_source": "calendar_pipeline.py:build_window_manifest builds all complete-target windows; run_calendar_baselines.py:85-86 applies the cohort_inclusive selection that defines the development windows."
+ }
+}

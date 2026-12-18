@@ -1,0 +1,672 @@
+{
+ "rows": [
+  {
+   "slot": "enc16_s0",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/best_checkpoint.pt",
+   "sha256": "1e6f4486255491f39f34de5083f4690fc97d5c8eb4c13656d18a1d2894c61f16",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "enc16_s1",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/best_checkpoint.pt",
+   "sha256": "3be9d6a7880f89aa8a02fc9d618741f991c5c3970f327944ec973c6e465612d9",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "enc16_s2",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/best_checkpoint.pt",
+   "sha256": "db7638a583c16fa9d8ed3b67a88d51a48ed5d0a605bfd762af0daddc68b2a130",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "enc64_s0",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/best_checkpoint.pt",
+   "sha256": "6404e5be229714c68714a954feae82a3aa460e56a263c63f1885f171a38f613a",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "enc64_s1",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/best_checkpoint.pt",
+   "sha256": "749fd877d25f235833f8708c4c5fb1e7ba5ab03ccbb29402555dae7ff9bac768",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "enc64_s2",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/best_checkpoint.pt",
+   "sha256": "8c72d8f2aa8a80975518c6cc4695fe8a0ff0abd3c5dd2e3e1b36dfe5fecd10ea",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge16_s0",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz",
+   "sha256": "664f5aa75cf46292fdd58a5cc2d6e9135ab23d4fbc7ad71b2a822f3dba0c5392",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge16_s1",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz",
+   "sha256": "a4ba838bf22e36d2acca271a404f45cbf063e8ccc2b13e31ab89eb402553304c",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge16_s2",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz",
+   "sha256": "666848aacaf0126316f3c42d640f0233526b48841d3a201b04f1d4022a340a54",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge64_s0",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz",
+   "sha256": "864e5203d1a7e64a4fad454aea895de432d28be5716758326001b2106c8062eb",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge64_s1",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz",
+   "sha256": "e5564e69129ffa9beaef2fd09f39596f534d07069360706124817eb8f5a509ed",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge64_s2",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz",
+   "sha256": "50430f6c93621f985e80d6071b7540615c446df74077c115adf1bb44bc8a4f4a",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s0_p0",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_0/selected_mlp.pt",
+   "sha256": "e67b4009be25ae5b9a8c8cec462cdae98c1dd7a697534b517d70a77a6447fd87",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s0_p1",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_1/selected_mlp.pt",
+   "sha256": "553d2bed4dc2b388afd6c32c1f66dfeb9cfad2dc3ba0a18d477f255c5aa9bff6",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s0_p2",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_2/selected_mlp.pt",
+   "sha256": "3d2a63f21f4729bdde3143d4ad47cf4adac9d4803b36d934f8f81e7e0ddb708f",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s1_p0",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_0/selected_mlp.pt",
+   "sha256": "228cfdb9c99a5bed6c3ab79ea9747183658097d61586d8762694d63c2ab7389e",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s1_p1",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_1/selected_mlp.pt",
+   "sha256": "823e547b8ac89488906424a3efbf7bcc321c963adf967a3bfcf393ee94935e27",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s1_p2",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_2/selected_mlp.pt",
+   "sha256": "ee5b87708ee27eb85144d982fafc85aacdd80354116be3be3687da096993349e",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s2_p0",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_0/selected_mlp.pt",
+   "sha256": "59111270b17e15b08816d231370daae6ed5a92e21d4470ba7379fa964d05842e",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s2_p1",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_1/selected_mlp.pt",
+   "sha256": "474fcc704f1dd24b0193296fb0b4b30032801b272e0e1742e4571417ffcc7fff",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp16_s2_p2",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_2/selected_mlp.pt",
+   "sha256": "c8307f1f392b47f0a1a48e62d86b71c9dc914ec4f82ce461f2431a676b2ec63e",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s0_p0",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_0/selected_mlp.pt",
+   "sha256": "3eccc5e4f7eb49fa0e503cfbba5cd6b8b478fec50e1b7700908dc46e5c070457",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s0_p1",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_1/selected_mlp.pt",
+   "sha256": "2dfa6068a1ef31bc397396e314295a44ca4f29e0ddf7b43b02c49f03a870aed2",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s0_p2",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_2/selected_mlp.pt",
+   "sha256": "296de56313296a1e2d7b9e02bfafd43d3fb7fb48ddf4c4cdd0af5d9bbe8854fc",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s1_p0",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_0/selected_mlp.pt",
+   "sha256": "f41553201966a276f7a754d8355c50110dc8921ecc4341caf67a373141e53a23",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s1_p1",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_1/selected_mlp.pt",
+   "sha256": "219dbd1003957c60d66ab06d8392e59fa29f062a212af10e4473b72fdf4ef638",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s1_p2",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_2/selected_mlp.pt",
+   "sha256": "5b5a6916a0af08e6bed76fa79c9d8aa8720289a54b333a1daded43810a79a40c",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s2_p0",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_0/selected_mlp.pt",
+   "sha256": "56ef4550895b8d97e954990e15a3ac9cde45d72dc66e30315506e6aa191046bd",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s2_p1",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_1/selected_mlp.pt",
+   "sha256": "ad5b0af51a0fbe4a24dbfe7faddde0916f5839116cce7ecbdee2f444cf14cd3f",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "mlp64_s2_p2",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_2/selected_mlp.pt",
+   "sha256": "499a56ea88ef5064dc80d1e5f8330364476b189aeab398bd2f0b111a66ef0ac5",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "input_normalizer",
+   "path": "analysis/jepa_attention_h7/normalization.json",
+   "sha256": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.normalization",
+    "stage2_inputs_lock"
+   ]
+  },
+  {
+   "slot": "target_sds",
+   "path": "analysis/jepa_attention_h7/normalization.json",
+   "sha256": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.normalization",
+    "stage2_inputs_lock"
+   ]
+  },
+  {
+   "slot": "latent_probe_transforms",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz",
+   "sha256": "664f5aa75cf46292fdd58a5cc2d6e9135ab23d4fbc7ad71b2a822f3dba0c5392",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "latent_probe_transforms",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz",
+   "sha256": "a4ba838bf22e36d2acca271a404f45cbf063e8ccc2b13e31ab89eb402553304c",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "latent_probe_transforms",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz",
+   "sha256": "666848aacaf0126316f3c42d640f0233526b48841d3a201b04f1d4022a340a54",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "latent_probe_transforms",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz",
+   "sha256": "864e5203d1a7e64a4fad454aea895de432d28be5716758326001b2106c8062eb",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "latent_probe_transforms",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz",
+   "sha256": "e5564e69129ffa9beaef2fd09f39596f534d07069360706124817eb8f5a509ed",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "latent_probe_transforms",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz",
+   "sha256": "50430f6c93621f985e80d6071b7540615c446df74077c115adf1bb44bc8a4f4a",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge_alphas",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz",
+   "sha256": "664f5aa75cf46292fdd58a5cc2d6e9135ab23d4fbc7ad71b2a822f3dba0c5392",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge_alphas",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz",
+   "sha256": "a4ba838bf22e36d2acca271a404f45cbf063e8ccc2b13e31ab89eb402553304c",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge_alphas",
+   "path": "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz",
+   "sha256": "666848aacaf0126316f3c42d640f0233526b48841d3a201b04f1d4022a340a54",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge_alphas",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz",
+   "sha256": "864e5203d1a7e64a4fad454aea895de432d28be5716758326001b2106c8062eb",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge_alphas",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz",
+   "sha256": "e5564e69129ffa9beaef2fd09f39596f534d07069360706124817eb8f5a509ed",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "ridge_alphas",
+   "path": "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz",
+   "sha256": "50430f6c93621f985e80d6071b7540615c446df74077c115adf1bb44bc8a4f4a",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.frozen_artifacts",
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "selected_epochs",
+   "path": "analysis/v1/stage2_capacity/run_002/checkpoint_manifest.json",
+   "sha256": "8c381cdc64ac96586d49f71bee0bafee6dd16963e79191dfbb9c2b8f2167f8c5",
+   "crosscheck": "MATCH",
+   "sources": [
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "selected_epochs",
+   "path": "analysis/v1/stage2_capacity/run_002/fit_scores.csv",
+   "sha256": "3cd5d9230d7ac11083f4b48f3635ca294d227b32f8a51adb211dfe2fd30d497a",
+   "crosscheck": "MATCH",
+   "sources": [
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "config16",
+   "path": "synth/configs/v1/stage2_16d_reference.json",
+   "sha256": "76db936d3b9209a4a3371e928b93db7bb0ceb46053d16e528750f469e6efc37d",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.stage2_sources",
+    "stage2_provenance.sources"
+   ]
+  },
+  {
+   "slot": "config16",
+   "path": "analysis/v1/stage2_capacity/run_002/stage2_16d_reference.json",
+   "sha256": "76db936d3b9209a4a3371e928b93db7bb0ceb46053d16e528750f469e6efc37d",
+   "crosscheck": "MATCH",
+   "sources": [
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "config16",
+   "path": "synth/configs/v1/stage2_matrix.json",
+   "sha256": "6d20e9e310612ef3abb080862b683d282e5d8664af4d1a7e6b52ce9e379f96b5",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.stage2_sources",
+    "stage2_provenance.sources"
+   ]
+  },
+  {
+   "slot": "config64",
+   "path": "synth/configs/v1/stage2_64d_core.json",
+   "sha256": "9b50fb9447ccac9b95e0ace04d3ac60bea1a196b24cfc1792b28bdfbe594c6bf",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.stage2_sources",
+    "stage2_provenance.sources"
+   ]
+  },
+  {
+   "slot": "config64",
+   "path": "analysis/v1/stage2_capacity/run_002/stage2_64d_core.json",
+   "sha256": "9b50fb9447ccac9b95e0ace04d3ac60bea1a196b24cfc1792b28bdfbe594c6bf",
+   "crosscheck": "MATCH",
+   "sources": [
+    "stage2_artifact_hashes.json"
+   ]
+  },
+  {
+   "slot": "config64",
+   "path": "synth/configs/v1/stage2_matrix.json",
+   "sha256": "6d20e9e310612ef3abb080862b683d282e5d8664af4d1a7e6b52ce9e379f96b5",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.stage2_sources",
+    "stage2_provenance.sources"
+   ]
+  },
+  {
+   "slot": "feature_order",
+   "path": "synth/synth_v0/calendar_pipeline.py",
+   "sha256": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "feature_order",
+   "path": "synth/synth_v0/supervised_gru.py",
+   "sha256": "effff2221bb5f7ae9f7efdcd39e3707c52426d255116e3763bd88d71669e4213",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "feature_order",
+   "path": "analysis/pipeline_h7/pipeline_contract.json",
+   "sha256": "08bfad15a2e8b05d00c14d9042b77f02c223c15672e73f4c9f956345b3e16e5e",
+   "crosscheck": "NO PRIOR RECORD",
+   "sources": []
+  },
+  {
+   "slot": "missingness_rules",
+   "path": "synth/synth_v0/soccermon.py",
+   "sha256": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "missingness_rules",
+   "path": "synth/synth_v0/calendar_pipeline.py",
+   "sha256": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "missingness_rules",
+   "path": "synth/synth_v0/calendar_features.py",
+   "sha256": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "window_builder_source",
+   "path": "synth/synth_v0/calendar_pipeline.py",
+   "sha256": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "window_builder_source",
+   "path": "synth/run_calendar_baselines.py",
+   "sha256": "d54c741a7ba785b57f4ebf372fd3b8cfe75fe728b99f6a0fb2e703c0bd430284",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code"
+   ]
+  },
+  {
+   "slot": "metadata_builder_source",
+   "path": "synth/synth_v0/calendar_pipeline.py",
+   "sha256": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "metric_source",
+   "path": "synth/synth_v0/calendar_metrics.py",
+   "sha256": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "metric_source",
+   "path": "synth/synth_v1/stage1_metrics.py",
+   "sha256": "16506edc320c39df64c9457d66aebd492613bbb34dd7763032e4d44304c5bea0",
+   "crosscheck": "NO PRIOR RECORD",
+   "sources": []
+  },
+  {
+   "slot": "metric_source",
+   "path": "synth/synth_v1/stage2/evaluation.py",
+   "sha256": "5914a87529aadcda25e5fec231dca48770a36dbc69b490426d776fa2b28d0c3e",
+   "crosscheck": "MATCH",
+   "sources": [
+    "readiness_audit.stage2_sources",
+    "stage2_provenance.sources"
+   ]
+  },
+  {
+   "slot": "persistence_source",
+   "path": "synth/synth_v0/calendar_baselines.py",
+   "sha256": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "rolling_mean_source",
+   "path": "synth/synth_v0/calendar_baselines.py",
+   "sha256": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification.code",
+    "readiness_audit.legacy_sources"
+   ]
+  },
+  {
+   "slot": "rolling_mean_fallback_state",
+   "path": "analysis/baselines_h7/athlete_training_means.csv",
+   "sha256": "b4a54ae1c63ce1c463c5babadeb6aa51e938fa3748de66416195642cf38d73d5",
+   "crosscheck": "MATCH",
+   "sources": [
+    "baselines_h7.verification",
+    "readiness_audit.rolling_mean_fallback"
+   ]
+  },
+  {
+   "slot": "rolling_mean_fallback_state",
+   "path": "analysis/baselines_h7/verification.json",
+   "sha256": "1db11fac8ea5319a459f28a61081abec128353e448bb0b3c753ccf9a7442f166",
+   "crosscheck": "MATCH",
+   "sources": [
+    "stage2_inputs_lock"
+   ]
+  }
+ ],
+ "mismatches": []
+}

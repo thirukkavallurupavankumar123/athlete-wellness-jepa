@@ -1,0 +1,99 @@
+{
+  "version": "jepa-attention-h7-v1",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "both",
+    "wellness_only"
+  ],
+  "config": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 6,
+    "evaluation_every": 5
+  },
+  "history_days": 7,
+  "width": 16,
+  "attention_heads": 2,
+  "unchanged_backbone": "SupervisedFusion attention registry/fusion/metadata/GRU; only supervised head removed",
+  "predictor": "Linear(16,16),GELU,LayerNorm16,Dropout0.1,Linear(16,16)",
+  "target": "EMA copy of online Wellness Encoder14->16->16; complete future14 contract",
+  "ema_momentum": 0.99,
+  "ema_timing": "after every optimizer step",
+  "ema_buffers": "copy named buffers exactly; current encoder has none",
+  "target_stop_gradient": true,
+  "target_optimizer_excluded": true,
+  "target_always_eval": true,
+  "loss": "inverse-athlete weighted mean cosine alignment + unweighted normalized prediction variance + unweighted online future-wellness variance",
+  "loss_coefficients": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "variance_gamma": 0.125,
+  "variance_epsilon": 0.0001,
+  "variance_correction": 0,
+  "future_regularizer": "training future observations only; never forecasting context; target branch always stop-gradient",
+  "selection": "every5 epochs; predicted-future latent ridge probe primary validation MAE; patience6 evaluations; restore best",
+  "probe_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "probe_fit": "train-only latent weighted mean/SD, mean-one inverse-athlete ridge with unpenalized intercept; per-variable alpha selected on validation",
+  "probe_latent_scale_floor": 1e-06,
+  "primary_probe": "prediction",
+  "secondary_probes": [
+    "context",
+    "prediction_train_mean_demeaned"
+  ],
+  "demeaning": "separate residual-target probe fitted against existing train-calendar athlete means; population fallback for new IDs; add offsets for level reporting",
+  "constant_effective_rank": 0,
+  "effective_rank_definition": "exp entropy of centered normalized covariance eigenvalue masses; trace<=1e-12 yields0",
+  "strict_wellness_only": "same existing feature/mask/metadata neutralization and training-token exclusion; target keys identical",
+  "train_windows": 11775,
+  "validation_windows": 2607,
+  "normalization_sha256": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+  "test_model_data_loaded": false,
+  "test_evaluation_performed": false,
+  "normalizer_refitted": false,
+  "device": "cpu",
+  "torch_threads": 1,
+  "deterministic_algorithms": true,
+  "data_fingerprint": "28abadcbdcb40ec35fa30fdd047c9f19aba6232d87897bc29c8d203747825fa9",
+  "runtime": {
+    "python": "3.12.14",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  },
+  "uncertainty": "1000 paired whole-athlete draws seed1729; average individual-seed errors, not ensemble; conditional on checkpoint/alpha selection",
+  "code_sha256": {
+    "run_jepa_attention.py": "a752aec977df3c29a7709f8e7078ed653319736335890c78b84067111158b700",
+    "run_supervised_attention.py": "00a6f1079d256870dc8e58e613678011232648f141a39f2475a70909c9fd9e94",
+    "run_supervised_mlp.py": "06786f5b140878980a0066d74475707a796c86cdd5d8d491c0bc7e5de2327805",
+    "tests/test_jepa_attention.py": "1ac98e873278200374abe2c88b7976f80b23d7f4beca89342e11eb1c41e1999b",
+    "tools/verify_jepa_artifacts.py": "deff7ccfebde1047ae600e567b259c22f514f183a72f6c16e589d8cf8e9ccea0",
+    "synth_v0/jepa_attention.py": "224afd27e842b46adf22ab2dedfa397d60c36800eb9cae97e9a8aa60b7788b0f",
+    "synth_v0/jepa_probes.py": "048e34705aa282b30d0e7fa771e88901bf046fe0eed0563c46a3718fd620c4d2",
+    "synth_v0/jepa_training.py": "89d22da1c5a2aaaf5058c475ebff4e6c6d2152c56b7934f03a0a3a30c17cbada",
+    "synth_v0/supervised_attention.py": "66de2625d2a03597c9d115eb549df88ca48fab11f1991077a30aa9eabeed7029",
+    "synth_v0/supervised_gru.py": "effff2221bb5f7ae9f7efdcd39e3707c52426d255116e3763bd88d71669e4213",
+    "synth_v0/supervised_mlp.py": "85e3e7c9ced15e6acf989cf2b4e33bce830ef5fbc3fa3c10047882339112840c",
+    "synth_v0/mlp_data.py": "de14756ffb81dd584ef4a2629f6bb5a1bec5cadc9cda49354bfa164f5cac4525",
+    "synth_v0/calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+    "synth_v0/calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+    "synth_v0/calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+    "synth_v0/calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+    "synth_v0/soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699"
+  }
+}

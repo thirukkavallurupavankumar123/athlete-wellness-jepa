@@ -1,0 +1,7 @@
+variant,seed,best_epoch,epochs_run,evaluations_run,stop_reason,validation_primary_MAE,checkpoint_reload_exact,representations_reload_exact,target_gradients_remained_none,optimizer_steps_run,selected_optimizer_steps
+both,0,65,95,19,validation_probe_patience,0.5897134400157016,True,True,True,8740,5980
+both,1,95,100,20,maximum_epochs,0.5948560893422794,True,True,True,9200,8740
+both,2,80,100,20,maximum_epochs,0.5853048715029122,True,True,True,9200,7360
+wellness_only,0,65,95,19,validation_probe_patience,0.6017012366510229,True,True,True,8740,5980
+wellness_only,1,90,100,20,maximum_epochs,0.6026027988257486,True,True,True,9200,8280
+wellness_only,2,50,80,16,validation_probe_patience,0.5920832209252412,True,True,True,7360,4600

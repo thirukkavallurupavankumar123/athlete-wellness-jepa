@@ -1,0 +1,27 @@
+{
+  "dimensions": [
+    16,
+    64
+  ],
+  "variants": [
+    "both",
+    "wellness_only"
+  ],
+  "encoder_seeds": [
+    0,
+    1,
+    2
+  ],
+  "probe_seeds": [
+    0,
+    1,
+    2
+  ],
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 1729,
+  "promotion_absolute_margin": 0.01,
+  "max_variable_deterioration": 0.05,
+  "primary_variant": "both",
+  "primary_probe": "ridge",
+  "development_only": true
+}

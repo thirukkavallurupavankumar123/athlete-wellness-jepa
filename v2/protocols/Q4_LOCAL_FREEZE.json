@@ -1,0 +1,18 @@
+{
+ "protocol": "v2/protocols/Q4_LOCAL.md",
+ "protocol_sha256": "c4503b0421fe845dc01d801ae30b46dd7bd34ded627dead5335c1dd69191e1dd",
+ "code_sha256": {
+  "v2/q4_local/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "v2/q4_local/run_q4.py": "9cf015ca0b654dfc96c6f49e1189ffb007ac4bf411ee86cb4f250fb7d233210b",
+  "v2/stage_t/run_t.py": "0d40e8bc5754b7e3617a880cbd054ed82c33dcf2a976854e29297ec20d70e492",
+  "v2/stage_t/stats.py": "1d70e0b7d8066aab5725c51ee9ecfc97d8a91e27eb8fffd9571bee3a4aff774e",
+  "v2/stage_dc/run_dc.py": "5ab6fba4d7958339193bb4fb51b93e07b1f69d053cf79fb476a1ee75dad16a98",
+  "v2/stage_ri/run_ri.py": "7a5eb22ea5c2d7bd1c18ea998127ddfaae7d3b667cedc42bfad076c533aec3a3"
+ },
+ "final_code_pin": "v2/protocols/FINAL.md \u00a77 (checked at run time)",
+ "calendar": {
+  "path": "analysis/pipeline_h7/athlete_days.csv",
+  "sha256": "9ea3cd718daa100589228e7b8276cd92f42c66fd3d648383df5df9dbfc61b6f2"
+ },
+ "note": "Q4_LOCAL runs once, on the local machine only. Command: python -B -m v2.q4_local.run_q4 --run-q4-local"
+}

@@ -1,0 +1,306 @@
+{
+ "reference": "stage-T T-14 fit caches (v2/_work/t), all 4 quarters x 3 seeds",
+ "fits": {
+  "2020-Q4 s0": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2020-Q4 s1": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2020-Q4 s2": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q1 s0": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q1 s1": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q1 s2": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q2 s0": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q2 s1": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q2 s2": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q3 s0": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q3 s1": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  },
+  "2021-Q3 s2": {
+   "rebuilt_predictions_identical": true,
+   "rebuilt_max_abs_diff": 0.0,
+   "rebuilt_fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "D0_on_latents_identical": true,
+   "D0_on_latents_max_abs_diff": 0.0,
+   "D0_selection_identical": {
+    "stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true
+   },
+   "passed": true
+  }
+ },
+ "passed": true
+}

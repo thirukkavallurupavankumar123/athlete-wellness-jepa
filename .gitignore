@@ -1,0 +1,18 @@
+# cloud-dev branch
+__pycache__/
+*.pyc
+.venv/
+# Never add: the full (unfiltered) SoccerMon export, raw GPS/sensor archives, environment trees, test-period material.
+/data/
+/analysis/final_test_h7/
+/analysis/LOCKED_FINAL_TEST_H7.json
+/retro_prep/runs/
+# Athlete-level outputs of past runs (not needed to reproduce anything here).
+/diagnostics/athlete_level/
+/experiments/*/athlete_level/
+.venv-v2/
+# Q4_LOCAL cloud run (DECISIONS 23): raw data, full calendar and unpacked archive never committed.
+data/
+analysis/pipeline_h7/
+*.zip
+q4_raw_unpacked/

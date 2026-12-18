@@ -1,0 +1,56 @@
+{
+ "freeze_version": "retro-v1.1",
+ "frozen_utc": "2026-10-14T08:30:59.339655+00:00",
+ "status": "RETRO_PROTOCOL_v1.1 locked (amendment 1). Phase 2 authorized, not yet run at freeze time. Previously exposed test period; never confirmation.",
+ "builds_on": {
+  "retro_prep/RETRO_FREEZE_v1.json": "9e44edc315e7687f6780006dc3f240148771ec56bda6db5de27dd0c8fbc57701",
+  "retro_prep/RETRO_PROTOCOL_v1.md": "27df761f09d210d52a1fa4d08bfe6dcfdae68c375ba66957b25240a085ff34dc"
+ },
+ "amendments": [
+  {
+   "section": 8,
+   "change": "'Favours 64D, uncertain' prints the 'did not clearly reproduce' sentence; 'did not reproduce' kept only for 'Favours comparator, uncertain' and 'Retrospective advantage for comparator'",
+   "reason": "wording precision; no results exist"
+  },
+  {
+   "section": 9,
+   "change": "2a also re-scores the Stage-2 16D + Ridge fits from run_002 paths; per-seed vs saved jepa_both and seed mean vs 0.615212 within 1e-6",
+   "reason": "required by the Phase-2 authorization message; known (previously exposed) model; no results exist"
+  }
+ ],
+ "sha256": {
+  "retro_prep/RETRO_PROTOCOL_v1.1.md": "f53d01d3758fb15746b5ac1eea3cdfd17e4fd575e77718c086377991fe02f40a",
+  "retro_prep/preflight_manifest.json": "c711d5ac4b2a6b1ed408aa3d132e9170cc2a39beadb8671954a0b10f1573319b",
+  "retro_prep/smoke/dev_validation_001/smoke.json": "76517768fde2970a8d8c26a432c8f12877ee2187ffd5ee4117984efd50c590b2",
+  "retro_prep/retro_tests_v1.1.log": "199feebf1fc83a83d3664446882a840abd7ddcff7344dd26596da1cc04ad17db"
+ },
+ "inclusion_table": {
+  "canonical_json_sha256": "366e715a2075156575595eece7bb162b7cf1b4e7f99bd9e12848e0c415ac965e",
+  "unchanged_from_v1": true
+ },
+ "code_sha256": {
+  "retro/__init__.py": "d7febcbf499c52ae9e7b4c0239c12df885a32d9454f715cbfc663e01234ee212",
+  "retro/analysis.py": "fa19ad3de2ab763f1555ddf023f3c59d649b76ba8615397a102754bc78865bea",
+  "retro/labels.py": "0be38ea6df36184e190a7639510f21eb864b4bd1cb861af36148bb84f35cbd84",
+  "retro/preflight.py": "9b9e7dfe62258e1555b62940fdbe62b15cc9549b66810cb40a5d728441ab2e28",
+  "retro/report.py": "1f56c08d0220d129cd4e2fb55e53a2223599b4069cd526e851f9d4a410324116",
+  "retro/run_historical_test.py": "cc525641c6d90a47cbb8326c3b04faf699edcf9874c70dd03251e31410e4a4ec",
+  "retro/smoke_dev.py": "0274b8042e9114eab748608d6381062186dffd218f83d57432641a84eca2c976",
+  "retro/snapshot.py": "9b262083ede54c4454e14bb425a3a870dcb4baf822ef23c85799099328383688",
+  "retro/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "retro/tests/test_analysis_report.py": "37e9ef4dd3d33dbb0054a79156730142eaa86c586414a20e902dd4d3f8d086fc",
+  "retro/tests/test_gate.py": "ebaf06181f9a1e28593e973b107911f96a713a15ba5a6c3211ec501ef8c57f40",
+  "retro/tests/test_labels.py": "e29690a8f6c5c219dbbdb183a000d478dfb507a7634e66ff42596f68b1cc8210"
+ },
+ "code_files_changed_since_v1": [
+  "retro/analysis.py",
+  "retro/labels.py",
+  "retro/report.py",
+  "retro/run_historical_test.py",
+  "retro/tests/test_analysis_report.py",
+  "retro/tests/test_gate.py",
+  "retro/tests/test_labels.py"
+ ],
+ "phase2_entry": "retro/run_historical_test.py --run-historical-test --first-target 2021-10-08 --last-target 2021-12-31",
+ "registration": "not registered (no OSF link supplied in the Phase-2 authorization)"
+}

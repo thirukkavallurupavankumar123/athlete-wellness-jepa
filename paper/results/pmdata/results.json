@@ -1,0 +1,4016 @@
+{
+ "protocol": {
+  "protocol_commit": "a7b24eed326ed5a3219d869b395ff1d21ebdc2fd",
+  "protocol_sha256": "71b81fd7b96534aeddc81b57bf5ce56d47b0bce40c3aca39c8affb7b5849ca86",
+  "code_sha256": {
+   "paper/pmdata/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/pmdata/calendar.py": "7fad52719749d13a77592cc54602c08442ca50c5b792a525dd30db65af575490",
+   "paper/pmdata/folds.py": "f9f3ee2c6c1a1fe304d12063c251eda1c754a88e69c09b71ba9bb68e909597aa",
+   "paper/pmdata/model_m1.py": "7f9b0e3b1b5eac78395aafdec6ae350d40f78918a250607df8c0edee7c729389",
+   "paper/pmdata/score.py": "38fd2d2b012517f517cce13e7bd9a7bacbd6dde5a27c17531e01fca5d239d84f",
+   "paper/pmdata/run_pmdata.py": "39d0d36920efe6a4b118c7731f3174c1637eaecb068116fc170525624ac3dc9e",
+   "paper/pmdata/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/pmdata/tests/conftest.py": "fffb19acf24e3a5dc92c3314056c7220461ad38d8aa7b1bf0775078a6c39a50d",
+   "paper/pmdata/tests/test_pmdata_checks.py": "24b590ddbee84ea9f8f9f70073be585ab62027f4307fb431dd814f9f9fd63742"
+  }
+ },
+ "results": {
+  "A-R1": {
+   "participants": 16,
+   "eval_targets": 995,
+   "folds": {
+    "A-Feb": {
+     "participants": 16,
+     "participants_ge10": 16,
+     "reported": true
+    },
+    "A-Jan": {
+     "participants": 16,
+     "participants_ge10": 16,
+     "reported": true
+    },
+    "A-Mar": {
+     "participants": 15,
+     "participants_ge10": 11,
+     "reported": true
+    }
+   },
+   "scores": {
+    "M0": {
+     "pooled": {
+      "primary": {
+       "per_seed": [
+        0.5335135937800227,
+        0.5366140865215078,
+        0.5321178656236405
+       ],
+       "mean": 0.5340818486417237
+      },
+      "secondary": {
+       "per_seed": [
+        0.772226382291623,
+        0.769297624879215,
+        0.7754450625112992
+       ],
+       "mean": 0.7723230232273791
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": [
+        0.5473989585561425,
+        0.5588731965411684,
+        0.5494659662967577
+       ],
+       "mean": 0.5519127071313562
+      },
+      "secondary": {
+       "per_seed": [
+        0.7743606825674465,
+        0.7733870022646498,
+        0.7752874178142066
+       ],
+       "mean": 0.7743450342154343
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": [
+        0.5463500130063119,
+        0.5437215023081037,
+        0.5410017920924552
+       ],
+       "mean": 0.5436911024689569
+      },
+      "secondary": {
+       "per_seed": [
+        0.7609730517783447,
+        0.7567151133509042,
+        0.7640058845888038
+       ],
+       "mean": 0.7605646832393509
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": [
+        0.5123057633040171,
+        0.5101385106844573,
+        0.5090270085657932
+       ],
+       "mean": 0.5104904275180892
+      },
+      "secondary": {
+       "per_seed": [
+        0.7376760139933322,
+        0.7269461924296311,
+        0.7356355376415408
+       ],
+       "mean": 0.7334192480215013
+      }
+     }
+    },
+    "M1": {
+     "pooled": {
+      "primary": {
+       "per_seed": [
+        0.5284474867945318,
+        0.5322117325515713,
+        0.536912706035223
+       ],
+       "mean": 0.5325239751271087
+      },
+      "secondary": {
+       "per_seed": [
+        0.7702594417222774,
+        0.7676891701921753,
+        0.7763683714469691
+       ],
+       "mean": 0.7714389944538073
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": [
+        0.5371022875244792,
+        0.548458522894073,
+        0.5487710980573363
+       ],
+       "mean": 0.5447773028252962
+      },
+      "secondary": {
+       "per_seed": [
+        0.7721908493490537,
+        0.7691242564007783,
+        0.7761729375835229
+       ],
+       "mean": 0.7724960144444516
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": [
+        0.5442617763400347,
+        0.5422869097350603,
+        0.5491141556470548
+       ],
+       "mean": 0.5452209472407166
+      },
+      "secondary": {
+       "per_seed": [
+        0.759860361212984,
+        0.7560155929233383,
+        0.7632210610486454
+       ],
+       "mean": 0.7596990050616559
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": [
+        0.5095043268067634,
+        0.5161090569199548,
+        0.5276674409365864
+       ],
+       "mean": 0.5177602748877682
+      },
+      "secondary": {
+       "per_seed": [
+        0.7345601614997832,
+        0.7344101051739668,
+        0.7401005172695344
+       ],
+       "mean": 0.7363569279810948
+      }
+     }
+    },
+    "median": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5577928446840388
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8434594056383012
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5808629788849129
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.848516644249435
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5522938107294202
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8166140735523176
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5625458130284458
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7991077889415529
+      }
+     }
+    },
+    "mean": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.551837325690475
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8000970825650582
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.578463514711191
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8061949403557962
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5485787684274379
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7747633879273216
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5469495471467791
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7660261715501783
+      }
+     }
+    },
+    "persistence": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6304619282821933
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9682474432951318
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6686139432739815
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9923011426997115
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6225353085703754
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9305505051882389
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6106878996720795
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8953274192174874
+      }
+     }
+    }
+   },
+   "contrasts": {
+    "C1 M1 - M0 [primary]": {
+     "pooled": {
+      "delta": -0.0015578735146149457,
+      "ci": [
+       -0.005328227255270776,
+       0.0016747646858719938
+      ],
+      "participants": 16,
+      "favour_first": 9,
+      "favour_second": 7,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.4018096923828125,
+      "p_second": 0.7727508544921875
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.007135404306060121,
+       "ci": [
+        -0.01414004225454878,
+        0.0005299671022725792
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": 0.0015298447717596855,
+       "ci": [
+        -0.0021127215474652378,
+        0.004167347991392167
+       ],
+       "participants": 16,
+       "favour_first": 3,
+       "favour_second": 11,
+       "ties": 2,
+       "n_untied": 14,
+       "sign_critical": 11,
+       "p_first": 0.9935302734375,
+       "p_second": 0.0286865234375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": 0.007269847369679004,
+       "ci": [
+        0.00021758750812808465,
+        0.014795914162270012
+       ],
+       "participants": 15,
+       "favour_first": 5,
+       "favour_second": 10,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.940765380859375,
+       "p_second": 0.15087890625,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.005066106985490926,
+      -0.00440235396993649,
+      0.004794840411582513
+     ],
+     "label": "inconclusive",
+     "criteria": {}
+    },
+    "C1 M1 - M0 [secondary]": {
+     "pooled": {
+      "delta": -0.0008840287735718752,
+      "ci": [
+       -0.0041024901628889995,
+       0.0015581355909798644
+      ],
+      "participants": 16,
+      "favour_first": 7,
+      "favour_second": 9,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.7727508544921875,
+      "p_second": 0.4018096923828125
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.0018490197709827294,
+       "ci": [
+        -0.006829707229480649,
+        0.0040181634237036485
+       ],
+       "participants": 16,
+       "favour_first": 10,
+       "favour_second": 6,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.2272491455078125,
+       "p_second": 0.8949432373046875,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.0008656781776950409,
+       "ci": [
+        -0.0063456208943361335,
+        0.003737189465960935
+       ],
+       "participants": 16,
+       "favour_first": 7,
+       "favour_second": 9,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.7727508544921875,
+       "p_second": 0.4018096923828125,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": 0.002937679959593494,
+       "ci": [
+        -0.0040926229894708895,
+        0.010326764716197085
+       ],
+       "participants": 15,
+       "favour_first": 6,
+       "favour_second": 9,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.84912109375,
+       "p_second": 0.303619384765625,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.0019669405693455433,
+      -0.0016084546870397398,
+      0.000923308935669942
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "C2 M0 - median [primary]": {
+     "pooled": {
+      "delta": -0.023710996042315108,
+      "ci": [
+       -0.03559057690069721,
+       -0.012346940511335185
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.0289502717535566,
+       "ci": [
+        -0.051546503508295385,
+        -0.007538647596333832
+       ],
+       "participants": 16,
+       "favour_first": 10,
+       "favour_second": 6,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.2272491455078125,
+       "p_second": 0.8949432373046875,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.008602708260463332,
+       "ci": [
+        -0.02551685631678066,
+        0.017272297194481524
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.05205538551035669,
+       "ci": [
+        -0.08590442116616843,
+        -0.02137556013252077
+       ],
+       "participants": 15,
+       "favour_first": 12,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.017578125,
+       "p_second": 0.996307373046875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.02427925090401606,
+      -0.02117875816253101,
+      -0.025674979060398284
+     ],
+     "label": "robust: first better",
+     "criteria": {
+      "ci_excludes_0": true,
+      "folds_agree": 3,
+      "folds": 3,
+      "sign_count": 15,
+      "sign_critical": 12
+     }
+    },
+    "C2 M0 - median [secondary]": {
+     "pooled": {
+      "delta": -0.07113638241092214,
+      "ci": [
+       -0.0898804901304197,
+       -0.05179296959623977
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.07417161003400069,
+       "ci": [
+        -0.09787720640636709,
+        -0.04858410582407857
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.05604939031296666,
+       "ci": [
+        -0.08038728469972321,
+        -0.03206208210771403
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.06568854092005143,
+       "ci": [
+        -0.09513168156188558,
+        -0.03752571830356093
+       ],
+       "participants": 15,
+       "favour_first": 12,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.017578125,
+       "p_second": 0.996307373046875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.07123302334667825,
+      -0.0741617807590862,
+      -0.06801434312700205
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "C3 M1 - median [primary]": {
+     "pooled": {
+      "delta": -0.025268869556930057,
+      "ci": [
+       -0.036369577196470555,
+       -0.015479186375825122
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.036085676059616725,
+       "ci": [
+        -0.06059946111952469,
+        -0.013184801617976319
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.007072863488703646,
+       "ci": [
+        -0.022550322068516246,
+        0.016192639481235272
+       ],
+       "participants": 16,
+       "favour_first": 13,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0106353759765625,
+       "p_second": 0.9979095458984375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.044785538140677685,
+       "ci": [
+        -0.07415632332724446,
+        -0.017417533392414333
+       ],
+       "participants": 15,
+       "favour_first": 10,
+       "favour_second": 5,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.15087890625,
+       "p_second": 0.940765380859375,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.029345357889506984,
+      -0.0255811121324675,
+      -0.02088013864881577
+     ],
+     "label": "robust: first better",
+     "criteria": {
+      "ci_excludes_0": true,
+      "folds_agree": 3,
+      "folds": 3,
+      "sign_count": 16,
+      "sign_critical": 12
+     }
+    },
+    "C3 M1 - median [secondary]": {
+     "pooled": {
+      "delta": -0.07202041118449402,
+      "ci": [
+       -0.09076921636086166,
+       -0.05190165402444005
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.07602062980498342,
+       "ci": [
+        -0.10090777857104581,
+        -0.04853191623999049
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.05691506849066169,
+       "ci": [
+        -0.08014707541827033,
+        -0.03520042828147635
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.06275086096045794,
+       "ci": [
+        -0.09031023258038406,
+        -0.03394704212217679
+       ],
+       "participants": 15,
+       "favour_first": 12,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.017578125,
+       "p_second": 0.996307373046875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.07319996391602379,
+      -0.07577023544612593,
+      -0.06709103419133211
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D1 M0 - mean [primary]": {
+     "pooled": {
+      "delta": -0.01775547704875125,
+      "ci": [
+       -0.03655038394593236,
+       -0.0005199460316014003
+      ],
+      "participants": 16,
+      "favour_first": 13,
+      "favour_second": 3,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0106353759765625,
+      "p_second": 0.9979095458984375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.026550807579834718,
+       "ci": [
+        -0.051410800474291744,
+        -0.003128464233215918
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.004887665958481031,
+       "ci": [
+        -0.022788898769463443,
+        0.01745018034846393
+       ],
+       "participants": 16,
+       "favour_first": 10,
+       "favour_second": 6,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.2272491455078125,
+       "p_second": 0.8949432373046875,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.03645911962868991,
+       "ci": [
+        -0.06379365524846514,
+        -0.01185752716512808
+       ],
+       "participants": 15,
+       "favour_first": 10,
+       "favour_second": 5,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.15087890625,
+       "p_second": 0.940765380859375,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.018323731910452223,
+      -0.015223239168967173,
+      -0.01971946006683445
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D1 M0 - mean [secondary]": {
+     "pooled": {
+      "delta": -0.027774059337678986,
+      "ci": [
+       -0.042312259100022925,
+       -0.016264866401019627
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.0318499061403619,
+       "ci": [
+        -0.044200403588538516,
+        -0.021178051569730395
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.014198704687970635,
+       "ci": [
+        -0.02714474968362811,
+        -0.000323239144920692
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.03260692352867685,
+       "ci": [
+        -0.05748914434158457,
+        -0.014935277797947748
+       ],
+       "participants": 15,
+       "favour_first": 14,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.00048828125,
+       "p_second": 0.999969482421875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.02787070027343519,
+      -0.030799457685843135,
+      -0.024652020053758994
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D2 M0 - persistence [primary]": {
+     "pooled": {
+      "delta": -0.09638007964046957,
+      "ci": [
+       -0.13135229626370187,
+       -0.06202864976584209
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.11670123614262526,
+       "ci": [
+        -0.15598109086058037,
+        -0.0817248371033154
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.07884420610141846,
+       "ci": [
+        -0.11365680916555418,
+        -0.041746185035708934
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.10019747215399027,
+       "ci": [
+        -0.15003445620907072,
+        -0.053199793553187345
+       ],
+       "participants": 15,
+       "favour_first": 14,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.00048828125,
+       "p_second": 0.999969482421875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.09694833450217055,
+      -0.0938478417606855,
+      -0.09834406265855278
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D2 M0 - persistence [secondary]": {
+     "pooled": {
+      "delta": -0.19592442006775265,
+      "ci": [
+       -0.2363125307081864,
+       -0.15304123820816476
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.2179561084842772,
+       "ci": [
+        -0.2598146307790188,
+        -0.17803206170580196
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.16998582194888795,
+       "ci": [
+        -0.2141437703224628,
+        -0.12393564468876739
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.16190817119598605,
+       "ci": [
+        -0.21204569877303833,
+        -0.1086546065687517
+       ],
+       "participants": 15,
+       "favour_first": 14,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.00048828125,
+       "p_second": 0.999969482421875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.1960210610035088,
+      -0.19894981841591675,
+      -0.1928023807838326
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D3 M1 - mean [primary]": {
+     "pooled": {
+      "delta": -0.0193133505633662,
+      "ci": [
+       -0.03743992198331169,
+       -0.003729566087845672
+      ],
+      "participants": 16,
+      "favour_first": 13,
+      "favour_second": 3,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0106353759765625,
+      "p_second": 0.9979095458984375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.03368621188589484,
+       "ci": [
+        -0.05928081945993349,
+        -0.007605677239365677
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.0033578211867213454,
+       "ci": [
+        -0.01932059047853388,
+        0.015619731036124667
+       ],
+       "participants": 16,
+       "favour_first": 10,
+       "favour_second": 6,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.2272491455078125,
+       "p_second": 0.8949432373046875,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.02918927225901091,
+       "ci": [
+        -0.05253632238529313,
+        -0.008375938547162452
+       ],
+       "participants": 15,
+       "favour_first": 10,
+       "favour_second": 5,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.15087890625,
+       "p_second": 0.940765380859375,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.02338983889594315,
+      -0.019625593138903663,
+      -0.014924619655251936
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D3 M1 - mean [secondary]": {
+     "pooled": {
+      "delta": -0.02865808811125086,
+      "ci": [
+       -0.04303186728394981,
+       -0.01711789629864032
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.03369892591134463,
+       "ci": [
+        -0.0500519301363001,
+        -0.018989622885212512
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.015064382865665676,
+       "ci": [
+        -0.023944746591484208,
+        -0.006191245305638255
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.02966924356908335,
+       "ci": [
+        -0.051378633117366186,
+        -0.010937133889658418
+       ],
+       "participants": 15,
+       "favour_first": 14,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.00048828125,
+       "p_second": 0.999969482421875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.029837640842780733,
+      -0.032407912372882874,
+      -0.023728711118089052
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D4 M1 - persistence [primary]": {
+     "pooled": {
+      "delta": -0.09793795315508454,
+      "ci": [
+       -0.13358444734508637,
+       -0.06307000217563907
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.12383664044868538,
+       "ci": [
+        -0.1651951881439949,
+        -0.08415573539845973
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.07731436132965877,
+       "ci": [
+        -0.11175158555516375,
+        -0.040534175474366954
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.09292762478431126,
+       "ci": [
+        -0.13803185566788517,
+        -0.04965192961557953
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.10201444148766148,
+      -0.09825019573062199,
+      -0.09354922224697027
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D4 M1 - persistence [secondary]": {
+     "pooled": {
+      "delta": -0.19680844884132453,
+      "ci": [
+       -0.23819489964020393,
+       -0.15297907678054737
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.21980512825525994,
+       "ci": [
+        -0.2645407644145857,
+        -0.176588323474543
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.170851500126583,
+       "ci": [
+        -0.21478572715299699,
+        -0.12468988307815106
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.15897049123639254,
+       "ci": [
+        -0.21307152166466403,
+        -0.10268523889074542
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.19798800157285434,
+      -0.20055827310295649,
+      -0.19187907184816266
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    }
+   },
+   "fits": {
+    "A-Feb M0": {
+     "best_epoch": [
+      20,
+      15,
+      25
+     ],
+     "readout_stop_epoch": [
+      19,
+      65,
+      38
+     ],
+     "inner_score": [
+      0.5847282863953804,
+      0.5857646326881547,
+      0.5835017949897622
+     ],
+     "fitbit_train_counts": null
+    },
+    "A-Feb M1": {
+     "best_epoch": [
+      25,
+      15,
+      15
+     ],
+     "readout_stop_epoch": [
+      16,
+      90,
+      19
+     ],
+     "inner_score": [
+      0.5799329742307735,
+      0.5822788899086252,
+      0.5796170657671007
+     ],
+     "fitbit_train_counts": [
+      1152,
+      1152,
+      1151,
+      1025,
+      1025,
+      793
+     ]
+    },
+    "A-Jan M0": {
+     "best_epoch": [
+      20,
+      15,
+      20
+     ],
+     "readout_stop_epoch": [
+      29,
+      15,
+      2
+     ],
+     "inner_score": [
+      0.6087813709342903,
+      0.6059125075454979,
+      0.6030415641079011
+     ],
+     "fitbit_train_counts": null
+    },
+    "A-Jan M1": {
+     "best_epoch": [
+      30,
+      15,
+      10
+     ],
+     "readout_stop_epoch": [
+      11,
+      18,
+      15
+     ],
+     "inner_score": [
+      0.6077001719540227,
+      0.6027536175909284,
+      0.6095487879802651
+     ],
+     "fitbit_train_counts": [
+      681,
+      681,
+      680,
+      606,
+      606,
+      410
+     ]
+    },
+    "A-Mar M0": {
+     "best_epoch": [
+      10,
+      25,
+      15
+     ],
+     "readout_stop_epoch": [
+      18,
+      22,
+      30
+     ],
+     "inner_score": [
+      0.6037458008969708,
+      0.5996560307117639,
+      0.6046868589336845
+     ],
+     "fitbit_train_counts": null
+    },
+    "A-Mar M1": {
+     "best_epoch": [
+      15,
+      10,
+      15
+     ],
+     "readout_stop_epoch": [
+      13,
+      26,
+      14
+     ],
+     "inner_score": [
+      0.6016652934035459,
+      0.6039425351557183,
+      0.6024125825861023
+     ],
+     "fitbit_train_counts": [
+      1610,
+      1610,
+      1606,
+      1408,
+      1408,
+      1159
+     ]
+    }
+   },
+   "per_target_primary": {
+    "M0": [
+     0.52705,
+     0.59479,
+     0.55427,
+     0.61414,
+     0.49173,
+     0.51543,
+     0.44116
+    ],
+    "M1": [
+     0.52932,
+     0.58857,
+     0.55231,
+     0.61748,
+     0.49782,
+     0.50997,
+     0.4322
+    ],
+    "median": [
+     0.54219,
+     0.61806,
+     0.57267,
+     0.63638,
+     0.53976,
+     0.56435,
+     0.43114
+    ],
+    "mean": [
+     0.54022,
+     0.60917,
+     0.57655,
+     0.61554,
+     0.53071,
+     0.53991,
+     0.45074
+    ],
+    "persistence": [
+     0.61552,
+     0.69995,
+     0.68551,
+     0.75799,
+     0.5583,
+     0.59634,
+     0.49963
+    ]
+   }
+  },
+  "B-R1": {
+   "participants": 16,
+   "eval_targets": 1546,
+   "folds": {
+    "B1": {
+     "participants": 4,
+     "participants_ge10": 4,
+     "reported": false
+    },
+    "B2": {
+     "participants": 4,
+     "participants_ge10": 4,
+     "reported": false
+    },
+    "B3": {
+     "participants": 4,
+     "participants_ge10": 4,
+     "reported": false
+    },
+    "B4": {
+     "participants": 4,
+     "participants_ge10": 4,
+     "reported": false
+    }
+   },
+   "scores": {
+    "M0": {
+     "pooled": {
+      "primary": {
+       "per_seed": [
+        0.6155994802034356,
+        0.6205997454228038,
+        0.6115601700625737
+       ],
+       "mean": 0.6159197985629378
+      },
+      "secondary": {
+       "per_seed": [
+        0.8803275639088248,
+        0.884175276126693,
+        0.8754080561545117
+       ],
+       "mean": 0.8799702987300098
+      }
+     },
+     "B1": {
+      "primary": {
+       "per_seed": [
+        0.6701769913901798,
+        0.6967873778261268,
+        0.6689923762458303
+       ],
+       "mean": 0.678652248487379
+      },
+      "secondary": {
+       "per_seed": [
+        0.9395848125144252,
+        0.9537376119492657,
+        0.9424146916774468
+       ],
+       "mean": 0.9452457053803792
+      }
+     },
+     "B2": {
+      "primary": {
+       "per_seed": [
+        0.6755315383874254,
+        0.6779381723392373,
+        0.6730662657842303
+       ],
+       "mean": 0.6755119921702977
+      },
+      "secondary": {
+       "per_seed": [
+        0.9438385150931534,
+        0.9446464363434458,
+        0.9370996030932333
+       ],
+       "mean": 0.9418615181766109
+      }
+     },
+     "B3": {
+      "primary": {
+       "per_seed": [
+        0.5791360250727249,
+        0.6013191687070639,
+        0.5904376777132374
+       ],
+       "mean": 0.5902976238310088
+      },
+      "secondary": {
+       "per_seed": [
+        0.837203543329835,
+        0.8564646864421284,
+        0.8367665653461264
+       ],
+       "mean": 0.8434782650393632
+      }
+     },
+     "B4": {
+      "primary": {
+       "per_seed": [
+        0.5375533659634124,
+        0.5063542628187874,
+        0.5137443605069968
+       ],
+       "mean": 0.5192173297630656
+      },
+      "secondary": {
+       "per_seed": [
+        0.8006833846978851,
+        0.7818523697719324,
+        0.78535136450124
+       ],
+       "mean": 0.7892957063236858
+      }
+     }
+    },
+    "M1": {
+     "pooled": {
+      "primary": {
+       "per_seed": [
+        0.6156178028112955,
+        0.6107501202625717,
+        0.6104168549042167
+       ],
+       "mean": 0.6122615926593613
+      },
+      "secondary": {
+       "per_seed": [
+        0.8838095726272643,
+        0.8824658821509284,
+        0.8776494103783317
+       ],
+       "mean": 0.8813082883855081
+      }
+     },
+     "B1": {
+      "primary": {
+       "per_seed": [
+        0.7071352814872753,
+        0.6734142468727715,
+        0.6894410541983972
+       ],
+       "mean": 0.6899968608528146
+      },
+      "secondary": {
+       "per_seed": [
+        0.9727457172770503,
+        0.9575631704780181,
+        0.9543473913850271
+       ],
+       "mean": 0.9615520930466985
+      }
+     },
+     "B2": {
+      "primary": {
+       "per_seed": [
+        0.6606717947740226,
+        0.6562234205243997,
+        0.6468263042815987
+       ],
+       "mean": 0.6545738398600071
+      },
+      "secondary": {
+       "per_seed": [
+        0.9270112539154663,
+        0.9295176424117044,
+        0.9229276041584542
+       ],
+       "mean": 0.926485500161875
+      }
+     },
+     "B3": {
+      "primary": {
+       "per_seed": [
+        0.5712428574056352,
+        0.5939246797325247,
+        0.5841620431141229
+       ],
+       "mean": 0.5831098600840944
+      },
+      "secondary": {
+       "per_seed": [
+        0.8433530788737178,
+        0.8494508984202933,
+        0.8439331862213111
+       ],
+       "mean": 0.8455790545051074
+      }
+     },
+     "B4": {
+      "primary": {
+       "per_seed": [
+        0.5234212775782489,
+        0.5194381339205907,
+        0.5212380180227477
+       ],
+       "mean": 0.521365809840529
+      },
+      "secondary": {
+       "per_seed": [
+        0.7921282404428232,
+        0.7933318172936972,
+        0.7893894597485339
+       ],
+       "mean": 0.7916165058283514
+      }
+     }
+    },
+    "median": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6207658440203299
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9393835325800148
+      }
+     },
+     "B1": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.7048663666888925
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 1.034026016844828
+      }
+     },
+     "B2": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6601242780206619
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9819407365240663
+      }
+     },
+     "B3": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5938886244947168
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8954779192013118
+      }
+     },
+     "B4": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5241841068770483
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8460894577498526
+      }
+     }
+    },
+    "mean": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6095284156642296
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8832008311152622
+      }
+     },
+     "B1": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6825384021265585
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9735861168660176
+      }
+     },
+     "B2": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.645666878396622
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9271158638148312
+      }
+     },
+     "B3": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5883781070804373
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8352715409948387
+      }
+     },
+     "B4": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5215302750533009
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7968298027853613
+      }
+     }
+    },
+    "persistence": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.7004669125912791
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 1.0748556367655608
+      }
+     },
+     "B1": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.7638093529807932
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 1.1570968506951302
+      }
+     },
+     "B2": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.7870104888716205
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 1.1809494707648986
+      }
+     },
+     "B3": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6619737605166085
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 1.0129915533932063
+      }
+     },
+     "B4": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5890740479960944
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9483846722090084
+      }
+     }
+    }
+   },
+   "contrasts": {
+    "C1 M1 - M0 [primary]": {
+     "pooled": {
+      "delta": -0.0036582059035764284,
+      "ci": [
+       -0.012246525267912816,
+       0.004843311520017691
+      ],
+      "participants": 16,
+      "favour_first": 10,
+      "favour_second": 6,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.2272491455078125,
+      "p_second": 0.8949432373046875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      1.8322607859944107e-05,
+      -0.009849625160232134,
+      -0.0011433151583569723
+     ],
+     "label": "inconclusive",
+     "criteria": {}
+    },
+    "C1 M1 - M0 [secondary]": {
+     "pooled": {
+      "delta": 0.0013379896554983305,
+      "ci": [
+       -0.005648312595981485,
+       0.008170336023587603
+      ],
+      "participants": 16,
+      "favour_first": 8,
+      "favour_second": 8,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.5981903076171875,
+      "p_second": 0.5981903076171875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      0.003482008718439511,
+      -0.0017093939757646393,
+      0.0022413542238199913
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "C2 M0 - median [primary]": {
+     "pooled": {
+      "delta": -0.0048460454573921435,
+      "ci": [
+       -0.02445624468796716,
+       0.01587934895438522
+      ],
+      "participants": 16,
+      "favour_first": 10,
+      "favour_second": 6,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.2272491455078125,
+      "p_second": 0.8949432373046875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.005166363816894282,
+      -0.00016609859752603207,
+      -0.009205673957756177
+     ],
+     "label": "inconclusive",
+     "criteria": {}
+    },
+    "C2 M0 - median [secondary]": {
+     "pooled": {
+      "delta": -0.05941323385000498,
+      "ci": [
+       -0.08434760104561899,
+       -0.03561133134820857
+      ],
+      "participants": 16,
+      "favour_first": 14,
+      "favour_second": 2,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0020904541015625,
+      "p_second": 0.9997406005859375
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.05905596867119001,
+      -0.055208256453321836,
+      -0.06397547642550316
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "C3 M1 - median [primary]": {
+     "pooled": {
+      "delta": -0.008504251360968572,
+      "ci": [
+       -0.02634810986575258,
+       0.01005005998980429
+      ],
+      "participants": 16,
+      "favour_first": 10,
+      "favour_second": 6,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.2272491455078125,
+      "p_second": 0.8949432373046875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.0051480412090343375,
+      -0.010015723757758166,
+      -0.01034898911611315
+     ],
+     "label": "inconclusive",
+     "criteria": {}
+    },
+    "C3 M1 - median [secondary]": {
+     "pooled": {
+      "delta": -0.058075244194506645,
+      "ci": [
+       -0.0804527185810867,
+       -0.03577823996303787
+      ],
+      "participants": 16,
+      "favour_first": 14,
+      "favour_second": 2,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0020904541015625,
+      "p_second": 0.9997406005859375
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.055573959952750496,
+      -0.056917650429086475,
+      -0.06173412220168317
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D1 M0 - mean [primary]": {
+     "pooled": {
+      "delta": 0.006391382898708102,
+      "ci": [
+       -0.017585576509908638,
+       0.030373996011157946
+      ],
+      "participants": 16,
+      "favour_first": 8,
+      "favour_second": 8,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.5981903076171875,
+      "p_second": 0.5981903076171875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      0.006071064539206028,
+      0.011071329758574278,
+      0.002031754398344132
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D1 M0 - mean [secondary]": {
+     "pooled": {
+      "delta": -0.0032305323852524492,
+      "ci": [
+       -0.025557366769493762,
+       0.01919281245916724
+      ],
+      "participants": 16,
+      "favour_first": 10,
+      "favour_second": 6,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.2272491455078125,
+      "p_second": 0.8949432373046875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.0028732672064373244,
+      0.0009744450114308467,
+      -0.0077927749607504815
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D2 M0 - persistence [primary]": {
+     "pooled": {
+      "delta": -0.08454711402834142,
+      "ci": [
+       -0.12515880418500036,
+       -0.038978758664898354
+      ],
+      "participants": 16,
+      "favour_first": 14,
+      "favour_second": 2,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0020904541015625,
+      "p_second": 0.9997406005859375
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.08486743238784356,
+      -0.0798671671684753,
+      -0.08890674252870545
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D2 M0 - persistence [secondary]": {
+     "pooled": {
+      "delta": -0.19488533803555114,
+      "ci": [
+       -0.24562393633535096,
+       -0.14560327060706268
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.194528072856736,
+      -0.19068036063886784,
+      -0.19944758061104917
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D3 M1 - mean [primary]": {
+     "pooled": {
+      "delta": 0.0027331769951316736,
+      "ci": [
+       -0.017926172418720146,
+       0.024991259530575297
+      ],
+      "participants": 16,
+      "favour_first": 9,
+      "favour_second": 7,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.4018096923828125,
+      "p_second": 0.7727508544921875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      0.006089387147065972,
+      0.0012217045983421437,
+      0.0008884392399871599
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D3 M1 - mean [secondary]": {
+     "pooled": {
+      "delta": -0.0018925427297541188,
+      "ci": [
+       -0.021351258259596106,
+       0.019181761099203186
+      ],
+      "participants": 16,
+      "favour_first": 9,
+      "favour_second": 7,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.4018096923828125,
+      "p_second": 0.7727508544921875
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      0.0006087415120021866,
+      -0.0007349489643337925,
+      -0.00555142073693049
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D4 M1 - persistence [primary]": {
+     "pooled": {
+      "delta": -0.08820531993191785,
+      "ci": [
+       -0.1301811815441869,
+       -0.04159544141688172
+      ],
+      "participants": 16,
+      "favour_first": 14,
+      "favour_second": 2,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0020904541015625,
+      "p_second": 0.9997406005859375
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.08484910977998361,
+      -0.08971679232870744,
+      -0.09005005768706242
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D4 M1 - persistence [secondary]": {
+     "pooled": {
+      "delta": -0.19354734838005277,
+      "ci": [
+       -0.2455892937129174,
+       -0.14307877449214113
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": null,
+     "per_seed_delta": [
+      -0.1910460641382965,
+      -0.19238975461463248,
+      -0.19720622638722918
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    }
+   },
+   "fits": {
+    "B1 M0": {
+     "best_epoch": [
+      30,
+      25,
+      10
+     ],
+     "readout_stop_epoch": [
+      12,
+      9,
+      62
+     ],
+     "inner_score": [
+      0.5329963627847522,
+      0.5369197500355511,
+      0.5360520860175301
+     ],
+     "fitbit_train_counts": null
+    },
+    "B1 M1": {
+     "best_epoch": [
+      15,
+      10,
+      15
+     ],
+     "readout_stop_epoch": [
+      33,
+      33,
+      5
+     ],
+     "inner_score": [
+      0.539106858607526,
+      0.5366383000992088,
+      0.539588912044623
+     ],
+     "fitbit_train_counts": [
+      1586,
+      1586,
+      1580,
+      1356,
+      1355,
+      1234
+     ]
+    },
+    "B2 M0": {
+     "best_epoch": [
+      15,
+      20,
+      10
+     ],
+     "readout_stop_epoch": [
+      10,
+      56,
+      55
+     ],
+     "inner_score": [
+      0.5951033701737185,
+      0.5889698130934337,
+      0.5897857308885238
+     ],
+     "fitbit_train_counts": null
+    },
+    "B2 M1": {
+     "best_epoch": [
+      25,
+      15,
+      20
+     ],
+     "readout_stop_epoch": [
+      24,
+      30,
+      42
+     ],
+     "inner_score": [
+      0.5775535494262887,
+      0.5909330373237333,
+      0.5816850245363524
+     ],
+     "fitbit_train_counts": [
+      1597,
+      1597,
+      1596,
+      1395,
+      1393,
+      1240
+     ]
+    },
+    "B3 M0": {
+     "best_epoch": [
+      10,
+      15,
+      30
+     ],
+     "readout_stop_epoch": [
+      63,
+      7,
+      77
+     ],
+     "inner_score": [
+      0.5836067541163763,
+      0.5807674025399993,
+      0.5765980901257198
+     ],
+     "fitbit_train_counts": null
+    },
+    "B3 M1": {
+     "best_epoch": [
+      15,
+      15,
+      15
+     ],
+     "readout_stop_epoch": [
+      9,
+      7,
+      13
+     ],
+     "inner_score": [
+      0.5785701256441252,
+      0.5750626839654015,
+      0.5748839263034877
+     ],
+     "fitbit_train_counts": [
+      1586,
+      1586,
+      1579,
+      1424,
+      1422,
+      1244
+     ]
+    },
+    "B4 M0": {
+     "best_epoch": [
+      15,
+      30,
+      30
+     ],
+     "readout_stop_epoch": [
+      12,
+      12,
+      34
+     ],
+     "inner_score": [
+      0.5613246587767774,
+      0.5529379422996462,
+      0.5549084993194422
+     ],
+     "fitbit_train_counts": null
+    },
+    "B4 M1": {
+     "best_epoch": [
+      15,
+      30,
+      10
+     ],
+     "readout_stop_epoch": [
+      49,
+      5,
+      49
+     ],
+     "inner_score": [
+      0.560954356009703,
+      0.5637043656451551,
+      0.5614075922976584
+     ],
+     "fitbit_train_counts": [
+      1543,
+      1543,
+      1536,
+      1321,
+      1320,
+      1118
+     ]
+    }
+   },
+   "per_target_primary": {
+    "M0": [
+     0.61824,
+     0.672,
+     0.65092,
+     0.65052,
+     0.599,
+     0.60216,
+     0.51859
+    ],
+    "M1": [
+     0.61135,
+     0.65272,
+     0.65931,
+     0.64549,
+     0.59957,
+     0.60216,
+     0.51523
+    ],
+    "median": [
+     0.60357,
+     0.68012,
+     0.62812,
+     0.68446,
+     0.61603,
+     0.62878,
+     0.50428
+    ],
+    "mean": [
+     0.59573,
+     0.66925,
+     0.62052,
+     0.65618,
+     0.60188,
+     0.60216,
+     0.52098
+    ],
+    "persistence": [
+     0.67476,
+     0.78179,
+     0.7489,
+     0.81181,
+     0.65411,
+     0.64122,
+     0.59069
+    ]
+   }
+  },
+  "A-R0": {
+   "participants": 16,
+   "eval_targets": 1007,
+   "folds": {
+    "A-Feb": {
+     "participants": 16,
+     "participants_ge10": 16,
+     "reported": true
+    },
+    "A-Jan": {
+     "participants": 16,
+     "participants_ge10": 16,
+     "reported": true
+    },
+    "A-Mar": {
+     "participants": 15,
+     "participants_ge10": 11,
+     "reported": true
+    }
+   },
+   "scores": {
+    "M0": {
+     "pooled": {
+      "primary": {
+       "per_seed": [
+        0.5136890892374589,
+        0.520014155626438,
+        0.5213372123258513
+       ],
+       "mean": 0.5183468190632494
+      },
+      "secondary": {
+       "per_seed": [
+        0.7541028370858551,
+        0.752345934659662,
+        0.7599156445703817
+       ],
+       "mean": 0.755454805438633
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": [
+        0.5249700510684077,
+        0.5419933541383195,
+        0.5415086306410979
+       ],
+       "mean": 0.5361573452826084
+      },
+      "secondary": {
+       "per_seed": [
+        0.7584410078521764,
+        0.7554753535268444,
+        0.7641046079863657
+       ],
+       "mean": 0.7593403231217954
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": [
+        0.5292155027916152,
+        0.5242102931092348,
+        0.5309082496237895
+       ],
+       "mean": 0.5281113485082131
+      },
+      "secondary": {
+       "per_seed": [
+        0.7452010422636504,
+        0.7399941663522059,
+        0.7452185984276211
+       ],
+       "mean": 0.7434712690144925
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": [
+        0.49271947491361523,
+        0.5031491254919073,
+        0.5053033483230636
+       ],
+       "mean": 0.5003906495761954
+      },
+      "secondary": {
+       "per_seed": [
+        0.7115283691911727,
+        0.7152257320499925,
+        0.720043228638703
+       ],
+       "mean": 0.715599109959956
+      }
+     }
+    },
+    "M1": {
+     "pooled": {
+      "primary": {
+       "per_seed": [
+        0.5194124198572159,
+        0.5243563329678282,
+        0.5241337553880926
+       ],
+       "mean": 0.5226341694043789
+      },
+      "secondary": {
+       "per_seed": [
+        0.7589702729439927,
+        0.7579232041581764,
+        0.7604546020430585
+       ],
+       "mean": 0.7591160263817424
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": [
+        0.5341251164736225,
+        0.5460069745416684,
+        0.5426874600383349
+       ],
+       "mean": 0.5409398503512085
+      },
+      "secondary": {
+       "per_seed": [
+        0.7619067085328788,
+        0.7598890870943582,
+        0.7629127782013115
+       ],
+       "mean": 0.7615695246095161
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": [
+        0.5313700439531153,
+        0.5350482131972659,
+        0.537466157132342
+       ],
+       "mean": 0.534628138094241
+      },
+      "secondary": {
+       "per_seed": [
+        0.7492339286873673,
+        0.7481785694838763,
+        0.7504982102700825
+       ],
+       "mean": 0.7493035694804421
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": [
+        0.4979475448173957,
+        0.49788822825832724,
+        0.4956191255305319
+       ],
+       "mean": 0.4971516328687516
+      },
+      "secondary": {
+       "per_seed": [
+        0.7110345849877678,
+        0.7105403731964742,
+        0.7121222029040143
+       ],
+       "mean": 0.7112323870294187
+      }
+     }
+    },
+    "median": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5463050193894522
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8309204748313308
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5678914948982934
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8325871357599037
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5440783498090862
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8081230705190776
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5443115459342052
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7788464981670522
+      }
+     }
+    },
+    "mean": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5402593951538479
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7874936469296643
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5654195951390629
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7916337344825239
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.541104094866791
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7650820619230361
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5275530615754906
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.7459265990467749
+      }
+     }
+    },
+    "persistence": {
+     "pooled": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6152931315904806
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9489950813055197
+      }
+     },
+     "A-Feb": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6541034580972431
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9731946776019806
+      }
+     },
+     "A-Jan": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.6075830981176631
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.9130875263672982
+      }
+     },
+     "A-Mar": {
+      "primary": {
+       "per_seed": null,
+       "mean": 0.5876486532719325
+      },
+      "secondary": {
+       "per_seed": null,
+       "mean": 0.8697206891351671
+      }
+     }
+    }
+   },
+   "contrasts": {
+    "C1 M1 - M0 [primary]": {
+     "pooled": {
+      "delta": 0.004287350341129474,
+      "ci": [
+       0.0014309393867593361,
+       0.007239262942962391
+      ],
+      "participants": 16,
+      "favour_first": 5,
+      "favour_second": 11,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.9615936279296875,
+      "p_second": 0.1050567626953125
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": 0.004782505068600203,
+       "ci": [
+        -0.0010104632159956312,
+        0.010745863828812938
+       ],
+       "participants": 16,
+       "favour_first": 7,
+       "favour_second": 9,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.7727508544921875,
+       "p_second": 0.4018096923828125,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": 0.006516789586027929,
+       "ci": [
+        0.0022449064352744043,
+        0.010710769048983984
+       ],
+       "participants": 16,
+       "favour_first": 4,
+       "favour_second": 12,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.9893646240234375,
+       "p_second": 0.0384063720703125,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.0032390167074437047,
+       "ci": [
+        -0.014537234738194287,
+        0.006762074950994423
+       ],
+       "participants": 15,
+       "favour_first": 6,
+       "favour_second": 9,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.84912109375,
+       "p_second": 0.303619384765625,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      0.005723330619756939,
+      0.0043421773413901965,
+      0.002796543062241308
+     ],
+     "label": "sensitivity: favourable to second, not robust",
+     "criteria": {
+      "ci_excludes_0": true,
+      "folds_agree": 2,
+      "folds": 3,
+      "sign_count": 11,
+      "sign_critical": 12
+     }
+    },
+    "C1 M1 - M0 [secondary]": {
+     "pooled": {
+      "delta": 0.0036612209431095798,
+      "ci": [
+       0.0007230698933514935,
+       0.006809388947631642
+      ],
+      "participants": 16,
+      "favour_first": 5,
+      "favour_second": 11,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.9615936279296875,
+      "p_second": 0.1050567626953125
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": 0.0022292014877207805,
+       "ci": [
+        -0.0037316904439493146,
+        0.008612820011729493
+       ],
+       "participants": 16,
+       "favour_first": 5,
+       "favour_second": 11,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.9615936279296875,
+       "p_second": 0.1050567626953125,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": 0.0058323004659495414,
+       "ci": [
+        0.0015110621767144795,
+        0.01023302423899261
+       ],
+       "participants": 16,
+       "favour_first": 3,
+       "favour_second": 13,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.9979095458984375,
+       "p_second": 0.0106353759765625,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.004366722930537322,
+       "ci": [
+        -0.014707209457388888,
+        0.0035174707106632196
+       ],
+       "participants": 15,
+       "favour_first": 7,
+       "favour_second": 8,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.696380615234375,
+       "p_second": 0.5,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      0.0048674358581375365,
+      0.005577269498514337,
+      0.0005389574726767377
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "C2 M0 - median [primary]": {
+     "pooled": {
+      "delta": -0.027958200326202796,
+      "ci": [
+       -0.04206938061082295,
+       -0.015245595207478558
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.03173414961568495,
+       "ci": [
+        -0.05451563461748155,
+        -0.009188482562051603
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.01596700130087311,
+       "ci": [
+        -0.03018077890511377,
+        0.0017122729807090141
+       ],
+       "participants": 16,
+       "favour_first": 13,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0106353759765625,
+       "p_second": 0.9979095458984375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.04392089635800986,
+       "ci": [
+        -0.08137107465724906,
+        -0.002277233893546908
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.032615930151993267,
+      -0.02629086376301415,
+      -0.02496780706360091
+     ],
+     "label": "sensitivity: robust: first better",
+     "criteria": {
+      "ci_excludes_0": true,
+      "folds_agree": 3,
+      "folds": 3,
+      "sign_count": 15,
+      "sign_critical": 12
+     }
+    },
+    "C2 M0 - median [secondary]": {
+     "pooled": {
+      "delta": -0.07546566939269778,
+      "ci": [
+       -0.09551979820295567,
+       -0.05447464623349481
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.07324681263810827,
+       "ci": [
+        -0.0956721073298059,
+        -0.04855534356352801
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.06465180150458522,
+       "ci": [
+        -0.09016751293603889,
+        -0.04075824286657712
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.06324738820709622,
+       "ci": [
+        -0.09858863825822092,
+        -0.02754679522702629
+       ],
+       "participants": 15,
+       "favour_first": 12,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.017578125,
+       "p_second": 0.996307373046875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.07681763774547568,
+      -0.07857454017166876,
+      -0.07100483026094906
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "C3 M1 - median [primary]": {
+     "pooled": {
+      "delta": -0.023670849985073322,
+      "ci": [
+       -0.036845345991489795,
+       -0.011464337149492276
+      ],
+      "participants": 16,
+      "favour_first": 13,
+      "favour_second": 3,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0106353759765625,
+      "p_second": 0.9979095458984375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.026951644547084742,
+       "ci": [
+        -0.0471549302521295,
+        -0.006756204762649686
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.009450211714845181,
+       "ci": [
+        -0.02320111459675559,
+        0.008341345873973073
+       ],
+       "participants": 16,
+       "favour_first": 11,
+       "favour_second": 5,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.1050567626953125,
+       "p_second": 0.9615936279296875,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.04715991306545356,
+       "ci": [
+        -0.08754994984136316,
+        -0.007757654736233031
+       ],
+       "participants": 15,
+       "favour_first": 12,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.017578125,
+       "p_second": 0.996307373046875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.026892599532236328,
+      -0.021948686421623953,
+      -0.022171264001359603
+     ],
+     "label": "sensitivity: robust: first better",
+     "criteria": {
+      "ci_excludes_0": true,
+      "folds_agree": 3,
+      "folds": 3,
+      "sign_count": 13,
+      "sign_critical": 12
+     }
+    },
+    "C3 M1 - median [secondary]": {
+     "pooled": {
+      "delta": -0.0718044484495882,
+      "ci": [
+       -0.08955192464174334,
+       -0.05261152133719088
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.07101761115038749,
+       "ci": [
+        -0.09379071027992435,
+        -0.04794866941371652
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.058819501038635674,
+       "ci": [
+        -0.08183352232240465,
+        -0.03723741961224358
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.06761411113763355,
+       "ci": [
+        -0.1011604857186094,
+        -0.03466134170804757
+       ],
+       "participants": 15,
+       "favour_first": 12,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.017578125,
+       "p_second": 0.996307373046875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.07195020188733814,
+      -0.07299727067315442,
+      -0.07046587278827232
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D1 M0 - mean [primary]": {
+     "pooled": {
+      "delta": -0.021912576090598487,
+      "ci": [
+       -0.04170320686523184,
+       -0.0059692672154945635
+      ],
+      "participants": 16,
+      "favour_first": 11,
+      "favour_second": 5,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.1050567626953125,
+      "p_second": 0.9615936279296875
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.029262249856454578,
+       "ci": [
+        -0.05574692095783191,
+        -0.0021277622445825184
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.012992746358577924,
+       "ci": [
+        -0.029854965003029265,
+        0.001849815017804226
+       ],
+       "participants": 16,
+       "favour_first": 10,
+       "favour_second": 6,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.2272491455078125,
+       "p_second": 0.8949432373046875,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.027162411999295297,
+       "ci": [
+        -0.0578725561686445,
+        0.007674872018831877
+       ],
+       "participants": 15,
+       "favour_first": 10,
+       "favour_second": 5,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.15087890625,
+       "p_second": 0.940765380859375,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.02657030591638898,
+      -0.020245239527409864,
+      -0.018922182827996625
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D1 M0 - mean [secondary]": {
+     "pooled": {
+      "delta": -0.03203884149103124,
+      "ci": [
+       -0.048786102426981795,
+       -0.020262690207645543
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.032293411360728545,
+       "ci": [
+        -0.04967011531933899,
+        -0.018080930932333837
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.02161079290854372,
+       "ci": [
+        -0.032043534940917565,
+        -0.011809898676116063
+       ],
+       "participants": 16,
+       "favour_first": 13,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0106353759765625,
+       "p_second": 0.9979095458984375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.030327489086818902,
+       "ci": [
+        -0.0606059033386879,
+        -0.002402905395730032
+       ],
+       "participants": 15,
+       "favour_first": 14,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.00048828125,
+       "p_second": 0.999969482421875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.033390809843809155,
+      -0.03514771227000224,
+      -0.02757800235928254
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D2 M0 - persistence [primary]": {
+     "pooled": {
+      "delta": -0.09694631252723113,
+      "ci": [
+       -0.13393624187685294,
+       -0.06063637886800232
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.11794611281463481,
+       "ci": [
+        -0.1584204826338648,
+        -0.08081868923641856
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.07947174960944994,
+       "ci": [
+        -0.11220014184906453,
+        -0.04364324397805203
+       ],
+       "participants": 16,
+       "favour_first": 13,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0106353759765625,
+       "p_second": 0.9979095458984375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.08725800369573725,
+       "ci": [
+        -0.1407389751801058,
+        -0.031092296834291117
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.10160404235302167,
+      -0.09527897596404256,
+      -0.09395591926462932
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D2 M0 - persistence [secondary]": {
+     "pooled": {
+      "delta": -0.1935402758668868,
+      "ci": [
+       -0.23435674733299716,
+       -0.15172112815308056
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.21385435448018514,
+       "ci": [
+        -0.258282716848148,
+        -0.17299015035434
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.16961625735280583,
+       "ci": [
+        -0.21243531236253033,
+        -0.12499829778560516
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.15412157917521097,
+       "ci": [
+        -0.21237340893682463,
+        -0.09262684897976584
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.19489224421966456,
+      -0.19664914664585764,
+      -0.18907943673513794
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D3 M1 - mean [primary]": {
+     "pooled": {
+      "delta": -0.017625225749469012,
+      "ci": [
+       -0.03611371328978783,
+       -0.0022697750621592495
+      ],
+      "participants": 16,
+      "favour_first": 10,
+      "favour_second": 6,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.2272491455078125,
+      "p_second": 0.8949432373046875
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.024479744787854377,
+       "ci": [
+        -0.04704262848538292,
+        -0.0016279799115370135
+       ],
+       "participants": 16,
+       "favour_first": 12,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0384063720703125,
+       "p_second": 0.9893646240234375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.006475956772549996,
+       "ci": [
+        -0.02242746061377426,
+        0.00829815675247922
+       ],
+       "participants": 16,
+       "favour_first": 9,
+       "favour_second": 7,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.4018096923828125,
+       "p_second": 0.7727508544921875,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.030401428706739002,
+       "ci": [
+        -0.06417958275833514,
+        0.0018346134912154823
+       ],
+       "participants": 15,
+       "favour_first": 11,
+       "favour_second": 4,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.059234619140625,
+       "p_second": 0.982421875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.020846975296632042,
+      -0.015903062186019667,
+      -0.016125639765755317
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D3 M1 - mean [secondary]": {
+     "pooled": {
+      "delta": -0.028377620547921662,
+      "ci": [
+       -0.04280097265927008,
+       -0.017501047395605377
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.030064209873007765,
+       "ci": [
+        -0.04284026547389165,
+        -0.018541796747079717
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.015778492442594178,
+       "ci": [
+        -0.024676703108502746,
+        -0.00799647717298298
+       ],
+       "participants": 16,
+       "favour_first": 14,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0020904541015625,
+       "p_second": 0.9997406005859375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.03469421201735622,
+       "ci": [
+        -0.06308816164923739,
+        -0.011344444411760843
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.02852337398567162,
+      -0.029570442771487904,
+      -0.0270390448866058
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D4 M1 - persistence [primary]": {
+     "pooled": {
+      "delta": -0.09265896218610166,
+      "ci": [
+       -0.12912492542205828,
+       -0.05662409115615651
+      ],
+      "participants": 16,
+      "favour_first": 15,
+      "favour_second": 1,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 0.0002593994140625,
+      "p_second": 0.9999847412109375
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.11316360774603462,
+       "ci": [
+        -0.15300772953425948,
+        -0.07722842164991808
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.072954960023422,
+       "ci": [
+        -0.1047315399503172,
+        -0.03865292498190218
+       ],
+       "participants": 16,
+       "favour_first": 13,
+       "favour_second": 3,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0106353759765625,
+       "p_second": 0.9979095458984375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.09049702040318093,
+       "ci": [
+        -0.1465943710370242,
+        -0.035637879313295054
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.09588071173326473,
+      -0.09093679862265236,
+      -0.09115937620238801
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    },
+    "D4 M1 - persistence [secondary]": {
+     "pooled": {
+      "delta": -0.1898790549237772,
+      "ci": [
+       -0.22998503997682504,
+       -0.1485608340014453
+      ],
+      "participants": 16,
+      "favour_first": 16,
+      "favour_second": 0,
+      "ties": 0,
+      "n_untied": 16,
+      "sign_critical": 12,
+      "p_first": 1.52587890625e-05,
+      "p_second": 1.0
+     },
+     "per_fold": {
+      "A-Feb": {
+       "delta": -0.21162515299246434,
+       "ci": [
+        -0.25210616526662255,
+        -0.17264447334445077
+       ],
+       "participants": 16,
+       "favour_first": 16,
+       "favour_second": 0,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 1.52587890625e-05,
+       "p_second": 1.0,
+       "reported": true
+      },
+      "A-Jan": {
+       "delta": -0.16378395688685632,
+       "ci": [
+        -0.2064954072342127,
+        -0.11914643395892885
+       ],
+       "participants": 16,
+       "favour_first": 15,
+       "favour_second": 1,
+       "ties": 0,
+       "n_untied": 16,
+       "sign_critical": 12,
+       "p_first": 0.0002593994140625,
+       "p_second": 0.9999847412109375,
+       "reported": true
+      },
+      "A-Mar": {
+       "delta": -0.15848830210574824,
+       "ci": [
+        -0.2168301763590551,
+        -0.09949388308815373
+       ],
+       "participants": 15,
+       "favour_first": 13,
+       "favour_second": 2,
+       "ties": 0,
+       "n_untied": 15,
+       "sign_critical": 12,
+       "p_first": 0.003692626953125,
+       "p_second": 0.99951171875,
+       "reported": true
+      }
+     },
+     "per_seed_delta": [
+      -0.19002480836152702,
+      -0.1910718771473433,
+      -0.1885404792624612
+     ],
+     "label": "descriptive",
+     "criteria": {}
+    }
+   },
+   "fits": {
+    "A-Feb M0": {
+     "best_epoch": [
+      20,
+      20,
+      15
+     ],
+     "readout_stop_epoch": [
+      26,
+      25,
+      37
+     ],
+     "inner_score": [
+      0.5789991084498177,
+      0.5837201099078083,
+      0.5850442061230355
+     ],
+     "fitbit_train_counts": null
+    },
+    "A-Feb M1": {
+     "best_epoch": [
+      15,
+      10,
+      10
+     ],
+     "readout_stop_epoch": [
+      37,
+      58,
+      39
+     ],
+     "inner_score": [
+      0.5837740442177949,
+      0.584148937130449,
+      0.582376736629147
+     ],
+     "fitbit_train_counts": [
+      1152,
+      1152,
+      1151,
+      1025,
+      1025,
+      793
+     ]
+    },
+    "A-Jan M0": {
+     "best_epoch": [
+      15,
+      10,
+      15
+     ],
+     "readout_stop_epoch": [
+      12,
+      11,
+      5
+     ],
+     "inner_score": [
+      0.6138603073970683,
+      0.6122666494991967,
+      0.6144352961020417
+     ],
+     "fitbit_train_counts": null
+    },
+    "A-Jan M1": {
+     "best_epoch": [
+      20,
+      10,
+      10
+     ],
+     "readout_stop_epoch": [
+      8,
+      9,
+      18
+     ],
+     "inner_score": [
+      0.6110823551993422,
+      0.6118849057133807,
+      0.6129516457604164
+     ],
+     "fitbit_train_counts": [
+      681,
+      681,
+      680,
+      606,
+      606,
+      410
+     ]
+    },
+    "A-Mar M0": {
+     "best_epoch": [
+      15,
+      25,
+      20
+     ],
+     "readout_stop_epoch": [
+      12,
+      22,
+      30
+     ],
+     "inner_score": [
+      0.5936028014447773,
+      0.5896967309319253,
+      0.5914578234634716
+     ],
+     "fitbit_train_counts": null
+    },
+    "A-Mar M1": {
+     "best_epoch": [
+      15,
+      20,
+      10
+     ],
+     "readout_stop_epoch": [
+      11,
+      22,
+      24
+     ],
+     "inner_score": [
+      0.5947098228827995,
+      0.5923185132614529,
+      0.5928407226901544
+     ],
+     "fitbit_train_counts": [
+      1610,
+      1610,
+      1606,
+      1408,
+      1408,
+      1159
+     ]
+    }
+   },
+   "per_target_primary": {
+    "M0": [
+     0.43931,
+     0.58698,
+     0.55665,
+     0.61292,
+     0.48957,
+     0.50906,
+     0.43394
+    ],
+    "M1": [
+     0.44557,
+     0.58291,
+     0.55308,
+     0.60422,
+     0.49495,
+     0.52272,
+     0.45499
+    ],
+    "median": [
+     0.46002,
+     0.61597,
+     0.57356,
+     0.63943,
+     0.53572,
+     0.56403,
+     0.4354
+    ],
+    "mean": [
+     0.45596,
+     0.60716,
+     0.57889,
+     0.61678,
+     0.52796,
+     0.54007,
+     0.45499
+    ],
+    "persistence": [
+     0.51098,
+     0.69548,
+     0.68945,
+     0.75621,
+     0.55448,
+     0.59549,
+     0.50496
+    ]
+   }
+  }
+ }
+}

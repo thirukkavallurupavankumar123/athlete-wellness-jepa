@@ -1,0 +1,50 @@
+[     5.8s] [2020-Q4 D2 s0] re-run in 4.4s (inner 0.535991)
+[     6.2s] 2020-Q4 D2 s0: fitted
+[     7.2s] [2020-Q4 D0 s1] re-run in 5.9s (inner 0.534305)
+[     7.5s] 2020-Q4 D0 s1: fitted
+[     8.0s] [2020-Q4 D0 s2] re-run in 6.5s (inner 0.531395)
+[     8.3s] 2020-Q4 D0 s2: fitted
+[     8.1s] [2020-Q4 D2 s2] re-run in 0.9s (inner 0.533506)
+[     8.4s] 2020-Q4 D2 s2: fitted
+[     9.5s] [2020-Q4 D2 s1] re-run in 3.7s (inner 0.537392)
+[     9.9s] 2020-Q4 D2 s1: fitted
+[    11.0s] [2020-Q4 D0 s0] re-run in 9.6s (inner 0.530813)
+[    11.2s] 2020-Q4 D0 s0: fitted
+[    11.3s] [2021-Q1 D0 s0] re-run in 3.3s (inner 0.576491)
+[    11.6s] 2021-Q1 D0 s0: fitted
+[    11.7s] [2021-Q1 D0 s2] re-run in 2.2s (inner 0.575357)
+[    12.1s] 2021-Q1 D0 s2: fitted
+[    15.4s] [2021-Q1 D0 s1] re-run in 7.3s (inner 0.574097)
+[    15.7s] 2021-Q1 D0 s1: fitted
+[    20.1s] [2021-Q2 D0 s0] re-run in 4.7s (inner 0.496025)
+[    20.4s] 2021-Q2 D0 s0: fitted
+[    23.0s] [2021-Q1 D2 s0] re-run in 12.1s (inner 0.544376)
+[    23.3s] 2021-Q1 D2 s0: fitted
+[    23.5s] [2021-Q1 D2 s2] re-run in 11.8s (inner 0.547854)
+[    23.9s] 2021-Q1 D2 s2: fitted
+[    23.8s] [2021-Q1 D2 s1] re-run in 12.5s (inner 0.547005)
+[    24.1s] 2021-Q1 D2 s1: fitted
+[    25.6s] [2021-Q2 D0 s2] re-run in 2.6s (inner 0.496744)
+[    25.9s] 2021-Q2 D0 s2: fitted
+[    29.7s] [2021-Q2 D0 s1] re-run in 9.6s (inner 0.497912)
+[    30.0s] 2021-Q2 D0 s1: fitted
+[    33.4s] [2021-Q3 D0 s0] re-run in 3.8s (inner 0.488182)
+[    33.7s] 2021-Q3 D0 s0: fitted
+[    37.1s] [2021-Q2 D2 s0] re-run in 13.5s (inner 0.469757)
+[    37.4s] 2021-Q2 D2 s0: fitted
+[    37.5s] [2021-Q3 D0 s1] re-run in 4.1s (inner 0.486517)
+[    37.8s] 2021-Q3 D0 s1: fitted
+[    37.9s] [2021-Q2 D2 s2] re-run in 12.3s (inner 0.475864)
+[    38.2s] 2021-Q2 D2 s2: fitted
+[    38.0s] [2021-Q2 D2 s1] re-run in 14.2s (inner 0.473017)
+[    38.3s] 2021-Q2 D2 s1: fitted
+[    40.3s] [2021-Q3 D0 s2] re-run in 3.2s (inner 0.484358)
+[    40.6s] 2021-Q3 D0 s2: fitted
+[    57.9s] [2021-Q3 D2 s2] re-run in 19.9s (inner 0.451754)
+[    58.3s] 2021-Q3 D2 s2: fitted
+[    58.7s] [2021-Q3 D2 s1] re-run in 20.7s (inner 0.457278)
+[    58.9s] 2021-Q3 D2 s1: fitted
+[    58.8s] [2021-Q3 D2 s0] re-run in 21.2s (inner 0.456715)
+[    59.1s] 2021-Q3 D2 s0: fitted
+[    59.2s] checks: 24/24 passed
+[    61.6s] done: RI* = D0; RI* (RI-D0) - 7-day median [primary]: robust

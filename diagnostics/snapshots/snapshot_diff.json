@@ -1,0 +1,9 @@
+{
+ "pre": "diagnostics/snapshots/pre_tree.json",
+ "post": "diagnostics/snapshots/post_tree.json",
+ "changed": [],
+ "added": [],
+ "removed": [],
+ "env_trees_identical": true,
+ "violation": false
+}

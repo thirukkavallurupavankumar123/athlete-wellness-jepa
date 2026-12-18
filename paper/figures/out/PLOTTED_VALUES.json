@@ -1,0 +1,2634 @@
+{
+"Figure 2": [
+[
+"SoccerMon V2-INC primary mean",
+0.4721603106556282
+],
+[
+"SoccerMon V2-INC primary seed 0",
+0.47021383241234155
+],
+[
+"SoccerMon V2-INC primary seed 1",
+0.4762772517620254
+],
+[
+"SoccerMon V2-INC primary seed 2",
+0.4699898477925178
+],
+[
+"SoccerMon V1 final primary mean",
+0.47700624719077866
+],
+[
+"SoccerMon V1 final primary seed 0",
+0.4778789619489784
+],
+[
+"SoccerMon V1 final primary seed 1",
+0.47635822270399525
+],
+[
+"SoccerMon V1 final primary seed 2",
+0.47678155691936247
+],
+[
+"SoccerMon 7-day median primary mean",
+0.4929553404574021
+],
+[
+"SoccerMon 7-day median primary seed 0",
+0.4929553404574021
+],
+[
+"SoccerMon 7-day mean primary mean",
+0.49858864868498676
+],
+[
+"SoccerMon 7-day mean primary seed 0",
+0.49858864868498676
+],
+[
+"SoccerMon V3 primary mean",
+0.48290973154505057
+],
+[
+"SoccerMon V3 primary seed 0",
+0.4826944671748033
+],
+[
+"SoccerMon V3 primary seed 1",
+0.4839002257131914
+],
+[
+"SoccerMon V3 primary seed 2",
+0.4821345017471569
+],
+[
+"SoccerMon BPB primary mean",
+0.4679609185302163
+],
+[
+"SoccerMon BPB primary seed 0",
+0.46796091853021626
+],
+[
+"SoccerMon Elastic Net primary mean",
+0.4596750283365266
+],
+[
+"SoccerMon Elastic Net primary seed 0",
+0.4596750283365266
+],
+[
+"SoccerMon LightGBM primary mean",
+0.46544969129948655
+],
+[
+"SoccerMon LightGBM primary seed 0",
+0.46782858327977866
+],
+[
+"SoccerMon LightGBM primary seed 1",
+0.46547286309305586
+],
+[
+"SoccerMon LightGBM primary seed 2",
+0.46304762752562506
+],
+[
+"SoccerMon Wellness-only primary mean",
+0.47970948362223786
+],
+[
+"SoccerMon Wellness-only primary seed 0",
+0.4805496223411232
+],
+[
+"SoccerMon Wellness-only primary seed 1",
+0.4807989930930733
+],
+[
+"SoccerMon Wellness-only primary seed 2",
+0.47777983543251706
+],
+[
+"SoccerMon V2-INC secondary mean",
+0.7204366254330191
+],
+[
+"SoccerMon V2-INC secondary seed 0",
+0.7172733091902325
+],
+[
+"SoccerMon V2-INC secondary seed 1",
+0.724934334084373
+],
+[
+"SoccerMon V2-INC secondary seed 2",
+0.7191022330244516
+],
+[
+"SoccerMon V1 final secondary mean",
+0.7267252148916972
+],
+[
+"SoccerMon V1 final secondary seed 0",
+0.7274084134934241
+],
+[
+"SoccerMon V1 final secondary seed 1",
+0.7264737010163276
+],
+[
+"SoccerMon V1 final secondary seed 2",
+0.7262935301653399
+],
+[
+"SoccerMon 7-day median secondary mean",
+0.7879779176009782
+],
+[
+"SoccerMon 7-day median secondary seed 0",
+0.7879779176009782
+],
+[
+"SoccerMon 7-day mean secondary mean",
+0.7493072534633025
+],
+[
+"SoccerMon 7-day mean secondary seed 0",
+0.7493072534633025
+],
+[
+"SoccerMon V3 secondary mean",
+0.7420537801676083
+],
+[
+"SoccerMon V3 secondary seed 0",
+0.7406209459247752
+],
+[
+"SoccerMon V3 secondary seed 1",
+0.7427670585555904
+],
+[
+"SoccerMon V3 secondary seed 2",
+0.7427733360224591
+],
+[
+"SoccerMon BPB secondary mean",
+0.733814545461343
+],
+[
+"SoccerMon BPB secondary seed 0",
+0.733814545461343
+],
+[
+"SoccerMon Elastic Net secondary mean",
+0.7173877475230538
+],
+[
+"SoccerMon Elastic Net secondary seed 0",
+0.7173877475230538
+],
+[
+"SoccerMon LightGBM secondary mean",
+0.7275541690360546
+],
+[
+"SoccerMon LightGBM secondary seed 0",
+0.7296618480596673
+],
+[
+"SoccerMon LightGBM secondary seed 1",
+0.7265572691199489
+],
+[
+"SoccerMon LightGBM secondary seed 2",
+0.7264433899285481
+],
+[
+"SoccerMon Wellness-only secondary mean",
+0.7291658137383262
+],
+[
+"SoccerMon Wellness-only secondary seed 0",
+0.7308384475795069
+],
+[
+"SoccerMon Wellness-only secondary seed 1",
+0.7303926675109124
+],
+[
+"SoccerMon Wellness-only secondary seed 2",
+0.7262663261245593
+],
+[
+"PMData M0 (V2 recipe) primary mean",
+0.5340818486417237
+],
+[
+"PMData M0 (V2 recipe) primary seed 0",
+0.5335135937800227
+],
+[
+"PMData M0 (V2 recipe) primary seed 1",
+0.5366140865215078
+],
+[
+"PMData M0 (V2 recipe) primary seed 2",
+0.5321178656236405
+],
+[
+"PMData M1 (+Fitbit) primary mean",
+0.5325239751271087
+],
+[
+"PMData M1 (+Fitbit) primary seed 0",
+0.5284474867945318
+],
+[
+"PMData M1 (+Fitbit) primary seed 1",
+0.5322117325515713
+],
+[
+"PMData M1 (+Fitbit) primary seed 2",
+0.536912706035223
+],
+[
+"PMData 7-day median primary mean",
+0.5577928446840388
+],
+[
+"PMData 7-day median primary seed 0",
+0.5577928446840388
+],
+[
+"PMData 7-day mean primary mean",
+0.551837325690475
+],
+[
+"PMData 7-day mean primary seed 0",
+0.551837325690475
+],
+[
+"PMData Persistence primary mean",
+0.6304619282821933
+],
+[
+"PMData Persistence primary seed 0",
+0.6304619282821933
+],
+[
+"PMData BPB primary mean",
+0.5182855917376031
+],
+[
+"PMData BPB primary seed 0",
+0.5182855917376031
+],
+[
+"PMData Elastic Net primary mean",
+0.5190036182851379
+],
+[
+"PMData Elastic Net primary seed 0",
+0.5190036182851379
+],
+[
+"PMData LightGBM primary mean",
+0.532103346181184
+],
+[
+"PMData LightGBM primary seed 0",
+0.5338909033496786
+],
+[
+"PMData LightGBM primary seed 1",
+0.5330254318216949
+],
+[
+"PMData LightGBM primary seed 2",
+0.5293937033721785
+],
+[
+"PMData Wellness-only primary mean",
+0.5315182805464352
+],
+[
+"PMData Wellness-only primary seed 0",
+0.5301445749443388
+],
+[
+"PMData Wellness-only primary seed 1",
+0.5314507110784465
+],
+[
+"PMData Wellness-only primary seed 2",
+0.5329595556165203
+],
+[
+"PMData M0 (V2 recipe) secondary mean",
+0.7723230232273791
+],
+[
+"PMData M0 (V2 recipe) secondary seed 0",
+0.772226382291623
+],
+[
+"PMData M0 (V2 recipe) secondary seed 1",
+0.769297624879215
+],
+[
+"PMData M0 (V2 recipe) secondary seed 2",
+0.7754450625112992
+],
+[
+"PMData M1 (+Fitbit) secondary mean",
+0.7714389944538073
+],
+[
+"PMData M1 (+Fitbit) secondary seed 0",
+0.7702594417222774
+],
+[
+"PMData M1 (+Fitbit) secondary seed 1",
+0.7676891701921753
+],
+[
+"PMData M1 (+Fitbit) secondary seed 2",
+0.7763683714469691
+],
+[
+"PMData 7-day median secondary mean",
+0.8434594056383012
+],
+[
+"PMData 7-day median secondary seed 0",
+0.8434594056383012
+],
+[
+"PMData 7-day mean secondary mean",
+0.8000970825650582
+],
+[
+"PMData 7-day mean secondary seed 0",
+0.8000970825650582
+],
+[
+"PMData Persistence secondary mean",
+0.9682474432951318
+],
+[
+"PMData Persistence secondary seed 0",
+0.9682474432951318
+],
+[
+"PMData BPB secondary mean",
+0.7805425631532164
+],
+[
+"PMData BPB secondary seed 0",
+0.7805425631532164
+],
+[
+"PMData Elastic Net secondary mean",
+0.7667701817341799
+],
+[
+"PMData Elastic Net secondary seed 0",
+0.7667701817341799
+],
+[
+"PMData LightGBM secondary mean",
+0.7977575251936274
+],
+[
+"PMData LightGBM secondary seed 0",
+0.797595396719773
+],
+[
+"PMData LightGBM secondary seed 1",
+0.7984509278117031
+],
+[
+"PMData LightGBM secondary seed 2",
+0.7972262510494059
+],
+[
+"PMData Wellness-only secondary mean",
+0.7699608152267867
+],
+[
+"PMData Wellness-only secondary seed 0",
+0.7676278789624349
+],
+[
+"PMData Wellness-only secondary seed 1",
+0.7694913784730738
+],
+[
+"PMData Wellness-only secondary seed 2",
+0.7727631882448518
+]
+],
+"Figure 3": [
+[
+"SoccerMon primary med3",
+0.5328675843913127
+],
+[
+"SoccerMon primary med7",
+0.4929553404574021
+],
+[
+"SoccerMon primary med14",
+0.475269169669287
+],
+[
+"SoccerMon primary med28",
+0.4715866857157378
+],
+[
+"SoccerMon primary ewm3",
+0.47479057715480755
+],
+[
+"SoccerMon primary ewm7",
+0.4702578910937925
+],
+[
+"SoccerMon primary ewm14",
+0.47010003863448757
+],
+[
+"SoccerMon primary V2",
+0.4721603106556282
+],
+[
+"SoccerMon primary EN",
+0.4596750283365266
+],
+[
+"SoccerMon primary BPB",
+0.4679609185302163
+],
+[
+"SoccerMon secondary med3",
+0.827615264607347
+],
+[
+"SoccerMon secondary med7",
+0.7879779176009782
+],
+[
+"SoccerMon secondary med14",
+0.77077464086193
+],
+[
+"SoccerMon secondary med28",
+0.7679380875542735
+],
+[
+"SoccerMon secondary ewm3",
+0.7270735880200817
+],
+[
+"SoccerMon secondary ewm7",
+0.7142512106656612
+],
+[
+"SoccerMon secondary ewm14",
+0.7142267305293853
+],
+[
+"SoccerMon secondary V2",
+0.7204366254330191
+],
+[
+"SoccerMon secondary EN",
+0.7173877475230538
+],
+[
+"SoccerMon secondary BPB",
+0.733814545461343
+],
+[
+"PMData primary med3",
+0.5813265900479988
+],
+[
+"PMData primary med7",
+0.5577928446840387
+],
+[
+"PMData primary med14",
+0.5244674267998547
+],
+[
+"PMData primary med28",
+0.5186970742331792
+],
+[
+"PMData primary ewm3",
+0.5199422188862175
+],
+[
+"PMData primary ewm7",
+0.5101260953454895
+],
+[
+"PMData primary ewm14",
+0.5094762731344028
+],
+[
+"PMData primary V2",
+0.5340818486417237
+],
+[
+"PMData primary EN",
+0.5190036182851379
+],
+[
+"PMData primary BPB",
+0.5182855917376031
+],
+[
+"PMData secondary med3",
+0.8682900688318518
+],
+[
+"PMData secondary med7",
+0.8434594056383012
+],
+[
+"PMData secondary med14",
+0.8150985395390887
+],
+[
+"PMData secondary med28",
+0.80874817864276
+],
+[
+"PMData secondary ewm3",
+0.7693008277799915
+],
+[
+"PMData secondary ewm7",
+0.7519944206265312
+],
+[
+"PMData secondary ewm14",
+0.7518958978846166
+],
+[
+"PMData secondary V2",
+0.7723230232273791
+],
+[
+"PMData secondary EN",
+0.7667701817341799
+],
+[
+"PMData secondary BPB",
+0.7805425631532164
+]
+],
+"Figure 4": [
+[
+"RI V2-INC − 7-day median primary estimate",
+-0.020795029801773807
+],
+[
+"RI V2-INC − 7-day median primary CI 0",
+-0.029001975093944702
+],
+[
+"RI V2-INC − 7-day median primary CI 1",
+-0.013543370032225641
+],
+[
+"RI V2-INC − 7-day median secondary estimate",
+-0.0675412921679592
+],
+[
+"RI V2-INC − 7-day median secondary CI 0",
+-0.07915476190201591
+],
+[
+"RI V2-INC − 7-day median secondary CI 1",
+-0.056090398001967
+],
+[
+"L2 − L0 (supervised − JEPA) primary estimate",
+-0.0012365724628280034
+],
+[
+"L2 − L0 (supervised − JEPA) primary CI 0",
+-0.0035792166560271155
+],
+[
+"L2 − L0 (supervised − JEPA) primary CI 1",
+0.001083535207882312
+],
+[
+"L2 − L0 (supervised − JEPA) secondary estimate",
+-0.0002317072408153098
+],
+[
+"L2 − L0 (supervised − JEPA) secondary CI 0",
+-0.0016754295456313667
+],
+[
+"L2 − L0 (supervised − JEPA) secondary CI 1",
+0.0013825699265996836
+],
+[
+"X1 V2-INC − V1 final primary estimate",
+-0.004077636167743613
+],
+[
+"X1 V2-INC − V1 final primary CI 0",
+-0.006439714541044949
+],
+[
+"X1 V2-INC − V1 final primary CI 1",
+-0.0018063138202562463
+],
+[
+"X1 V2-INC − V1 final secondary estimate",
+-0.0045891683472962935
+],
+[
+"X1 V2-INC − V1 final secondary CI 0",
+-0.0071386039419161565
+],
+[
+"X1 V2-INC − V1 final secondary CI 1",
+-0.002105111347964369
+],
+[
+"X2 V2-INC − 7-day median primary estimate",
+-0.0006294108624652697
+],
+[
+"X2 V2-INC − 7-day median primary CI 0",
+-0.010122881035207965
+],
+[
+"X2 V2-INC − 7-day median primary CI 1",
+0.00846274572872084
+],
+[
+"X2 V2-INC − 7-day median secondary estimate",
+-0.04585114432564798
+],
+[
+"X2 V2-INC − 7-day median secondary CI 0",
+-0.05944819378313385
+],
+[
+"X2 V2-INC − 7-day median secondary CI 1",
+-0.03297369477396264
+],
+[
+"X3 N − V2-INC primary estimate",
+-0.002748850426100513
+],
+[
+"X3 N − V2-INC primary CI 0",
+-0.004952658459369428
+],
+[
+"X3 N − V2-INC primary CI 1",
+-0.0006190486715149386
+],
+[
+"X3 N − V2-INC secondary estimate",
+1.1272811683282757e-05
+],
+[
+"X3 N − V2-INC secondary CI 0",
+-0.0025207892366968542
+],
+[
+"X3 N − V2-INC secondary CI 1",
+0.0029977877968181328
+],
+[
+"V3 − V2 final primary estimate",
+0.01074942088942235
+],
+[
+"V3 − V2 final primary CI 0",
+0.004596657879867239
+],
+[
+"V3 − V2 final primary CI 1",
+0.017145279420244755
+],
+[
+"V3 − V2 final secondary estimate",
+0.021617154734589167
+],
+[
+"V3 − V2 final secondary CI 0",
+0.015395674126433868
+],
+[
+"V3 − V2 final secondary CI 1",
+0.028276538427328066
+],
+[
+"C1 M1 − M0 primary estimate",
+-0.0015578735146149457
+],
+[
+"C1 M1 − M0 primary CI 0",
+-0.005328227255270776
+],
+[
+"C1 M1 − M0 primary CI 1",
+0.0016747646858719938
+],
+[
+"C1 M1 − M0 secondary estimate",
+-0.0008840287735718752
+],
+[
+"C1 M1 − M0 secondary CI 0",
+-0.0041024901628889995
+],
+[
+"C1 M1 − M0 secondary CI 1",
+0.0015581355909798644
+],
+[
+"C2 M0 − 7-day median primary estimate",
+-0.023710996042315108
+],
+[
+"C2 M0 − 7-day median primary CI 0",
+-0.03559057690069721
+],
+[
+"C2 M0 − 7-day median primary CI 1",
+-0.012346940511335185
+],
+[
+"C2 M0 − 7-day median secondary estimate",
+-0.07113638241092214
+],
+[
+"C2 M0 − 7-day median secondary CI 0",
+-0.0898804901304197
+],
+[
+"C2 M0 − 7-day median secondary CI 1",
+-0.05179296959623977
+],
+[
+"C3 M1 − 7-day median primary estimate",
+-0.025268869556930057
+],
+[
+"C3 M1 − 7-day median primary CI 0",
+-0.036369577196470555
+],
+[
+"C3 M1 − 7-day median primary CI 1",
+-0.015479186375825122
+],
+[
+"C3 M1 − 7-day median secondary estimate",
+-0.07202041118449402
+],
+[
+"C3 M1 − 7-day median secondary CI 0",
+-0.09076921636086166
+],
+[
+"C3 M1 − 7-day median secondary CI 1",
+-0.05190165402444005
+],
+[
+"C1 M1 − M0 primary estimate",
+0.004287350341129474
+],
+[
+"C1 M1 − M0 primary CI 0",
+0.0014309393867593361
+],
+[
+"C1 M1 − M0 primary CI 1",
+0.007239262942962391
+],
+[
+"C1 M1 − M0 secondary estimate",
+0.0036612209431095798
+],
+[
+"C1 M1 − M0 secondary CI 0",
+0.0007230698933514935
+],
+[
+"C1 M1 − M0 secondary CI 1",
+0.006809388947631642
+],
+[
+"C2 M0 − 7-day median primary estimate",
+-0.027958200326202796
+],
+[
+"C2 M0 − 7-day median primary CI 0",
+-0.04206938061082295
+],
+[
+"C2 M0 − 7-day median primary CI 1",
+-0.015245595207478558
+],
+[
+"C2 M0 − 7-day median secondary estimate",
+-0.07546566939269778
+],
+[
+"C2 M0 − 7-day median secondary CI 0",
+-0.09551979820295567
+],
+[
+"C2 M0 − 7-day median secondary CI 1",
+-0.05447464623349481
+],
+[
+"C3 M1 − 7-day median primary estimate",
+-0.023670849985073322
+],
+[
+"C3 M1 − 7-day median primary CI 0",
+-0.036845345991489795
+],
+[
+"C3 M1 − 7-day median primary CI 1",
+-0.011464337149492276
+],
+[
+"C3 M1 − 7-day median secondary estimate",
+-0.0718044484495882
+],
+[
+"C3 M1 − 7-day median secondary CI 0",
+-0.08955192464174334
+],
+[
+"C3 M1 − 7-day median secondary CI 1",
+-0.05261152133719088
+],
+[
+"S1 V2 − BPB primary estimate",
+0.0041993921254119045
+],
+[
+"S1 V2 − BPB primary CI 0",
+-0.0011734854511704297
+],
+[
+"S1 V2 − BPB primary CI 1",
+0.009356853373810472
+],
+[
+"S1 V2 − BPB secondary estimate",
+-0.01337792002832386
+],
+[
+"S1 V2 − BPB secondary CI 0",
+-0.019522456388783076
+],
+[
+"S1 V2 − BPB secondary CI 1",
+-0.007183709792774873
+],
+[
+"S2 V2 − Elastic Net primary estimate",
+0.012485282319101567
+],
+[
+"S2 V2 − Elastic Net primary CI 0",
+0.0057614226869297635
+],
+[
+"S2 V2 − Elastic Net primary CI 1",
+0.01851593573452672
+],
+[
+"S2 V2 − Elastic Net secondary estimate",
+0.0030488779099652895
+],
+[
+"S2 V2 − Elastic Net secondary CI 0",
+-0.005374306118374695
+],
+[
+"S2 V2 − Elastic Net secondary CI 1",
+0.011490062698112235
+],
+[
+"S3 V2 − LightGBM primary estimate",
+0.0067106193561417195
+],
+[
+"S3 V2 − LightGBM primary CI 0",
+-0.0034655466376009685
+],
+[
+"S3 V2 − LightGBM primary CI 1",
+0.015101341077020663
+],
+[
+"S3 V2 − LightGBM secondary estimate",
+-0.007117543603035641
+],
+[
+"S3 V2 − LightGBM secondary CI 0",
+-0.01657426670893312
+],
+[
+"S3 V2 − LightGBM secondary CI 1",
+0.001521215134959669
+],
+[
+"S4 V2 − wellness-only primary estimate",
+-0.007549172966609622
+],
+[
+"S4 V2 − wellness-only primary CI 0",
+-0.010388427760413944
+],
+[
+"S4 V2 − wellness-only primary CI 1",
+-0.004739907898222533
+],
+[
+"S4 V2 − wellness-only secondary estimate",
+-0.008729188305307166
+],
+[
+"S4 V2 − wellness-only secondary CI 0",
+-0.011674715242035045
+],
+[
+"S4 V2 − wellness-only secondary CI 1",
+-0.006089395934300486
+],
+[
+"S1 V2 − BPB primary estimate",
+0.015796256904120516
+],
+[
+"S1 V2 − BPB primary CI 0",
+-0.0023127519096320806
+],
+[
+"S1 V2 − BPB primary CI 1",
+0.03543006198019881
+],
+[
+"S1 V2 − BPB secondary estimate",
+-0.00821953992583722
+],
+[
+"S1 V2 − BPB secondary CI 0",
+-0.024362190978177278
+],
+[
+"S1 V2 − BPB secondary CI 1",
+0.008108365225317963
+],
+[
+"S2 V2 − Elastic Net primary estimate",
+0.015078230356585755
+],
+[
+"S2 V2 − Elastic Net primary CI 0",
+-0.00024964228484809016
+],
+[
+"S2 V2 − Elastic Net primary CI 1",
+0.03178311790203081
+],
+[
+"S2 V2 − Elastic Net secondary estimate",
+0.005552841493199255
+],
+[
+"S2 V2 − Elastic Net secondary CI 0",
+-0.008727777773728166
+],
+[
+"S2 V2 − Elastic Net secondary CI 1",
+0.0198460578134898
+],
+[
+"S3 V2 − LightGBM primary estimate",
+0.0019785024605396013
+],
+[
+"S3 V2 − LightGBM primary CI 0",
+-0.022981078228743828
+],
+[
+"S3 V2 − LightGBM primary CI 1",
+0.02700815799497947
+],
+[
+"S3 V2 − LightGBM secondary estimate",
+-0.025434501966248232
+],
+[
+"S3 V2 − LightGBM secondary CI 0",
+-0.05419711089571523
+],
+[
+"S3 V2 − LightGBM secondary CI 1",
+0.001622106789259528
+],
+[
+"S4 V2 − wellness-only primary estimate",
+0.002563568095288388
+],
+[
+"S4 V2 − wellness-only primary CI 0",
+-0.004013888144019085
+],
+[
+"S4 V2 − wellness-only primary CI 1",
+0.00880080123111898
+],
+[
+"S4 V2 − wellness-only secondary estimate",
+0.0023622080005922114
+],
+[
+"S4 V2 − wellness-only secondary CI 0",
+-0.0007353673960899036
+],
+[
+"S4 V2 − wellness-only secondary CI 1",
+0.005443558105917859
+],
+[
+"A1 estimate",
+-0.0011106465916952074
+],
+[
+"A1 CI 0",
+-0.014698184338533406
+],
+[
+"A1 CI 1",
+0.012590984065534097
+]
+],
+"Figure 5": [
+[
+"a V2-INC stable",
+0.0621732825309226
+],
+[
+"a V2-INC middle",
+0.26222016099857126
+],
+[
+"a V2-INC big swing",
+1.2326400945282898
+],
+[
+"a V1 final stable",
+0.05540824198209028
+],
+[
+"a V1 final middle",
+0.2598353503598101
+],
+[
+"a V1 final big swing",
+1.2567458349503249
+],
+[
+"a 7-day median stable",
+0.022623808128391706
+],
+[
+"a 7-day median middle",
+0.2597110125774276
+],
+[
+"a 7-day median big swing",
+1.346359746991345
+],
+[
+"a 7-day mean stable",
+0.018294687869073532
+],
+[
+"a 7-day mean middle",
+0.2558624419856328
+],
+[
+"a 7-day mean big swing",
+1.3720621509579205
+],
+[
+"b readiness S1_V2",
+0.6367398618592697
+],
+[
+"b readiness S1_V2 CI 0",
+0.6093362527153365
+],
+[
+"b readiness S1_V2 CI 1",
+0.6680146141269345
+],
+[
+"b readiness S2_SD7",
+0.5531257620126505
+],
+[
+"b readiness S2_SD7 CI 0",
+0.5224974096925257
+],
+[
+"b readiness S2_SD7 CI 1",
+0.5862546152236391
+],
+[
+"b fatigue S1_V2",
+0.5778836312560555
+],
+[
+"b fatigue S1_V2 CI 0",
+0.551904139690691
+],
+[
+"b fatigue S1_V2 CI 1",
+0.6040241381319729
+],
+[
+"b fatigue S2_SD7",
+0.5914123515325584
+],
+[
+"b fatigue S2_SD7 CI 0",
+0.5740326300790592
+],
+[
+"b fatigue S2_SD7 CI 1",
+0.6091468742439882
+],
+[
+"b sleep_duration S1_V2",
+0.5541997916077355
+],
+[
+"b sleep_duration S1_V2 CI 0",
+0.5372167661626015
+],
+[
+"b sleep_duration S1_V2 CI 1",
+0.5719234356357142
+],
+[
+"b sleep_duration S2_SD7",
+0.5146149668992369
+],
+[
+"b sleep_duration S2_SD7 CI 0",
+0.4929985225190948
+],
+[
+"b sleep_duration S2_SD7 CI 1",
+0.5362892083502149
+],
+[
+"b sleep_quality S1_V2",
+0.5536350011932938
+],
+[
+"b sleep_quality S1_V2 CI 0",
+0.5195445745325022
+],
+[
+"b sleep_quality S1_V2 CI 1",
+0.5867656537351446
+],
+[
+"b sleep_quality S2_SD7",
+0.5216247069387516
+],
+[
+"b sleep_quality S2_SD7 CI 0",
+0.494636888087209
+],
+[
+"b sleep_quality S2_SD7 CI 1",
+0.5496718268829823
+],
+[
+"b stress S1_V2",
+0.5422781377475678
+],
+[
+"b stress S1_V2 CI 0",
+0.5205520121833164
+],
+[
+"b stress S1_V2 CI 1",
+0.564312777456899
+],
+[
+"b stress S2_SD7",
+0.6129182474378339
+],
+[
+"b stress S2_SD7 CI 0",
+0.5849491572848727
+],
+[
+"b stress S2_SD7 CI 1",
+0.6417840182822668
+],
+[
+"b mood S1_V2",
+0.5433664669868705
+],
+[
+"b mood S1_V2 CI 0",
+0.5157808000623579
+],
+[
+"b mood S1_V2 CI 1",
+0.574200866215133
+],
+[
+"b mood S2_SD7",
+0.6210707353799327
+],
+[
+"b mood S2_SD7 CI 0",
+0.598611434384907
+],
+[
+"b mood S2_SD7 CI 1",
+0.6437712593271329
+],
+[
+"b pooled S1_V2",
+0.5680171484417987
+],
+[
+"b pooled S1_V2 CI 0",
+0.5543986874316782
+],
+[
+"b pooled S1_V2 CI 1",
+0.5801872801224364
+],
+[
+"b pooled S2_SD7",
+0.569127795033494
+],
+[
+"b pooled S2_SD7 CI 0",
+0.557206621692693
+],
+[
+"b pooled S2_SD7 CI 1",
+0.5812894062802163
+],
+[
+"c 80% min",
+0.5259497057249866
+],
+[
+"c 80% p10",
+0.6638985088985089
+],
+[
+"c 80% p25",
+0.7133401019270584
+],
+[
+"c 80% p50",
+0.8015913508260447
+],
+[
+"c 80% p75",
+0.8736109098811937
+],
+[
+"c 80% p90",
+0.9152975355640153
+],
+[
+"c 80% window level",
+0.8081147593117182
+],
+[
+"c 80% window CI 0",
+0.777675809445039
+],
+[
+"c 80% window CI 1",
+0.8363778095402379
+],
+[
+"c 80% nominal",
+0.8
+],
+[
+"c 90% min",
+0.6816479400749063
+],
+[
+"c 90% p10",
+0.8113564213564214
+],
+[
+"c 90% p25",
+0.8640194654640881
+],
+[
+"c 90% p50",
+0.9040422118308886
+],
+[
+"c 90% p75",
+0.9460408684546616
+],
+[
+"c 90% p90",
+0.9668658709351745
+],
+[
+"c 90% window level",
+0.9077169961789298
+],
+[
+"c 90% window CI 0",
+0.8894330348912983
+],
+[
+"c 90% window CI 1",
+0.9244263619191088
+],
+[
+"c 90% nominal",
+0.9
+]
+],
+"Supplementary Figure S1": [
+[
+"V2-INC − 7-day median SoccerMon 2020-Q4 estimate",
+-0.019136819494441737
+],
+[
+"V2-INC − 7-day median SoccerMon 2020-Q4 CI 0",
+-0.029564653600674846
+],
+[
+"V2-INC − 7-day median SoccerMon 2020-Q4 CI 1",
+-0.008973773319804562
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q1 estimate",
+-0.018609681874900752
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q1 CI 0",
+-0.030948242077732228
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q1 CI 1",
+-0.005950506740680266
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q2 estimate",
+-0.016583268288844544
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q2 CI 0",
+-0.025331437376042903
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q2 CI 1",
+-0.00747875371096015
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q3 estimate",
+-0.028850349548908194
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q3 CI 0",
+-0.039856009485534194
+],
+[
+"V2-INC − 7-day median SoccerMon 2021-Q3 CI 1",
+-0.01815283768557493
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2020-Q4 estimate",
+0.00383163067889869
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2020-Q4 CI 0",
+0.00034322465438850155
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2020-Q4 CI 1",
+0.007542993838852625
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q1 estimate",
+-0.006760487844875762
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q1 CI 0",
+-0.012066233279777407
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q1 CI 1",
+-0.0022356402939326774
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q2 estimate",
+-0.0009108262483720209
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q2 CI 0",
+-0.005091815853562472
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q2 CI 1",
+0.002984778823512076
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q3 estimate",
+-0.0011066064369629203
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q3 CI 0",
+-0.0059124494360466425
+],
+[
+"Supervised-only (L2) − JEPA (L0 = V2-INC) SoccerMon 2021-Q3 CI 1",
+0.0031388370856048095
+],
+[
+"V3 − V2 final SoccerMon 2020-Q4 estimate",
+0.013153043720742608
+],
+[
+"V3 − V2 final SoccerMon 2020-Q4 CI 0",
+0.003027249544708122
+],
+[
+"V3 − V2 final SoccerMon 2020-Q4 CI 1",
+0.026196604418040406
+],
+[
+"V3 − V2 final SoccerMon 2021-Q1 estimate",
+0.017064927971220945
+],
+[
+"V3 − V2 final SoccerMon 2021-Q1 CI 0",
+0.006909259145381704
+],
+[
+"V3 − V2 final SoccerMon 2021-Q1 CI 1",
+0.02617842266342598
+],
+[
+"V3 − V2 final SoccerMon 2021-Q2 estimate",
+-4.893322987281623e-05
+],
+[
+"V3 − V2 final SoccerMon 2021-Q2 CI 0",
+-0.010048597411342765
+],
+[
+"V3 − V2 final SoccerMon 2021-Q2 CI 1",
+0.009230186794228313
+],
+[
+"V3 − V2 final SoccerMon 2021-Q3 estimate",
+0.012828645095598668
+],
+[
+"V3 − V2 final SoccerMon 2021-Q3 CI 0",
+0.0036897672771031005
+],
+[
+"V3 − V2 final SoccerMon 2021-Q3 CI 1",
+0.023855577375768423
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2020-Q4 estimate",
+0.002701024300133359
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2020-Q4 CI 0",
+-0.00729189621992651
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2020-Q4 CI 1",
+0.017534549997230395
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2020-Q4 estimate",
+0.0019656192502350844
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2020-Q4 CI 0",
+-0.0018828084974841083
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2020-Q4 CI 1",
+0.005852073487602086
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q1 estimate",
+-0.018280834036734972
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q1 CI 0",
+-0.04427303444748501
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q1 CI 1",
+-0.003848738086464287
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q1 estimate",
+-0.004584299676016812
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q1 CI 0",
+-0.009925080005170039
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q1 CI 1",
+0.0017997971565862614
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q2 estimate",
+-0.007738094387031935
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q2 CI 0",
+-0.011517956805853508
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q2 CI 1",
+-0.003885035683994485
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q2 estimate",
+-0.003167970371630524
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q2 CI 0",
+-0.00848097300993046
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q2 CI 1",
+0.002210783243055037
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q3 estimate",
+-0.006056560282952705
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q3 CI 0",
+-0.012457730722806497
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team A->B 2021-Q3 CI 1",
+0.0006054574666528493
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q3 estimate",
+0.0025400258620495997
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q3 CI 0",
+-0.008880875997074857
+],
+[
+"X1 V2-INC − V1 final SoccerMon cross-team B->A 2021-Q3 CI 1",
+0.01163268253666937
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2020-Q4 estimate",
+0.003954701161738905
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2020-Q4 CI 0",
+-0.020872743417780587
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2020-Q4 CI 1",
+0.02812605968734567
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2020-Q4 estimate",
+0.003931331002785643
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2020-Q4 CI 0",
+-0.012723861139088338
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2020-Q4 CI 1",
+0.02183394457517646
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q1 estimate",
+-0.014843474445924598
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q1 CI 0",
+-0.032157663984937336
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q1 CI 1",
+0.0035748471971204627
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q1 estimate",
+0.02169612366444451
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q1 CI 0",
+-0.0006274544570082033
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q1 CI 1",
+0.043863898913314804
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q2 estimate",
+-0.01621990161594644
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q2 CI 0",
+-0.0316846772555852
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q2 CI 1",
+0.000675542470994565
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q2 estimate",
+0.017435385188794283
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q2 CI 0",
+-0.0010702620390600948
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q2 CI 1",
+0.037122107279353535
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q3 estimate",
+-0.024897326380542706
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q3 CI 0",
+-0.04135346197004661
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team A->B 2021-Q3 CI 1",
+-0.01062246998351126
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q3 estimate",
+0.003907874524928245
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q3 CI 0",
+-0.009125198622525265
+],
+[
+"X2 V2-INC − 7-day median SoccerMon cross-team B->A 2021-Q3 CI 1",
+0.017765069971136794
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2020-Q4 estimate",
+-0.010283019792140469
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2020-Q4 CI 0",
+-0.017638733883730526
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2020-Q4 CI 1",
+-0.004441142236229698
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2020-Q4 estimate",
+-0.006045065581129161
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2020-Q4 CI 0",
+-0.009839304037309343
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2020-Q4 CI 1",
+-0.0027708678648753118
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q1 estimate",
+0.003448313296664285
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q1 CI 0",
+-0.006917306155265286
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q1 CI 1",
+0.020255168972634883
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q1 estimate",
+0.0014229058456805
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q1 CI 0",
+-0.005450856024315083
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q1 CI 1",
+0.008327398133613455
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q2 estimate",
+-0.00542983687212284
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q2 CI 0",
+-0.009979791604792896
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q2 CI 1",
+-0.001162337033153645
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q2 estimate",
+-0.00219220346315796
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q2 CI 0",
+-0.005784197492632157
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q2 CI 1",
+0.001486015527496221
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q3 estimate",
+0.0015225823987164433
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q3 CI 0",
+-0.0038456774185772493
+],
+[
+"X3 N − V2-INC SoccerMon cross-team A->B 2021-Q3 CI 1",
+0.006853518512339188
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q3 estimate",
+-0.004434479241314904
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q3 CI 0",
+-0.010460276190148124
+],
+[
+"X3 N − V2-INC SoccerMon cross-team B->A 2021-Q3 CI 1",
+0.0027745183490605076
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Jan estimate",
+0.0015298447717596855
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Jan CI 0",
+-0.0021127215474652378
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Jan CI 1",
+0.004167347991392167
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Feb estimate",
+-0.007135404306060121
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Feb CI 0",
+-0.01414004225454878
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Feb CI 1",
+0.0005299671022725792
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Mar estimate",
+0.007269847369679004
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Mar CI 0",
+0.00021758750812808465
+],
+[
+"C1 M1 − M0 PMData fold A, rule R1 A-Mar CI 1",
+0.014795914162270012
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Jan estimate",
+-0.008602708260463332
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Jan CI 0",
+-0.02551685631678066
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Jan CI 1",
+0.017272297194481524
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Feb estimate",
+-0.0289502717535566
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Feb CI 0",
+-0.051546503508295385
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Feb CI 1",
+-0.007538647596333832
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Mar estimate",
+-0.05205538551035669
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Mar CI 0",
+-0.08590442116616843
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R1 A-Mar CI 1",
+-0.02137556013252077
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Jan estimate",
+-0.007072863488703646
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Jan CI 0",
+-0.022550322068516246
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Jan CI 1",
+0.016192639481235272
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Feb estimate",
+-0.036085676059616725
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Feb CI 0",
+-0.06059946111952469
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Feb CI 1",
+-0.013184801617976319
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Mar estimate",
+-0.044785538140677685
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Mar CI 0",
+-0.07415632332724446
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R1 A-Mar CI 1",
+-0.017417533392414333
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Jan estimate",
+0.006516789586027929
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Jan CI 0",
+0.0022449064352744043
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Jan CI 1",
+0.010710769048983984
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Feb estimate",
+0.004782505068600203
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Feb CI 0",
+-0.0010104632159956312
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Feb CI 1",
+0.010745863828812938
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Mar estimate",
+-0.0032390167074437047
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Mar CI 0",
+-0.014537234738194287
+],
+[
+"C1 M1 − M0 PMData fold A, rule R0 A-Mar CI 1",
+0.006762074950994423
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Jan estimate",
+-0.01596700130087311
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Jan CI 0",
+-0.03018077890511377
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Jan CI 1",
+0.0017122729807090141
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Feb estimate",
+-0.03173414961568495
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Feb CI 0",
+-0.05451563461748155
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Feb CI 1",
+-0.009188482562051603
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Mar estimate",
+-0.04392089635800986
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Mar CI 0",
+-0.08137107465724906
+],
+[
+"C2 M0 − 7-day median PMData fold A, rule R0 A-Mar CI 1",
+-0.002277233893546908
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Jan estimate",
+-0.009450211714845181
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Jan CI 0",
+-0.02320111459675559
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Jan CI 1",
+0.008341345873973073
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Feb estimate",
+-0.026951644547084742
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Feb CI 0",
+-0.0471549302521295
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Feb CI 1",
+-0.006756204762649686
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Mar estimate",
+-0.04715991306545356
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Mar CI 0",
+-0.08754994984136316
+],
+[
+"C3 M1 − 7-day median PMData fold A, rule R0 A-Mar CI 1",
+-0.007757654736233031
+],
+[
+"S1 V2 − BPB SoccerMon 2020-Q4 estimate",
+0.014249929906657252
+],
+[
+"S1 V2 − BPB SoccerMon 2020-Q4 CI 0",
+0.006342312379506333
+],
+[
+"S1 V2 − BPB SoccerMon 2020-Q4 CI 1",
+0.02244351180900919
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q1 estimate",
+-0.0002647431199552045
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q1 CI 0",
+-0.008899510720087576
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q1 CI 1",
+0.008593475244867173
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q2 estimate",
+0.012791361126155495
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q2 CI 0",
+0.0024697268643337896
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q2 CI 1",
+0.02322928394909435
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q3 estimate",
+-0.009978979411209926
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q3 CI 0",
+-0.0215142991082572
+],
+[
+"S1 V2 − BPB SoccerMon 2021-Q3 CI 1",
+0.000459795313240218
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2020-Q4 estimate",
+0.011599155401480467
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2020-Q4 CI 0",
+-0.003240912439606933
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2020-Q4 CI 1",
+0.026191170440453784
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q1 estimate",
+0.008244889662249543
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q1 CI 0",
+-0.005617620385544521
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q1 CI 1",
+0.019317436995073767
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q2 estimate",
+0.01901641449100338
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q2 CI 0",
+0.00989862917631743
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q2 CI 1",
+0.027841158885087026
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q3 estimate",
+0.011080669721672876
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q3 CI 0",
+0.003934384167641934
+],
+[
+"S2 V2 − Elastic Net SoccerMon 2021-Q3 CI 1",
+0.018919252671237594
+],
+[
+"S3 V2 − LightGBM SoccerMon 2020-Q4 estimate",
+0.00428426467424062
+],
+[
+"S3 V2 − LightGBM SoccerMon 2020-Q4 CI 0",
+-0.018064743147360344
+],
+[
+"S3 V2 − LightGBM SoccerMon 2020-Q4 CI 1",
+0.022531371432929503
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q1 estimate",
+0.0018199686222621074
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q1 CI 0",
+-0.010926329244690329
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q1 CI 1",
+0.012997209844842955
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q2 estimate",
+0.013022419504926667
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q2 CI 0",
+-0.0006525802887463269
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q2 CI 1",
+0.02514729922602272
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q3 estimate",
+0.0077158246231374805
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q3 CI 0",
+-0.001979495695310521
+],
+[
+"S3 V2 − LightGBM SoccerMon 2021-Q3 CI 1",
+0.016144109126876874
+],
+[
+"S4 V2 − wellness-only SoccerMon 2020-Q4 estimate",
+-0.007636117626230023
+],
+[
+"S4 V2 − wellness-only SoccerMon 2020-Q4 CI 0",
+-0.013573750888783794
+],
+[
+"S4 V2 − wellness-only SoccerMon 2020-Q4 CI 1",
+-0.00022950855596716628
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q1 estimate",
+-0.0014438126101892032
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q1 CI 0",
+-0.006238770729265589
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q1 CI 1",
+0.0034754005474131413
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q2 estimate",
+-0.010667712682723532
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q2 CI 0",
+-0.014690556738939953
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q2 CI 1",
+-0.0067394837602321395
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q3 estimate",
+-0.010449048947295732
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q3 CI 0",
+-0.01663902899791488
+],
+[
+"S4 V2 − wellness-only SoccerMon 2021-Q3 CI 1",
+-0.004710098871042824
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Jan estimate",
+0.0380836607986492
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Jan CI 0",
+0.010411301148441724
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Jan CI 1",
+0.07045769174524326
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Feb estimate",
+0.019006993952997757
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Feb CI 0",
+-2.770377698859805e-05
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Feb CI 1",
+0.03705166406024676
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Mar estimate",
+-0.045905733680782
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Mar CI 0",
+-0.09228005205827176
+],
+[
+"S1 V2 − BPB PMData fold A, rule R1 A-Mar CI 1",
+-0.003964331052204486
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Jan estimate",
+0.01024640137206017
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Jan CI 0",
+-0.022328867927248613
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Jan CI 1",
+0.03957640166266864
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Feb estimate",
+0.017871530314334416
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Feb CI 0",
+-0.0013668458339881778
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Feb CI 1",
+0.03607385886443296
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Mar estimate",
+0.016307108254019848
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Mar CI 0",
+-0.019476727434729554
+],
+[
+"S2 V2 − Elastic Net PMData fold A, rule R1 A-Mar CI 1",
+0.04811710816855183
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Jan estimate",
+-0.004766985354989888
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Jan CI 0",
+-0.0561913010704991
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Jan CI 1",
+0.04102900107222484
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Feb estimate",
+0.002756360597108735
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Feb CI 0",
+-0.013260280332931867
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Feb CI 1",
+0.017129899007998415
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Mar estimate",
+0.009644830412157638
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Mar CI 0",
+-0.03235746559428007
+],
+[
+"S3 V2 − LightGBM PMData fold A, rule R1 A-Mar CI 1",
+0.04862554371008772
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Jan estimate",
+0.008913719052188844
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Jan CI 0",
+0.005449596752069639
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Jan CI 1",
+0.012544142471026587
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Feb estimate",
+0.0006752119617227555
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Feb CI 0",
+-0.00452751630627835
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Feb CI 1",
+0.005394401577719252
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Mar estimate",
+-0.0016426937443382009
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Mar CI 0",
+-0.02337539884210192
+],
+[
+"S4 V2 − wellness-only PMData fold A, rule R1 A-Mar CI 1",
+0.019760023474394792
+]
+],
+"Supplementary Figure S2": [
+[
+"primary 2020-Q4 V2 0.25",
+0.4928005082717106
+],
+[
+"primary 2020-Q4 V2 0.50",
+0.49388137702951357
+],
+[
+"primary 2020-Q4 V2 0.75",
+0.4920551163005005
+],
+[
+"primary 2020-Q4 V2 1.00",
+0.4888233587948297
+],
+[
+"primary 2021-Q1 V2 0.25",
+0.4587975477482664
+],
+[
+"primary 2021-Q1 V2 0.50",
+0.4544610905916633
+],
+[
+"primary 2021-Q1 V2 0.75",
+0.46183761300400233
+],
+[
+"primary 2021-Q1 V2 1.00",
+0.46271291764623257
+],
+[
+"primary 2021-Q2 V2 0.25",
+0.4576990919202899
+],
+[
+"primary 2021-Q2 V2 0.50",
+0.4447697828501485
+],
+[
+"primary 2021-Q2 V2 0.75",
+0.4374562382861404
+],
+[
+"primary 2021-Q2 V2 1.00",
+0.44567497912056514
+],
+[
+"primary 2021-Q3 V2 0.25",
+0.4961908213071282
+],
+[
+"primary 2021-Q3 V2 0.50",
+0.4945400694483762
+],
+[
+"primary 2021-Q3 V2 0.75",
+0.49015334933900556
+],
+[
+"primary 2021-Q3 V2 1.00",
+0.4914299870608856
+],
+[
+"primary 2020-Q4 LGBM 0.25",
+0.49865105115885117
+],
+[
+"primary 2020-Q4 LGBM 0.50",
+0.48469514140690073
+],
+[
+"primary 2020-Q4 LGBM 0.75",
+0.4901434873097335
+],
+[
+"primary 2020-Q4 LGBM 1.00",
+0.4845390941205891
+],
+[
+"primary 2021-Q1 LGBM 0.25",
+0.4802489295846848
+],
+[
+"primary 2021-Q1 LGBM 0.50",
+0.4702843428250212
+],
+[
+"primary 2021-Q1 LGBM 0.75",
+0.4610927923288563
+],
+[
+"primary 2021-Q1 LGBM 1.00",
+0.46089294902397054
+],
+[
+"primary 2021-Q2 LGBM 0.25",
+0.4531005642234602
+],
+[
+"primary 2021-Q2 LGBM 0.50",
+0.44017192844179026
+],
+[
+"primary 2021-Q2 LGBM 0.75",
+0.43356641826032377
+],
+[
+"primary 2021-Q2 LGBM 1.00",
+0.43265255961563837
+],
+[
+"primary 2021-Q3 LGBM 0.25",
+0.4860268988173535
+],
+[
+"primary 2021-Q3 LGBM 0.50",
+0.4890340993391855
+],
+[
+"primary 2021-Q3 LGBM 0.75",
+0.4825745043595718
+],
+[
+"primary 2021-Q3 LGBM 1.00",
+0.4837141624377481
+],
+[
+"secondary 2020-Q4 V2 0.25",
+0.7469516502512894
+],
+[
+"secondary 2020-Q4 V2 0.50",
+0.7452577408806658
+],
+[
+"secondary 2020-Q4 V2 0.75",
+0.7407982444047013
+],
+[
+"secondary 2020-Q4 V2 1.00",
+0.7379540110922543
+],
+[
+"secondary 2021-Q1 V2 0.25",
+0.7036418306211374
+],
+[
+"secondary 2021-Q1 V2 0.50",
+0.6996145923212898
+],
+[
+"secondary 2021-Q1 V2 0.75",
+0.7061509904673904
+],
+[
+"secondary 2021-Q1 V2 1.00",
+0.7072079149124475
+],
+[
+"secondary 2021-Q2 V2 0.25",
+0.6897404791468281
+],
+[
+"secondary 2021-Q2 V2 0.50",
+0.6753945354160775
+],
+[
+"secondary 2021-Q2 V2 0.75",
+0.6681630753513256
+],
+[
+"secondary 2021-Q2 V2 1.00",
+0.6756739800865903
+],
+[
+"secondary 2021-Q3 V2 0.25",
+0.7647157980451027
+],
+[
+"secondary 2021-Q3 V2 0.50",
+0.7638446235665856
+],
+[
+"secondary 2021-Q3 V2 0.75",
+0.7596455256008346
+],
+[
+"secondary 2021-Q3 V2 1.00",
+0.7609105956407842
+],
+[
+"secondary 2020-Q4 LGBM 0.25",
+0.760828879564161
+],
+[
+"secondary 2020-Q4 LGBM 0.50",
+0.7481504539650304
+],
+[
+"secondary 2020-Q4 LGBM 0.75",
+0.7518517955247671
+],
+[
+"secondary 2020-Q4 LGBM 1.00",
+0.7440522743823467
+],
+[
+"secondary 2021-Q1 LGBM 0.25",
+0.741241370505573
+],
+[
+"secondary 2021-Q1 LGBM 0.50",
+0.7247272376983501
+],
+[
+"secondary 2021-Q1 LGBM 0.75",
+0.71887089372711
+],
+[
+"secondary 2021-Q1 LGBM 1.00",
+0.7177562680454718
+],
+[
+"secondary 2021-Q2 LGBM 0.25",
+0.6997607908831002
+],
+[
+"secondary 2021-Q2 LGBM 0.50",
+0.6823888001648922
+],
+[
+"secondary 2021-Q2 LGBM 0.75",
+0.6765049224004179
+],
+[
+"secondary 2021-Q2 LGBM 1.00",
+0.6759273539195115
+],
+[
+"secondary 2021-Q3 LGBM 0.25",
+0.77767179496192
+],
+[
+"secondary 2021-Q3 LGBM 0.50",
+0.7748369959545597
+],
+[
+"secondary 2021-Q3 LGBM 0.75",
+0.7731542183282127
+],
+[
+"secondary 2021-Q3 LGBM 1.00",
+0.7724807797968888
+]
+]
+}

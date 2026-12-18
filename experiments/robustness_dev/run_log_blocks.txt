@@ -1,0 +1,441 @@
+[     3.2s] environment {'python': '3.12.3', 'torch': '2.8.0+cpu', 'numpy': '2.3.5', 'pandas': '3.0.1', 'threads': 1, 'deterministic': True, 'out': '/home/user/synth/experiments/robustness_dev', 'smoke': False}
+[     3.3s] [2020-Q4 aux_0.3 s0] start
+[     3.4s] [2020-Q4 aux_0.3 s2] start
+[     3.4s] [2020-Q4 aux_0.3 s1] start
+[     3.8s] [2020-Q4 control s0] start
+[     9.7s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 5 loss 0.50998 inner-probe 0.57907 best 0.57907@5
+[     9.8s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 5 loss 0.46341 inner-probe 0.58578 best 0.58578@5
+[    10.0s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 5 loss 0.53087 inner-probe 0.58569 best 0.58569@5
+[    10.4s] [2020-Q4 control s0]   control s0 epoch 5 loss 0.29112 inner-probe 0.58418 best 0.58418@5
+[    13.4s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 10 loss 0.54892 inner-probe 0.57252 best 0.57252@10
+[    13.8s] [2020-Q4 control s0]   control s0 epoch 10 loss 0.31373 inner-probe 0.57827 best 0.57827@10
+[    13.8s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 10 loss 0.51492 inner-probe 0.57354 best 0.57354@10
+[    14.2s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 10 loss 0.47594 inner-probe 0.57300 best 0.57300@10
+[    17.9s] [2020-Q4 control s0]   control s0 epoch 15 loss 0.32386 inner-probe 0.57906 best 0.57827@10
+[    17.9s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 15 loss 0.53150 inner-probe 0.56833 best 0.56833@15
+[    18.3s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 15 loss 0.51955 inner-probe 0.57391 best 0.57354@10
+[    18.4s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 15 loss 0.48152 inner-probe 0.57482 best 0.57300@10
+[    22.0s] [2020-Q4 control s0]   control s0 epoch 20 loss 0.32474 inner-probe 0.58433 best 0.57827@10
+[    22.0s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 20 loss 0.52175 inner-probe 0.57001 best 0.56833@15
+[    22.4s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 20 loss 0.51257 inner-probe 0.57684 best 0.57354@10
+[    22.4s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 20 loss 0.47838 inner-probe 0.58087 best 0.57300@10
+[    26.5s] [2020-Q4 control s0]   control s0 epoch 25 loss 0.32272 inner-probe 0.58494 best 0.57827@10
+[    26.6s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 25 loss 0.50379 inner-probe 0.57540 best 0.56833@15
+[    26.9s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 25 loss 0.50454 inner-probe 0.57591 best 0.57354@10
+[    27.1s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 25 loss 0.47782 inner-probe 0.58610 best 0.57300@10
+[    31.0s] [2020-Q4 control s0]   control s0 epoch 30 loss 0.30646 inner-probe 0.59395 best 0.57827@10
+[    31.0s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 30 loss 0.48800 inner-probe 0.58231 best 0.56833@15
+[    31.4s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 30 loss 0.47677 inner-probe 0.59654 best 0.57300@10
+[    31.8s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 30 loss 0.49387 inner-probe 0.58748 best 0.57354@10
+[    35.2s] [2020-Q4 control s0]   control s0 epoch 35 loss 0.30399 inner-probe 0.59717 best 0.57827@10
+[    35.3s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 35 loss 0.47335 inner-probe 0.59034 best 0.56833@15
+[    35.5s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 35 loss 0.46506 inner-probe 0.60210 best 0.57300@10
+[    36.2s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 35 loss 0.48724 inner-probe 0.59392 best 0.57354@10
+[    39.1s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 40 loss 0.45871 inner-probe 0.59934 best 0.56833@15
+[    39.5s] [2020-Q4 control s0]   control s0 epoch 40 loss 0.29673 inner-probe 0.60071 best 0.57827@10
+[    39.5s] [2020-Q4 control s0] final encoder on all 4672 training-side windows for 10 epochs
+[    39.8s] [2020-Q4 aux_0.3 s1]   aux_0.3 s1 epoch 40 loss 0.45677 inner-probe 0.60767 best 0.57300@10
+[    39.8s] [2020-Q4 aux_0.3 s1] final encoder on all 4672 training-side windows for 10 epochs
+[    40.5s] [2020-Q4 aux_0.3 s0]   aux_0.3 s0 epoch 40 loss 0.46989 inner-probe 0.59844 best 0.57354@10
+[    40.5s] [2020-Q4 aux_0.3 s0] final encoder on all 4672 training-side windows for 10 epochs
+[    43.2s] [2020-Q4 aux_0.3 s2]   aux_0.3 s2 epoch 45 loss 0.44598 inner-probe 0.60289 best 0.56833@15
+[    43.2s] [2020-Q4 aux_0.3 s2] final encoder on all 4672 training-side windows for 15 epochs
+[    50.9s] [2020-Q4 control s0] done in 48.3s: inner 0.580063 eval 0.568720
+[    50.9s] [2020-Q4 control s1] start
+[    54.9s] fit 2020-Q4 control s0: fitted eval 0.568720
+[    53.7s] [2020-Q4 aux_0.3 s1] done in 51.5s: inner 0.534230 eval 0.549257
+[    57.7s] fit 2020-Q4 aux_0.3 s1: fitted eval 0.549257[    53.7s]
+ [2020-Q4 control s2] start
+[    54.1s] [2020-Q4 aux_0.3 s0] done in 51.9s: inner 0.534070 eval 0.548549
+[    58.1s] fit 2020-Q4 aux_0.3 s0: fitted eval 0.548549
+[    54.1s] [2020-Q4 concat s0] start
+[    54.4s] [2020-Q4 concat s0] concat both seed=0 epoch=1 val=0.714030 best=0.714030 at=1
+[    55.0s] [2020-Q4 control s1]   control s1 epoch 5 loss 0.23182 inner-probe 0.59352 best 0.59352@5
+[    57.3s] [2020-Q4 concat s0] concat both seed=0 epoch=10 val=0.604029 best=0.604029 at=10
+[    57.6s] [2020-Q4 control s2]   control s2 epoch 5 loss 0.29850 inner-probe 0.59661 best 0.59661@5
+[    58.9s] [2020-Q4 control s1]   control s1 epoch 10 loss 0.25855 inner-probe 0.57711 best 0.57711@10
+[    60.3s] [2020-Q4 concat s0] concat both seed=0 epoch=20 val=0.587599 best=0.587599 at=20
+[    61.6s] [2020-Q4 control s2]   control s2 epoch 10 loss 0.33212 inner-probe 0.58711 best 0.58711@10
+[    61.8s] [2020-Q4 aux_0.3 s2] done in 59.5s: inner 0.535376 eval 0.548594
+[    61.8s] [    65.9s] fit 2020-Q4 aux_0.3 s2: fitted eval 0.548594
+[2020-Q4 concat s1] start
+[    62.1s] [2020-Q4 concat s1] concat both seed=1 epoch=1 val=0.682747 best=0.682747 at=1
+[    62.4s] [2020-Q4 control s1]   control s1 epoch 15 loss 0.27168 inner-probe 0.58132 best 0.57711@10
+[    63.2s] [2020-Q4 concat s0] concat both seed=0 epoch=30 val=0.585621 best=0.580259 at=28
+[    64.7s] [2020-Q4 concat s1] concat both seed=1 epoch=10 val=0.620365 best=0.616279 at=9
+[    65.2s] [2020-Q4 control s2]   control s2 epoch 15 loss 0.32765 inner-probe 0.57586 best 0.57586@15
+[    65.7s] [2020-Q4 control s1]   control s1 epoch 20 loss 0.28329 inner-probe 0.58082 best 0.57711@10
+[    66.0s] [2020-Q4 concat s0] concat both seed=0 epoch=40 val=0.579513 best=0.577651 at=33
+[    67.5s] [2020-Q4 concat s1] concat both seed=1 epoch=20 val=0.608821 best=0.602917 at=18
+[    68.3s] [2020-Q4 concat s0] concat both seed=0 epoch=48 val=0.581227 best=0.577651 at=33
+[    69.1s] [2020-Q4 control s2]   control s2 epoch 20 loss 0.32924 inner-probe 0.57450 best 0.57450@20
+[    69.4s] [2020-Q4 control s1]   control s1 epoch 25 loss 0.28859 inner-probe 0.58458 best 0.57711@10
+[    70.1s] [2020-Q4 concat s1] concat both seed=1 epoch=30 val=0.594726 best=0.594726 at=30
+[    72.7s] [2020-Q4 control s2]   control s2 epoch 25 loss 0.32140 inner-probe 0.58078 best 0.57450@20
+[    72.9s] [2020-Q4 concat s1] concat both seed=1 epoch=40 val=0.588835 best=0.583478 at=37
+[    73.2s] [2020-Q4 control s1]   control s1 epoch 30 loss 0.29169 inner-probe 0.59334 best 0.57711@10
+[    75.7s] [2020-Q4 concat s1] concat both seed=1 epoch=50 val=0.586205 best=0.583478 at=37
+[    76.1s] [2020-Q4 control s2]   control s2 epoch 30 loss 0.32187 inner-probe 0.58573 best 0.57450@20
+[    76.2s] [2020-Q4 concat s1] concat both seed=1 epoch=52 val=0.586318 best=0.583478 at=37
+[    76.8s] [2020-Q4 control s1]   control s1 epoch 35 loss 0.29232 inner-probe 0.59354 best 0.57711@10
+[    76.9s] [2020-Q4 concat s0] concat wrapper reproduces train_fusion exactly at epoch 33; refit on all 4672 training-side windows
+[    79.8s] [2020-Q4 control s2]   control s2 epoch 35 loss 0.31469 inner-probe 0.58765 best 0.57450@20
+[    80.9s] [2020-Q4 control s1]   control s1 epoch 40 loss 0.28450 inner-probe 0.59717 best 0.57711@10
+[    80.9s] [2020-Q4 control s1] final encoder on all 4672 training-side windows for 10 epochs
+[    83.5s] [2020-Q4 control s2]   control s2 epoch 40 loss 0.30225 inner-probe 0.59461 best 0.57450@20
+[    86.0s] [2020-Q4 concat s1] concat wrapper reproduces train_fusion exactly at epoch 37; refit on all 4672 training-side windows
+[    86.8s] [2020-Q4 control s2]   control s2 epoch 45 loss 0.29337 inner-probe 0.59928 best 0.57450@20
+[    89.4s] [2020-Q4 concat s0] done in 35.3s: inner 0.577651 eval 0.583119
+[    93.4s][    89.4s] [2020-Q4 concat s2] start
+ fit 2020-Q4 concat s0: fitted eval 0.583119
+[    89.6s] [2020-Q4 concat s2] concat both seed=2 epoch=1 val=0.694603 best=0.694603 at=1
+[    90.5s] [2020-Q4 control s2]   control s2 epoch 50 loss 0.28884 inner-probe 0.60394 best 0.57450@20
+[    90.5s] [2020-Q4 control s2] final encoder on all 4672 training-side windows for 20 epochs
+[    92.3s] [2020-Q4 concat s2] concat both seed=2 epoch=10 val=0.608124 best=0.607036 at=9
+[    93.4s] [2020-Q4 control s1] done in 42.5s: inner 0.575888 eval 0.567404
+[    97.4s] fit 2020-Q4 control s1: fitted eval 0.567404
+[    94.8s] [2021-Q1 aux_0.3 s0] start
+[    95.7s] [2020-Q4 concat s2] concat both seed=2 epoch=20 val=0.589073 best=0.589073 at=20
+[    99.4s] [2020-Q4 concat s2] concat both seed=2 epoch=30 val=0.578192 best=0.578192 at=30
+[   101.2s] [2020-Q4 concat s1] done in 39.4s: inner 0.583478 eval 0.589386
+[   105.3s] fit 2020-Q4 concat s1: fitted eval 0.589386
+[   102.2s] [2021-Q1 aux_0.3 s1] start
+[   102.3s] [2020-Q4 concat s2] concat both seed=2 epoch=40 val=0.576547 best=0.575043 at=34
+[   102.8s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 5 loss 0.51984 inner-probe 0.60005 best 0.60005@5
+[   105.1s] [2020-Q4 concat s2] concat both seed=2 epoch=50 val=0.572633 best=0.572633 at=50
+[   108.1s] [2020-Q4 concat s2] concat both seed=2 epoch=60 val=0.571965 best=0.569340 at=56
+[   108.7s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 5 loss 0.48919 inner-probe 0.58974 best 0.58974@5
+[   109.2s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 10 loss 0.52315 inner-probe 0.59045 best 0.59045@10
+[   111.5s] [2020-Q4 concat s2] concat both seed=2 epoch=70 val=0.570758 best=0.569340 at=56
+[   111.8s] [2020-Q4 concat s2] concat both seed=2 epoch=71 val=0.571748 best=0.569340 at=56
+[   113.8s] [2020-Q4 control s2] done in 60.1s: inner 0.572354 eval 0.573386
+[   117.8s] fit 2020-Q4 control s2: fitted eval 0.573386
+[   115.0s] [2021-Q1 aux_0.3 s2] start
+[   115.1s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 10 loss 0.51174 inner-probe 0.59300 best 0.58974@5
+[   115.9s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 15 loss 0.51993 inner-probe 0.59746 best 0.59045@10
+[   121.7s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 5 loss 0.54910 inner-probe 0.59804 best 0.59804@5
+[   121.9s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 15 loss 0.52316 inner-probe 0.59419 best 0.58974@5
+[   122.1s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 20 loss 0.51743 inner-probe 0.60019 best 0.59045@10
+[   126.9s] [2020-Q4 concat s2] concat wrapper reproduces train_fusion exactly at epoch 56; refit on all 4672 training-side windows
+[   127.9s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 10 loss 0.54235 inner-probe 0.58884 best 0.58884@10
+[   128.3s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 25 loss 0.51049 inner-probe 0.60323 best 0.59045@10
+[   128.4s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 20 loss 0.52123 inner-probe 0.59269 best 0.58974@5
+[   134.2s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 15 loss 0.54219 inner-probe 0.60133 best 0.58884@10
+[   134.7s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 30 loss 0.49482 inner-probe 0.60699 best 0.59045@10
+[   135.1s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 25 loss 0.51159 inner-probe 0.59619 best 0.58974@5
+[   140.7s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 20 loss 0.52898 inner-probe 0.59951 best 0.58884@10
+[   141.1s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 35 loss 0.48119 inner-probe 0.61591 best 0.59045@10
+[   141.5s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 30 loss 0.50217 inner-probe 0.60535 best 0.58974@5
+[   147.0s] [2020-Q4 concat s2] done in 57.7s: inner 0.569340 eval 0.570426
+[   151.0s] fit 2020-Q4 concat s2: fitted eval 0.570426
+[   148.0s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 25 loss 0.51539 inner-probe 0.60174 best 0.58884@10
+[   148.6s] [2021-Q1 control s0] start
+[   148.8s] [2021-Q1 aux_0.3 s0]   aux_0.3 s0 epoch 40 loss 0.47055 inner-probe 0.62238 best 0.59045@10
+[   148.8s] [2021-Q1 aux_0.3 s0] final encoder on all 6759 training-side windows for 10 epochs
+[   152.8s] block 2020-Q4: improved - refit control -0.0210 [-0.0381, -0.0062], improved - supervised concat -0.0322 [-0.0501, -0.0153], improved - 7-day mean -0.0121 [-0.0213, -0.0035]
+[   148.8s] [2021-Q1 aux_0.3 s1]   aux_0.3 s1 epoch 35 loss 0.48797 inner-probe 0.61584 best 0.58974@5
+[   148.8s] [2021-Q1 aux_0.3 s1] final encoder on all 6759 training-side windows for 5 epochs
+[   156.1s] git: pushed 'robustness_dev: block 2020-Q4 results'
+[   155.1s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 30 loss 0.50028 inner-probe 0.61129 best 0.58884@10
+[   155.7s] [2021-Q1 control s0]   control s0 epoch 5 loss 0.29453 inner-probe 0.60351 best 0.60351@5
+[   161.9s] [2021-Q1 control s0]   control s0 epoch 10 loss 0.31432 inner-probe 0.59501 best 0.59501@10
+[   162.1s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 35 loss 0.49103 inner-probe 0.61398 best 0.58884@10
+[   162.7s] [2021-Q1 aux_0.3 s1] done in 61.5s: inner 0.578290 eval 0.535337
+[   166.8s] fit 2021-Q1 aux_0.3 s1: fitted eval 0.535337
+[   162.7s] [2021-Q1 control s1] start
+[   167.2s] [2021-Q1 aux_0.3 s0] done in 73.8s: inner 0.575514 eval 0.536285
+[   171.1s] fit 2021-Q1 aux_0.3 s0: fitted eval 0.536285
+[   167.2s] [2021-Q1 control s2] start
+[   168.0s] [2021-Q1 control s0]   control s0 epoch 15 loss 0.32498 inner-probe 0.59796 best 0.59501@10
+[   168.3s] [2021-Q1 aux_0.3 s2]   aux_0.3 s2 epoch 40 loss 0.47357 inner-probe 0.62147 best 0.58884@10
+[   168.3s] [2021-Q1 aux_0.3 s2] final encoder on all 6759 training-side windows for 10 epochs
+[   168.5s] [2021-Q1 control s1]   control s1 epoch 5 loss 0.24776 inner-probe 0.59917 best 0.59917@5
+[   174.5s] [2021-Q1 control s2]   control s2 epoch 5 loss 0.31153 inner-probe 0.59686 best 0.59686@5
+[   174.6s] [2021-Q1 control s0]   control s0 epoch 20 loss 0.32480 inner-probe 0.59966 best 0.59501@10
+[   174.9s] [2021-Q1 control s1]   control s1 epoch 10 loss 0.28869 inner-probe 0.59433 best 0.59433@10
+[   181.0s] [2021-Q1 control s0]   control s0 epoch 25 loss 0.32407 inner-probe 0.60195 best 0.59501@10
+[   181.3s] [2021-Q1 control s1]   control s1 epoch 15 loss 0.30934 inner-probe 0.58953 best 0.58953@15
+[   182.0s] [2021-Q1 control s2]   control s2 epoch 10 loss 0.32154 inner-probe 0.59363 best 0.59363@10
+[   185.2s] [2021-Q1 aux_0.3 s2] done in 71.4s: inner 0.576759 eval 0.536052
+[   189.2s] fit 2021-Q1 aux_0.3 s2: fitted eval 0.536052
+[   185.2s] [2021-Q1 concat s0] start
+[   185.6s] [2021-Q1 concat s0] concat both seed=0 epoch=1 val=0.689658 best=0.689658 at=1
+[   187.5s] [2021-Q1 control s0]   control s0 epoch 30 loss 0.32052 inner-probe 0.60221 best 0.59501@10
+[   187.7s] [2021-Q1 control s1]   control s1 epoch 20 loss 0.32224 inner-probe 0.58868 best 0.58868@20
+[   187.9s] [2021-Q1 control s2]   control s2 epoch 15 loss 0.32600 inner-probe 0.60153 best 0.59363@10
+[   189.7s] [2021-Q1 concat s0] concat both seed=0 epoch=10 val=0.617728 best=0.617728 at=10
+[   193.6s] [2021-Q1 control s0]   control s0 epoch 35 loss 0.31083 inner-probe 0.60963 best 0.59501@10
+[   194.1s] [2021-Q1 control s2]   control s2 epoch 20 loss 0.33024 inner-probe 0.60242 best 0.59363@10
+[   194.3s] [2021-Q1 control s1]   control s1 epoch 25 loss 0.32157 inner-probe 0.59617 best 0.58868@20
+[   194.4s] [2021-Q1 concat s0] concat both seed=0 epoch=20 val=0.602787 best=0.602398 at=19
+[   198.7s] [2021-Q1 concat s0] concat both seed=0 epoch=30 val=0.603157 best=0.599517 at=27
+[   200.3s] [2021-Q1 control s2]   control s2 epoch 25 loss 0.32526 inner-probe 0.61281 best 0.59363@10
+[   200.4s] [2021-Q1 control s0]   control s0 epoch 40 loss 0.30495 inner-probe 0.61639 best 0.59501@10
+[   200.4s] [2021-Q1 control s0] final encoder on all 6759 training-side windows for 10 epochs
+[   200.6s] [2021-Q1 control s1]   control s1 epoch 30 loss 0.32118 inner-probe 0.60316 best 0.58868@20
+[   203.2s] [2021-Q1 concat s0] concat both seed=0 epoch=40 val=0.597433 best=0.596260 at=35
+[   206.3s] [2021-Q1 control s2]   control s2 epoch 30 loss 0.31932 inner-probe 0.61449 best 0.59363@10
+[   207.6s] [2021-Q1 control s1]   control s1 epoch 35 loss 0.30966 inner-probe 0.61320 best 0.58868@20
+[   208.2s] [2021-Q1 concat s0] concat both seed=0 epoch=50 val=0.607233 best=0.596260 at=35
+[   212.6s] [2021-Q1 control s2]   control s2 epoch 35 loss 0.31372 inner-probe 0.61825 best 0.59363@10
+[   214.1s] [2021-Q1 control s1]   control s1 epoch 40 loss 0.29968 inner-probe 0.61943 best 0.58868@20
+[   218.8s] [2021-Q1 control s2]   control s2 epoch 40 loss 0.30602 inner-probe 0.63096 best 0.59363@10
+[   218.8s] [2021-Q1 control s2] final encoder on all 6759 training-side windows for 10 epochs
+[   219.1s] [2021-Q1 control s0] done in 72.0s: inner 0.588091 eval 0.554184
+[   223.1s] fit 2021-Q1 control s0: fitted eval 0.554184
+[   219.1s] [2021-Q1 concat s1] start
+[   219.5s] [2021-Q1 concat s1] concat both seed=1 epoch=1 val=0.692823 best=0.692823 at=1
+[   220.6s] [2021-Q1 control s1]   control s1 epoch 45 loss 0.29262 inner-probe 0.62415 best 0.58868@20
+[   223.4s] [2021-Q1 concat s0] concat wrapper reproduces train_fusion exactly at epoch 35; refit on all 6759 training-side windows
+[   223.5s] [2021-Q1 concat s1] concat both seed=1 epoch=10 val=0.613322 best=0.613322 at=10
+[   226.8s] [2021-Q1 control s1]   control s1 epoch 50 loss 0.28503 inner-probe 0.63147 best 0.58868@20
+[   226.8s] [2021-Q1 control s1] final encoder on all 6759 training-side windows for 20 epochs
+[   228.4s] [2021-Q1 concat s1] concat both seed=1 epoch=20 val=0.602669 best=0.602669 at=20
+[   232.9s] [2021-Q1 concat s1] concat both seed=1 epoch=30 val=0.603623 best=0.600775 at=29
+[   236.5s] [2021-Q1 control s2] done in 69.3s: inner 0.587464 eval 0.557830
+[   236.5s] [2021-Q1 concat s2] start
+[   240.4s] fit 2021-Q1 control s2: fitted eval 0.557830
+[   237.1s] [2021-Q1 concat s2] concat both seed=2 epoch=1 val=0.706547 best=0.706547 at=1
+[   238.1s] [2021-Q1 concat s1] concat both seed=1 epoch=40 val=0.600517 best=0.598721 at=36
+[   241.4s] [2021-Q1 concat s2] concat both seed=2 epoch=10 val=0.613843 best=0.612398 at=8
+[   242.5s] [2021-Q1 concat s0] done in 57.3s: inner 0.596260 eval 0.558603
+[   246.5s] fit 2021-Q1 concat s0: fitted eval 0.558603
+[   242.6s] [2021-Q1 concat s1] concat both seed=1 epoch=50 val=0.604127 best=0.598721 at=36
+[   243.0s] [2021-Q1 concat s1] concat both seed=1 epoch=51 val=0.602211 best=0.598721 at=36
+[   243.5s] [2021-Q2 aux_0.3 s0] start
+[   246.2s] [2021-Q1 concat s2] concat both seed=2 epoch=20 val=0.600145 best=0.594529 at=16
+[   250.6s] [2021-Q1 concat s2] concat both seed=2 epoch=30 val=0.597004 best=0.591170 at=29
+[   252.0s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 5 loss 0.54101 inner-probe 0.52722 best 0.52722@5
+[   255.6s] [2021-Q1 concat s2] concat both seed=2 epoch=40 val=0.603814 best=0.591170 at=29
+[   258.0s] [2021-Q1 control s1] done in 95.2s: inner 0.588047 eval 0.548986
+[   262.0s] fit 2021-Q1 control s1: fitted eval 0.548986
+[   258.7s] [2021-Q1 concat s1] concat wrapper reproduces train_fusion exactly at epoch 36; refit on all 6759 training-side windows
+[   258.9s] [2021-Q2 aux_0.3 s1] start
+[   259.9s] [2021-Q1 concat s2] concat both seed=2 epoch=50 val=0.595784 best=0.590053 at=43
+[   259.9s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 10 loss 0.54442 inner-probe 0.51750 best 0.51750@10
+[   263.4s] [2021-Q1 concat s2] concat both seed=2 epoch=58 val=0.600000 best=0.590053 at=43
+[   267.4s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 5 loss 0.50972 inner-probe 0.52746 best 0.52746@5
+[   268.5s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 15 loss 0.53508 inner-probe 0.52415 best 0.51750@10
+[   276.2s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 10 loss 0.52666 inner-probe 0.52548 best 0.52548@10
+[   277.2s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 20 loss 0.52103 inner-probe 0.52707 best 0.51750@10
+[   278.0s] [2021-Q1 concat s1] done in 58.9s: inner 0.598721 eval 0.553279
+[   282.0s] fit 2021-Q1 concat s1: fitted eval 0.553279
+[   278.9s] [2021-Q2 aux_0.3 s2] start
+[   282.5s] [2021-Q1 concat s2] concat wrapper reproduces train_fusion exactly at epoch 43; refit on all 6759 training-side windows
+[   284.3s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 15 loss 0.53398 inner-probe 0.52972 best 0.52548@10
+[   285.4s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 25 loss 0.50677 inner-probe 0.53637 best 0.51750@10
+[   287.3s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 5 loss 0.55959 inner-probe 0.52534 best 0.52534@5
+[   291.8s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 20 loss 0.52166 inner-probe 0.53214 best 0.52548@10
+[   293.3s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 30 loss 0.49440 inner-probe 0.54297 best 0.51750@10
+[   295.6s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 10 loss 0.54728 inner-probe 0.52561 best 0.52534@5
+[   300.0s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 25 loss 0.51596 inner-probe 0.53802 best 0.52548@10
+[   301.0s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 35 loss 0.48086 inner-probe 0.54074 best 0.51750@10
+[   303.9s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 15 loss 0.54245 inner-probe 0.52732 best 0.52534@5
+[   305.4s] [2021-Q1 concat s2] done in 68.9s: inner 0.590053 eval 0.560820
+[   309.4s] fit 2021-Q1 concat s2: fitted eval 0.560820
+[   306.8s] [2021-Q2 control s0] start
+[   310.9s] block 2021-Q1: improved - refit control -0.0178 [-0.0229, -0.0127], improved - supervised concat -0.0217 [-0.0297, -0.0128], improved - 7-day mean +0.0089 [-0.0022, +0.0208]
+[   309.7s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 30 loss 0.50357 inner-probe 0.54791 best 0.52548@10
+[   310.8s] [2021-Q2 aux_0.3 s0]   aux_0.3 s0 epoch 40 loss 0.47417 inner-probe 0.54747 best 0.51750@10
+[   310.8s] [2021-Q2 aux_0.3 s0] final encoder on all 9150 training-side windows for 10 epochs
+[   315.0s] git: pushed 'robustness_dev: block 2021-Q1 results'
+[   313.1s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 20 loss 0.52629 inner-probe 0.53189 best 0.52534@5
+[   316.7s] [2021-Q2 control s0]   control s0 epoch 5 loss 0.31800 inner-probe 0.53635 best 0.53635@5
+[   319.2s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 35 loss 0.48866 inner-probe 0.55326 best 0.52548@10
+[   321.6s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 25 loss 0.51279 inner-probe 0.53470 best 0.52534@5
+[   325.3s] [2021-Q2 control s0]   control s0 epoch 10 loss 0.32723 inner-probe 0.53155 best 0.53155@10
+[   327.5s] [2021-Q2 aux_0.3 s1]   aux_0.3 s1 epoch 40 loss 0.48003 inner-probe 0.56045 best 0.52548@10
+[   327.5s] [2021-Q2 aux_0.3 s1] final encoder on all 9150 training-side windows for 10 epochs
+[   329.8s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 30 loss 0.49900 inner-probe 0.53905 best 0.52534@5
+[   332.8s] [2021-Q2 aux_0.3 s0] done in 90.3s: inner 0.498397 eval 0.501373
+[   336.8s] fit 2021-Q2 aux_0.3 s0: fitted eval 0.501373
+[   332.8s] [2021-Q2 control s1] start
+[   333.2s] [2021-Q2 control s0]   control s0 epoch 15 loss 0.32434 inner-probe 0.53358 best 0.53155@10
+[   337.6s] [2021-Q2 aux_0.3 s2]   aux_0.3 s2 epoch 35 loss 0.48889 inner-probe 0.54845 best 0.52534@5
+[   337.6s] [2021-Q2 aux_0.3 s2] final encoder on all 9150 training-side windows for 5 epochs
+[   340.5s] [2021-Q2 control s1]   control s1 epoch 5 loss 0.28118 inner-probe 0.53449 best 0.53449@5
+[   341.1s] [2021-Q2 control s0]   control s0 epoch 20 loss 0.32664 inner-probe 0.53237 best 0.53155@10
+[   348.4s] [2021-Q2 control s1]   control s1 epoch 10 loss 0.31232 inner-probe 0.52511 best 0.52511@10
+[   348.8s] [2021-Q2 control s0]   control s0 epoch 25 loss 0.32312 inner-probe 0.53438 best 0.53155@10
+[   350.5s] [2021-Q2 aux_0.3 s2] done in 72.5s: inner 0.499390 eval 0.502126
+[   350.5s] [2021-Q2 control s2] start
+[   354.5s] fit 2021-Q2 aux_0.3 s2: fitted eval 0.502126
+[   350.8s] [2021-Q2 aux_0.3 s1] done in 92.9s: inner 0.498803 eval 0.497735
+[   354.9s] fit 2021-Q2 aux_0.3 s1: fitted eval 0.497735
+[   350.8s] [2021-Q2 concat s0] start
+[   351.5s] [2021-Q2 concat s0] concat both seed=0 epoch=1 val=0.640097 best=0.640097 at=1
+[   356.7s] [2021-Q2 control s1]   control s1 epoch 15 loss 0.32267 inner-probe 0.52697 best 0.52511@10
+[   357.0s] [2021-Q2 concat s0] concat both seed=0 epoch=10 val=0.545165 best=0.545165 at=10
+[   357.4s] [2021-Q2 control s0]   control s0 epoch 30 loss 0.31843 inner-probe 0.53673 best 0.53155@10
+[   358.8s] [2021-Q2 control s2]   control s2 epoch 5 loss 0.32558 inner-probe 0.53946 best 0.53946@5
+[   363.2s] [2021-Q2 concat s0] concat both seed=0 epoch=20 val=0.541485 best=0.540488 at=17
+[   364.5s] [2021-Q2 control s1]   control s1 epoch 20 loss 0.32784 inner-probe 0.53008 best 0.52511@10
+[   365.6s] [2021-Q2 control s0]   control s0 epoch 35 loss 0.31422 inner-probe 0.54005 best 0.53155@10
+[   367.3s] [2021-Q2 control s2]   control s2 epoch 10 loss 0.33527 inner-probe 0.53312 best 0.53312@10
+[   369.9s] [2021-Q2 concat s0] concat both seed=0 epoch=30 val=0.539675 best=0.532015 at=26
+[   372.7s] [2021-Q2 control s1]   control s1 epoch 25 loss 0.32628 inner-probe 0.53269 best 0.52511@10
+[   373.5s] [2021-Q2 control s0]   control s0 epoch 40 loss 0.31132 inner-probe 0.54028 best 0.53155@10
+[   373.5s] [2021-Q2 control s0] final encoder on all 9150 training-side windows for 10 epochs
+[   375.7s] [2021-Q2 control s2]   control s2 epoch 15 loss 0.33005 inner-probe 0.53922 best 0.53312@10
+[   375.8s] [2021-Q2 concat s0] concat both seed=0 epoch=40 val=0.532984 best=0.530791 at=37
+[   380.6s] [2021-Q2 control s1]   control s1 epoch 30 loss 0.32041 inner-probe 0.53964 best 0.52511@10
+[   381.6s] [2021-Q2 concat s0] concat both seed=0 epoch=50 val=0.541075 best=0.530098 at=43
+[   383.2s] [2021-Q2 control s2]   control s2 epoch 20 loss 0.32638 inner-probe 0.53960 best 0.53312@10
+[   386.3s] [2021-Q2 concat s0] concat both seed=0 epoch=58 val=0.532672 best=0.530098 at=43
+[   388.2s] [2021-Q2 control s1]   control s1 epoch 35 loss 0.31705 inner-probe 0.54187 best 0.52511@10
+[   390.8s] [2021-Q2 control s2]   control s2 epoch 25 loss 0.32406 inner-probe 0.53935 best 0.53312@10
+[   393.9s] [2021-Q2 control s0] done in 88.5s: inner 0.527427 eval 0.527716
+[   397.9s] fit 2021-Q2 control s0: fitted eval 0.527716
+[   393.9s] [2021-Q2 concat s1] start
+[   394.6s] [2021-Q2 concat s1] concat both seed=1 epoch=1 val=0.623573 best=0.623573 at=1
+[   395.3s] [2021-Q2 control s1]   control s1 epoch 40 loss 0.31245 inner-probe 0.54769 best 0.52511@10
+[   395.3s] [2021-Q2 control s1] final encoder on all 9150 training-side windows for 10 epochs
+[   398.4s] [2021-Q2 control s2]   control s2 epoch 30 loss 0.32315 inner-probe 0.54251 best 0.53312@10
+[   400.2s] [2021-Q2 concat s1] concat both seed=1 epoch=10 val=0.557790 best=0.551406 at=8
+[   406.2s] [2021-Q2 concat s1] concat both seed=1 epoch=20 val=0.542152 best=0.542152 at=20
+[   406.2s] [2021-Q2 control s2]   control s2 epoch 35 loss 0.31857 inner-probe 0.53977 best 0.53312@10
+[   410.5s] [2021-Q2 concat s0] concat wrapper reproduces train_fusion exactly at epoch 43; refit on all 9150 training-side windows
+[   412.5s] [2021-Q2 concat s1] concat both seed=1 epoch=30 val=0.538818 best=0.537692 at=27
+[   414.9s] [2021-Q2 control s2]   control s2 epoch 40 loss 0.31205 inner-probe 0.55111 best 0.53312@10
+[   414.9s] [2021-Q2 control s2] final encoder on all 9150 training-side windows for 10 epochs
+[   419.0s] [2021-Q2 concat s1] concat both seed=1 epoch=40 val=0.534550 best=0.534550 at=40
+[   424.4s] [2021-Q2 control s1] done in 91.6s: inner 0.520514 eval 0.516351
+[   428.4s] fit 2021-Q2 control s1: fitted eval 0.516351
+[   424.4s] [2021-Q2 concat s2] start
+[   424.8s] [2021-Q2 concat s1] concat both seed=1 epoch=50 val=0.543471 best=0.534550 at=40
+[   425.0s] [2021-Q2 concat s2] concat both seed=2 epoch=1 val=0.646917 best=0.646917 at=1
+[   430.3s] [2021-Q2 concat s1] concat both seed=1 epoch=60 val=0.538441 best=0.533850 at=58
+[   430.3s] [2021-Q2 concat s2] concat both seed=2 epoch=10 val=0.556185 best=0.554618 at=8
+[   435.9s] [2021-Q2 control s2] done in 85.4s: inner 0.530389 eval 0.523622
+[   439.9s] fit 2021-Q2 control s2: fitted eval 0.523622
+[   436.3s] [2021-Q2 concat s1] concat both seed=1 epoch=70 val=0.540681 best=0.533850 at=58
+[   436.5s] [2021-Q2 concat s2] concat both seed=2 epoch=20 val=0.538541 best=0.538541 at=20
+[   436.9s] [2021-Q3 aux_0.3 s0] start
+[   438.1s] [2021-Q2 concat s1] concat both seed=1 epoch=73 val=0.535600 best=0.533850 at=58
+[   439.8s] [2021-Q2 concat s0] done in 89.0s: inner 0.530098 eval 0.528654
+[   443.9s] fit 2021-Q2 concat s0: fitted eval 0.528654
+[   440.7s] [2021-Q3 aux_0.3 s1] start
+[   442.3s] [2021-Q2 concat s2] concat both seed=2 epoch=30 val=0.536225 best=0.533605 at=27
+[   447.1s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 5 loss 0.50414 inner-probe 0.50902 best 0.50902@5
+[   448.2s] [2021-Q2 concat s2] concat both seed=2 epoch=40 val=0.540376 best=0.529636 at=34
+[   451.7s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 5 loss 0.48060 inner-probe 0.51192 best 0.51192@5
+[   454.0s] [2021-Q2 concat s2] concat both seed=2 epoch=50 val=0.539696 best=0.529053 at=49
+[   457.9s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 10 loss 0.51274 inner-probe 0.51001 best 0.50902@5
+[   460.1s] [2021-Q2 concat s2] concat both seed=2 epoch=60 val=0.543188 best=0.529053 at=49
+[   462.2s] [2021-Q2 concat s2] concat both seed=2 epoch=64 val=0.543202 best=0.529053 at=49
+[   462.4s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 10 loss 0.50746 inner-probe 0.51259 best 0.51192@5
+[   468.6s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 15 loss 0.51780 inner-probe 0.51335 best 0.50902@5
+[   471.0s] [2021-Q2 concat s1] concat wrapper reproduces train_fusion exactly at epoch 58; refit on all 9150 training-side windows
+[   472.4s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 15 loss 0.50734 inner-probe 0.51527 best 0.51192@5
+[   479.8s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 20 loss 0.50911 inner-probe 0.51595 best 0.50902@5
+[   483.5s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 20 loss 0.50367 inner-probe 0.51604 best 0.51192@5
+[   490.3s] [2021-Q2 concat s2] concat wrapper reproduces train_fusion exactly at epoch 49; refit on all 9150 training-side windows
+[   490.7s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 25 loss 0.49547 inner-probe 0.51843 best 0.50902@5
+[   494.2s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 25 loss 0.49138 inner-probe 0.52111 best 0.51192@5
+[   501.2s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 30 loss 0.48777 inner-probe 0.51788 best 0.50902@5
+[   504.5s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 30 loss 0.47902 inner-probe 0.52324 best 0.51192@5
+[   511.1s] [2021-Q3 aux_0.3 s0]   aux_0.3 s0 epoch 35 loss 0.47833 inner-probe 0.52298 best 0.50902@5
+[   511.1s] [2021-Q3 aux_0.3 s0] final encoder on all 11563 training-side windows for 5 epochs
+[   511.2s] [2021-Q2 concat s1] done in 117.2s: inner 0.533850 eval 0.525047
+[   515.1s] fit 2021-Q2 concat s1: fitted eval 0.525047
+[   512.1s] [2021-Q3 aux_0.3 s2] start
+[   514.7s] [2021-Q3 aux_0.3 s1]   aux_0.3 s1 epoch 35 loss 0.46996 inner-probe 0.52741 best 0.51192@5
+[   514.7s] [2021-Q3 aux_0.3 s1] final encoder on all 11563 training-side windows for 5 epochs
+[   522.4s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 5 loss 0.52160 inner-probe 0.50996 best 0.50996@5
+[   523.5s] [2021-Q2 concat s2] done in 99.1s: inner 0.529053 eval 0.537277
+[   527.5s] fit 2021-Q2 concat s2: fitted eval 0.537277
+[   524.9s] [2021-Q3 control s0] start
+[   529.0s] block 2021-Q2: improved - refit control -0.0222 [-0.0327, -0.0113], improved - supervised concat -0.0299 [-0.0432, -0.0173], improved - 7-day mean -0.0028 [-0.0089, +0.0037]
+[   532.7s] git: pushed 'robustness_dev: block 2021-Q2 results'
+[   530.1s] [2021-Q3 aux_0.3 s0] done in 94.2s: inner 0.491949 eval 0.559932
+[   530.1s] [2021-Q3 control s1] start
+[   534.1s] fit 2021-Q3 aux_0.3 s0: fitted eval 0.559932
+[   535.2s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 10 loss 0.52605 inner-probe 0.51179 best 0.50996@5
+[   537.1s] [2021-Q3 aux_0.3 s1] done in 97.3s: inner 0.492091 eval 0.560272
+[   541.2s] fit 2021-Q3 aux_0.3 s1: fitted eval 0.560272
+[   537.1s] [2021-Q3 control s2] start
+[   538.2s] [2021-Q3 control s0]   control s0 epoch 5 loss 0.31380 inner-probe 0.51926 best 0.51926@5
+[   542.8s] [2021-Q3 control s1]   control s1 epoch 5 loss 0.28288 inner-probe 0.51860 best 0.51860@5
+[   547.3s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 15 loss 0.51587 inner-probe 0.51146 best 0.50996@5
+[   548.4s] [2021-Q3 control s2]   control s2 epoch 5 loss 0.32533 inner-probe 0.51856 best 0.51856@5
+[   548.6s] [2021-Q3 control s0]   control s0 epoch 10 loss 0.33533 inner-probe 0.51813 best 0.51813@10
+[   553.5s] [2021-Q3 control s1]   control s1 epoch 10 loss 0.32097 inner-probe 0.51660 best 0.51660@10
+[   558.2s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 20 loss 0.50830 inner-probe 0.51184 best 0.50996@5
+[   558.7s] [2021-Q3 control s0]   control s0 epoch 15 loss 0.33677 inner-probe 0.51888 best 0.51813@10
+[   558.8s] [2021-Q3 control s2]   control s2 epoch 10 loss 0.33102 inner-probe 0.51179 best 0.51179@10
+[   563.7s] [2021-Q3 control s1]   control s1 epoch 15 loss 0.32926 inner-probe 0.51486 best 0.51486@15
+[   569.1s] [2021-Q3 control s0]   control s0 epoch 20 loss 0.34349 inner-probe 0.51749 best 0.51749@20
+[   569.3s] [2021-Q3 control s2]   control s2 epoch 15 loss 0.33213 inner-probe 0.51210 best 0.51179@10
+[   569.6s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 25 loss 0.49937 inner-probe 0.51563 best 0.50996@5
+[   575.0s] [2021-Q3 control s1]   control s1 epoch 20 loss 0.33246 inner-probe 0.51390 best 0.51390@20
+[   581.2s] [2021-Q3 control s2]   control s2 epoch 20 loss 0.32794 inner-probe 0.50719 best 0.50719@20
+[   581.2s] [2021-Q3 control s0]   control s0 epoch 25 loss 0.33448 inner-probe 0.52352 best 0.51749@20
+[   581.5s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 30 loss 0.49443 inner-probe 0.52165 best 0.50996@5
+[   587.1s] [2021-Q3 control s1]   control s1 epoch 25 loss 0.32147 inner-probe 0.51871 best 0.51390@20
+[   592.9s] [2021-Q3 aux_0.3 s2]   aux_0.3 s2 epoch 35 loss 0.48573 inner-probe 0.52528 best 0.50996@5
+[   592.9s] [2021-Q3 aux_0.3 s2] final encoder on all 11563 training-side windows for 5 epochs
+[   593.4s] [2021-Q3 control s0]   control s0 epoch 30 loss 0.32631 inner-probe 0.52376 best 0.51749@20
+[   594.0s] [2021-Q3 control s2]   control s2 epoch 25 loss 0.32429 inner-probe 0.51354 best 0.50719@20
+[   599.2s] [2021-Q3 control s1]   control s1 epoch 30 loss 0.31562 inner-probe 0.52539 best 0.51390@20
+[   604.5s] [2021-Q3 control s0]   control s0 epoch 35 loss 0.31601 inner-probe 0.52351 best 0.51749@20
+[   605.4s] [2021-Q3 control s2]   control s2 epoch 30 loss 0.31758 inner-probe 0.51381 best 0.50719@20
+[   610.2s] [2021-Q3 control s1]   control s1 epoch 35 loss 0.30958 inner-probe 0.53227 best 0.51390@20
+[   612.9s] [2021-Q3 aux_0.3 s2] done in 101.8s: inner 0.492029 eval 0.556326
+[   616.9s] fit 2021-Q3 aux_0.3 s2: fitted eval 0.556326
+[   612.9s] [2021-Q3 concat s0] start
+[   613.7s] [2021-Q3 concat s0] concat both seed=0 epoch=1 val=0.615692 best=0.615692 at=1
+[   615.3s] [2021-Q3 control s0]   control s0 epoch 40 loss 0.31526 inner-probe 0.53478 best 0.51749@20
+[   616.3s] [2021-Q3 control s2]   control s2 epoch 35 loss 0.31116 inner-probe 0.51603 best 0.50719@20
+[   620.4s] [2021-Q3 control s1]   control s1 epoch 40 loss 0.30231 inner-probe 0.53331 best 0.51390@20
+[   621.0s] [2021-Q3 concat s0] concat both seed=0 epoch=10 val=0.535482 best=0.531874 at=8
+[   625.8s] [2021-Q3 control s0]   control s0 epoch 45 loss 0.30695 inner-probe 0.53589 best 0.51749@20
+[   627.0s] [2021-Q3 control s2]   control s2 epoch 40 loss 0.30605 inner-probe 0.51398 best 0.50719@20
+[   629.4s] [2021-Q3 concat s0] concat both seed=0 epoch=20 val=0.530714 best=0.525066 at=18
+[   630.9s] [2021-Q3 control s1]   control s1 epoch 45 loss 0.29802 inner-probe 0.53685 best 0.51390@20
+[   637.5s] [2021-Q3 control s0]   control s0 epoch 50 loss 0.30041 inner-probe 0.53525 best 0.51749@20
+[   637.5s] [2021-Q3 control s0] final encoder on all 11563 training-side windows for 20 epochs
+[   638.8s] [2021-Q3 concat s0] concat both seed=0 epoch=30 val=0.521088 best=0.514730 at=27
+[   639.4s] [2021-Q3 control s2]   control s2 epoch 45 loss 0.30080 inner-probe 0.51694 best 0.50719@20
+[   643.7s] [2021-Q3 control s1]   control s1 epoch 50 loss 0.28860 inner-probe 0.54849 best 0.51390@20
+[   643.7s] [2021-Q3 control s1] final encoder on all 11563 training-side windows for 20 epochs
+[   647.7s] [2021-Q3 concat s0] concat both seed=0 epoch=40 val=0.520298 best=0.514730 at=27
+[   649.6s] [2021-Q3 concat s0] concat both seed=0 epoch=42 val=0.521696 best=0.514730 at=27
+[   652.3s] [2021-Q3 control s2]   control s2 epoch 50 loss 0.29498 inner-probe 0.52225 best 0.50719@20
+[   652.3s] [2021-Q3 control s2] final encoder on all 11563 training-side windows for 20 epochs
+[   671.0s] [2021-Q3 concat s0] concat wrapper reproduces train_fusion exactly at epoch 27; refit on all 11563 training-side windows
+[   689.6s] [2021-Q3 control s0] done in 166.0s: inner 0.514009 eval 0.567277
+[   693.6s] fit 2021-Q3 control s0: fitted eval 0.567277
+[   689.6s] [2021-Q3 concat s1] start
+[   690.4s] [2021-Q3 concat s1] concat both seed=1 epoch=1 val=0.602410 best=0.602410 at=1
+[   696.4s] [2021-Q3 concat s0] done in 83.5s: inner 0.514730 eval 0.567277
+[   700.4s] fit 2021-Q3 concat s0: fitted eval 0.567277
+[   696.4s] [2021-Q3 concat s2] start
+[   697.3s] [2021-Q3 concat s2] concat both seed=2 epoch=1 val=0.610750 best=0.610750 at=1
+[   697.6s] [2021-Q3 concat s1] concat both seed=1 epoch=10 val=0.532658 best=0.530574 at=9
+[   699.0s] [2021-Q3 control s1] done in 169.0s: inner 0.507374 eval 0.570490
+[   703.0s] fit 2021-Q3 control s1: fitted eval 0.570490
+[   705.1s] [2021-Q3 concat s2] concat both seed=2 epoch=10 val=0.535195 best=0.530712 at=9
+[   705.7s] [2021-Q3 concat s1] concat both seed=1 epoch=20 val=0.528208 best=0.528026 at=17
+[   707.0s] [2021-Q3 control s2] done in 169.8s: inner 0.500411 eval 0.564466
+[   711.0s] fit 2021-Q3 control s2: fitted eval 0.564466
+[   713.1s] [2021-Q3 concat s2] concat both seed=2 epoch=20 val=0.531179 best=0.530578 at=12
+[   713.0s] [2021-Q3 concat s1] concat both seed=1 epoch=30 val=0.540266 best=0.525318 at=22
+[   720.8s] [2021-Q3 concat s1] concat both seed=1 epoch=40 val=0.523660 best=0.520100 at=37
+[   721.6s] [2021-Q3 concat s2] concat both seed=2 epoch=30 val=0.527579 best=0.521502 at=24
+[   728.4s] [2021-Q3 concat s1] concat both seed=1 epoch=50 val=0.522700 best=0.520100 at=37
+[   729.2s] [2021-Q3 concat s2] concat both seed=2 epoch=40 val=0.531463 best=0.519968 at=32
+[   729.9s] [2021-Q3 concat s1] concat both seed=1 epoch=52 val=0.524680 best=0.520100 at=37
+[   734.2s] [2021-Q3 concat s2] concat both seed=2 epoch=47 val=0.524326 best=0.519968 at=32
+[   758.3s] [2021-Q3 concat s1] concat wrapper reproduces train_fusion exactly at epoch 37; refit on all 11563 training-side windows
+[   758.6s] [2021-Q3 concat s2] concat wrapper reproduces train_fusion exactly at epoch 32; refit on all 11563 training-side windows
+[   786.7s] [2021-Q3 concat s2] done in 90.3s: inner 0.519968 eval 0.578772
+[   790.6s] fit 2021-Q3 concat s2: fitted eval 0.578772
+[   790.4s] [2021-Q3 concat s1] done in 100.8s: inner 0.520100 eval 0.574619
+[   794.4s] fit 2021-Q3 concat s1: fitted eval 0.574619
+[   795.6s] block 2021-Q3: improved - refit control -0.0086 [-0.0159, -0.0015], improved - supervised concat -0.0147 [-0.0226, -0.0068], improved - 7-day mean -0.0130 [-0.0220, -0.0037]
+[   799.3s] git: pushed 'robustness_dev: block 2021-Q3 results'
+[   799.4s] improved - refit control: mean -0.0174 combined [-0.0245, -0.0102] 4/4 -> robust
+[   799.4s] improved - supervised concat: mean -0.0246 combined [-0.0329, -0.0162] 4/4 -> robust
+[   799.4s] improved - 7-day mean: mean -0.0047 combined [-0.0117, +0.0019] 3/4 -> not robust
+[   799.4s] guard denied (main process): 0; exit 0
+exit 0

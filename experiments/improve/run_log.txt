@@ -1,0 +1,311 @@
+[     0.5s] data {'rows_kept': 23076, 'rows_after_2021_09_30_discarded_unparsed': 4600, 'max_date_loaded': '2021-09-30', 'train_windows': 11775, 'val_windows': 2607, 'train_athletes': 45, 'val_athletes': 47, 'train_dates': ['2020-01-16', '2021-06-30'], 'val_dates': ['2021-07-08', '2021-09-30'], 'train_equals_frozen_pack': True, 'val_equals_frozen_pack': True}
+F:\synth\confirmation\inference.py:265: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  optimizers = sum(isinstance(o, torch.optim.Optimizer) for o in gc.get_objects())
+[     3.1s]   frozen s0 L4 plain    ridge inner 0.47556 val 0.57144
+[     9.0s]   frozen s0 L4 plain    mlp   inner 0.46742 val 0.56447
+[     9.1s]   frozen s0 L4 residual ridge inner 0.49577 val 0.57800
+[    10.6s]   frozen s0 L4 residual mlp   inner 0.50961 val 0.59128
+[    10.8s]   frozen s0 L4 baseline ridge inner 0.47253 val 0.55928
+[    14.0s]   frozen s0 L4 baseline mlp   inner 0.46913 val 0.55780
+[    14.2s]   frozen s0 L4 blend    ridge inner 0.46767 val 0.55825
+[    19.7s]   frozen s0 L4 blend    mlp   inner 0.46243 val 0.55619
+[    20.0s]   frozen s0 L4 offset   ridge inner 0.47407 val 0.56834
+[    25.8s]   frozen s0 L4 offset   mlp   inner 0.46667 val 0.56126
+[    25.9s]   frozen s0 L3 plain    ridge inner 0.49011 val 0.57447
+[    27.4s]   frozen s0 L3 plain    mlp   inner 0.48167 val 0.57216
+[    28.4s]   frozen s1 L4 plain    ridge inner 0.48274 val 0.57556
+[    31.5s]   frozen s1 L4 plain    mlp   inner 0.47375 val 0.56962
+[    31.6s]   frozen s1 L4 residual ridge inner 0.49641 val 0.57893
+[    35.2s]   frozen s1 L4 residual mlp   inner 0.50965 val 0.59065
+[    35.5s]   frozen s1 L4 baseline ridge inner 0.47596 val 0.56187
+[    38.6s]   frozen s1 L4 baseline mlp   inner 0.47415 val 0.55936
+[    38.9s]   frozen s1 L4 blend    ridge inner 0.47652 val 0.56225
+[    42.1s]   frozen s1 L4 blend    mlp   inner 0.47081 val 0.56017
+[    42.4s]   frozen s1 L4 offset   ridge inner 0.48051 val 0.57208
+[    45.6s]   frozen s1 L4 offset   mlp   inner 0.47293 val 0.56440
+[    45.7s]   frozen s1 L3 plain    ridge inner 0.49371 val 0.57323
+[    47.6s]   frozen s1 L3 plain    mlp   inner 0.48345 val 0.56849
+[    48.5s]   frozen s2 L4 plain    ridge inner 0.48416 val 0.57406
+[    51.6s]   frozen s2 L4 plain    mlp   inner 0.47638 val 0.56797
+[    51.8s]   frozen s2 L4 residual ridge inner 0.49479 val 0.57794
+[    54.9s]   frozen s2 L4 residual mlp   inner 0.50622 val 0.59227
+[    55.1s]   frozen s2 L4 baseline ridge inner 0.47520 val 0.55891
+[    58.2s]   frozen s2 L4 baseline mlp   inner 0.47265 val 0.55730
+[    58.4s]   frozen s2 L4 blend    ridge inner 0.47451 val 0.55932
+[    61.6s]   frozen s2 L4 blend    mlp   inner 0.47005 val 0.55776
+[    61.9s]   frozen s2 L4 offset   ridge inner 0.48095 val 0.57087
+[    65.1s]   frozen s2 L4 offset   mlp   inner 0.47446 val 0.56452
+[    65.2s]   frozen s2 L3 plain    ridge inner 0.49265 val 0.57458
+[    66.6s]   frozen s2 L3 plain    mlp   inner 0.48774 val 0.56989
+[    66.6s] encoder control seed 0: selection run (inner fit <= 2021-05-12)
+[    73.2s]   control s0 epoch 5 loss 0.31833 inner-probe 0.50690 best 0.50690@5
+[    79.7s]   control s0 epoch 10 loss 0.33024 inner-probe 0.50327 best 0.50327@10
+[    86.3s]   control s0 epoch 15 loss 0.33432 inner-probe 0.50193 best 0.50193@15
+[    92.8s]   control s0 epoch 20 loss 0.33628 inner-probe 0.50437 best 0.50193@15
+[    99.5s]   control s0 epoch 25 loss 0.32684 inner-probe 0.50896 best 0.50193@15
+[   106.3s]   control s0 epoch 30 loss 0.31839 inner-probe 0.51283 best 0.50193@15
+[   113.2s]   control s0 epoch 35 loss 0.31125 inner-probe 0.52066 best 0.50193@15
+[   120.1s]   control s0 epoch 40 loss 0.30340 inner-probe 0.52053 best 0.50193@15
+[   126.9s]   control s0 epoch 45 loss 0.30163 inner-probe 0.52343 best 0.50193@15
+[   126.9s] encoder control seed 0: final run on all training targets for 15 epochs
+[   150.0s]   control s0 L4 plain    ridge inner 0.50193 val 0.57315
+[   152.7s]   control s0 L4 plain    mlp   inner 0.49891 val 0.57137
+[   152.8s]   control s0 L4 residual ridge inner 0.49931 val 0.57833
+[   154.2s]   control s0 L4 residual mlp   inner 0.51010 val 0.58990
+[   154.4s]   control s0 L4 baseline ridge inner 0.49004 val 0.55918
+[   157.6s]   control s0 L4 baseline mlp   inner 0.48937 val 0.55801
+[   157.9s]   control s0 L4 blend    ridge inner 0.48772 val 0.55873
+[   160.7s]   control s0 L4 blend    mlp   inner 0.48619 val 0.55803
+[   161.0s]   control s0 L4 offset   ridge inner 0.49984 val 0.56966
+[   163.8s]   control s0 L4 offset   mlp   inner 0.49797 val 0.56512
+[   164.0s]   control s0 L3 plain    ridge inner 0.50608 val 0.57056
+[   165.5s]   control s0 L3 plain    mlp   inner 0.50216 val 0.57065
+[   165.5s] encoder control seed 1: selection run (inner fit <= 2021-05-12)
+[   172.4s]   control s1 epoch 5 loss 0.28961 inner-probe 0.50762 best 0.50762@5
+[   179.4s]   control s1 epoch 10 loss 0.32302 inner-probe 0.50712 best 0.50712@10
+[   186.5s]   control s1 epoch 15 loss 0.32688 inner-probe 0.50532 best 0.50532@15
+[   193.5s]   control s1 epoch 20 loss 0.32540 inner-probe 0.50851 best 0.50532@15
+[   200.3s]   control s1 epoch 25 loss 0.31880 inner-probe 0.50859 best 0.50532@15
+[   207.0s]   control s1 epoch 30 loss 0.31338 inner-probe 0.51147 best 0.50532@15
+[   213.6s]   control s1 epoch 35 loss 0.30833 inner-probe 0.51723 best 0.50532@15
+[   220.2s]   control s1 epoch 40 loss 0.29973 inner-probe 0.52278 best 0.50532@15
+[   226.7s]   control s1 epoch 45 loss 0.29678 inner-probe 0.52377 best 0.50532@15
+[   226.7s] encoder control seed 1: final run on all training targets for 15 epochs
+[   249.1s]   control s1 L4 plain    ridge inner 0.50532 val 0.57534
+[   250.5s]   control s1 L4 plain    mlp   inner 0.49923 val 0.56636
+[   250.6s]   control s1 L4 residual ridge inner 0.49813 val 0.57753
+[   251.7s]   control s1 L4 residual mlp   inner 0.50994 val 0.58674
+[   251.9s]   control s1 L4 baseline ridge inner 0.49134 val 0.56073
+[   255.2s]   control s1 L4 baseline mlp   inner 0.49080 val 0.55936
+[   255.4s]   control s1 L4 blend    ridge inner 0.48840 val 0.56191
+[   257.0s]   control s1 L4 blend    mlp   inner 0.48664 val 0.55684
+[   257.2s]   control s1 L4 offset   ridge inner 0.50237 val 0.57136
+[   258.9s]   control s1 L4 offset   mlp   inner 0.49703 val 0.56310
+[   259.0s]   control s1 L3 plain    ridge inner 0.51079 val 0.56986
+[   260.5s]   control s1 L3 plain    mlp   inner 0.50619 val 0.56768
+[   260.5s] encoder control seed 2: selection run (inner fit <= 2021-05-12)
+[   267.4s]   control s2 epoch 5 loss 0.31711 inner-probe 0.50183 best 0.50183@5
+[   274.2s]   control s2 epoch 10 loss 0.33373 inner-probe 0.49962 best 0.49962@10
+[   283.3s]   control s2 epoch 15 loss 0.33540 inner-probe 0.50393 best 0.49962@10
+[   292.5s]   control s2 epoch 20 loss 0.32766 inner-probe 0.50532 best 0.49962@10
+[   301.4s]   control s2 epoch 25 loss 0.32594 inner-probe 0.50990 best 0.49962@10
+[   311.9s]   control s2 epoch 30 loss 0.32084 inner-probe 0.51628 best 0.49962@10
+[   321.1s]   control s2 epoch 35 loss 0.31113 inner-probe 0.51976 best 0.49962@10
+[   330.7s]   control s2 epoch 40 loss 0.30700 inner-probe 0.52392 best 0.49962@10
+[   330.8s] encoder control seed 2: final run on all training targets for 10 epochs
+[   352.5s]   control s2 L4 plain    ridge inner 0.49962 val 0.57456
+[   354.1s]   control s2 L4 plain    mlp   inner 0.49539 val 0.57075
+[   354.3s]   control s2 L4 residual ridge inner 0.49797 val 0.57822
+[   355.5s]   control s2 L4 residual mlp   inner 0.50945 val 0.58718
+[   355.7s]   control s2 L4 baseline ridge inner 0.48700 val 0.55913
+[   359.5s]   control s2 L4 baseline mlp   inner 0.48944 val 0.55757
+[   359.8s]   control s2 L4 blend    ridge inner 0.48563 val 0.56061
+[   361.5s]   control s2 L4 blend    mlp   inner 0.48448 val 0.55780
+[   361.9s]   control s2 L4 offset   ridge inner 0.49648 val 0.57140
+[   363.8s]   control s2 L4 offset   mlp   inner 0.49302 val 0.56559
+[   363.9s]   control s2 L3 plain    ridge inner 0.50506 val 0.57276
+[   367.9s]   control s2 L3 plain    mlp   inner 0.49819 val 0.56706
+[   367.9s] encoder aux_0.3 seed 0: selection run (inner fit <= 2021-05-12)
+[   377.0s]   aux_0.3 s0 epoch 5 loss 0.50536 inner-probe 0.50412 best 0.50412@5
+[   385.9s]   aux_0.3 s0 epoch 10 loss 0.51049 inner-probe 0.50323 best 0.50323@10
+[   396.3s]   aux_0.3 s0 epoch 15 loss 0.50631 inner-probe 0.50737 best 0.50323@10
+[   406.5s]   aux_0.3 s0 epoch 20 loss 0.50240 inner-probe 0.50583 best 0.50323@10
+[   416.7s]   aux_0.3 s0 epoch 25 loss 0.49331 inner-probe 0.50931 best 0.50323@10
+[   426.6s]   aux_0.3 s0 epoch 30 loss 0.48508 inner-probe 0.51390 best 0.50323@10
+[   436.5s]   aux_0.3 s0 epoch 35 loss 0.47489 inner-probe 0.52453 best 0.50323@10
+[   446.2s]   aux_0.3 s0 epoch 40 loss 0.46631 inner-probe 0.52949 best 0.50323@10
+[   446.2s] encoder aux_0.3 seed 0: final run on all training targets for 10 epochs
+[   464.8s]   aux_0.3 s0 L4 plain    ridge inner 0.50323 val 0.56546
+[   466.4s]   aux_0.3 s0 L4 plain    mlp   inner 0.50048 val 0.56752
+[   466.6s]   aux_0.3 s0 L4 residual ridge inner 0.50093 val 0.57712
+[   472.6s]   aux_0.3 s0 L4 residual mlp   inner 0.50986 val 0.58844
+[   472.8s]   aux_0.3 s0 L4 baseline ridge inner 0.49342 val 0.55760
+[   476.4s]   aux_0.3 s0 L4 baseline mlp   inner 0.48927 val 0.56019
+[   476.7s]   aux_0.3 s0 L4 blend    ridge inner 0.48846 val 0.55862
+[   478.4s]   aux_0.3 s0 L4 blend    mlp   inner 0.48761 val 0.55696
+[   478.8s]   aux_0.3 s0 L4 offset   ridge inner 0.50024 val 0.56220
+[   480.5s]   aux_0.3 s0 L4 offset   mlp   inner 0.49866 val 0.56234
+[   480.6s]   aux_0.3 s0 L3 plain    ridge inner 0.49971 val 0.55900
+[   482.1s]   aux_0.3 s0 L3 plain    mlp   inner 0.50267 val 0.56480
+[   482.1s]   aux_0.3 s0 head direct inner 0.51029 val 0.57357
+[   482.1s] encoder aux_0.3 seed 1: selection run (inner fit <= 2021-05-12)
+[   488.9s]   aux_0.3 s1 epoch 5 loss 0.49208 inner-probe 0.50512 best 0.50512@5
+[   495.8s]   aux_0.3 s1 epoch 10 loss 0.51487 inner-probe 0.50239 best 0.50239@10
+[   502.6s]   aux_0.3 s1 epoch 15 loss 0.50931 inner-probe 0.50588 best 0.50239@10
+[   509.3s]   aux_0.3 s1 epoch 20 loss 0.50074 inner-probe 0.51060 best 0.50239@10
+[   516.1s]   aux_0.3 s1 epoch 25 loss 0.49339 inner-probe 0.51106 best 0.50239@10
+[   522.8s]   aux_0.3 s1 epoch 30 loss 0.47984 inner-probe 0.51633 best 0.50239@10
+[   529.5s]   aux_0.3 s1 epoch 35 loss 0.47327 inner-probe 0.51976 best 0.50239@10
+[   536.2s]   aux_0.3 s1 epoch 40 loss 0.46078 inner-probe 0.52679 best 0.50239@10
+[   536.2s] encoder aux_0.3 seed 1: final run on all training targets for 10 epochs
+[   551.5s]   aux_0.3 s1 L4 plain    ridge inner 0.50239 val 0.56929
+[   554.6s]   aux_0.3 s1 L4 plain    mlp   inner 0.49538 val 0.56831
+[   554.7s]   aux_0.3 s1 L4 residual ridge inner 0.49906 val 0.57998
+[   558.4s]   aux_0.3 s1 L4 residual mlp   inner 0.50936 val 0.58986
+[   558.6s]   aux_0.3 s1 L4 baseline ridge inner 0.49143 val 0.55957
+[   561.8s]   aux_0.3 s1 L4 baseline mlp   inner 0.48930 val 0.56013
+[   562.0s]   aux_0.3 s1 L4 blend    ridge inner 0.48789 val 0.56043
+[   565.1s]   aux_0.3 s1 L4 blend    mlp   inner 0.48319 val 0.55640
+[   565.4s]   aux_0.3 s1 L4 offset   ridge inner 0.49948 val 0.56546
+[   568.6s]   aux_0.3 s1 L4 offset   mlp   inner 0.49455 val 0.56302
+[   568.8s]   aux_0.3 s1 L3 plain    ridge inner 0.49842 val 0.56298
+[   570.1s]   aux_0.3 s1 L3 plain    mlp   inner 0.49947 val 0.56798
+[   570.1s]   aux_0.3 s1 head direct inner 0.50259 val 0.56877
+[   570.1s] encoder aux_0.3 seed 2: selection run (inner fit <= 2021-05-12)
+[   576.8s]   aux_0.3 s2 epoch 5 loss 0.52740 inner-probe 0.49808 best 0.49808@5
+[   583.5s]   aux_0.3 s2 epoch 10 loss 0.51960 inner-probe 0.49737 best 0.49737@10
+[   590.3s]   aux_0.3 s2 epoch 15 loss 0.51052 inner-probe 0.49772 best 0.49737@10
+[   597.0s]   aux_0.3 s2 epoch 20 loss 0.50424 inner-probe 0.49981 best 0.49737@10
+[   606.0s]   aux_0.3 s2 epoch 25 loss 0.49374 inner-probe 0.50499 best 0.49737@10
+[   614.3s]   aux_0.3 s2 epoch 30 loss 0.48751 inner-probe 0.50811 best 0.49737@10
+[   621.3s]   aux_0.3 s2 epoch 35 loss 0.47734 inner-probe 0.51893 best 0.49737@10
+[   628.3s]   aux_0.3 s2 epoch 40 loss 0.47086 inner-probe 0.51872 best 0.49737@10
+[   628.3s] encoder aux_0.3 seed 2: final run on all training targets for 10 epochs
+[   644.0s]   aux_0.3 s2 L4 plain    ridge inner 0.49737 val 0.56689
+[   645.4s]   aux_0.3 s2 L4 plain    mlp   inner 0.49331 val 0.56243
+[   645.5s]   aux_0.3 s2 L4 residual ridge inner 0.49590 val 0.58080
+[   646.8s]   aux_0.3 s2 L4 residual mlp   inner 0.50907 val 0.58668
+[   646.9s]   aux_0.3 s2 L4 baseline ridge inner 0.48577 val 0.55308
+[   650.1s]   aux_0.3 s2 L4 baseline mlp   inner 0.48871 val 0.55657
+[   650.3s]   aux_0.3 s2 L4 blend    ridge inner 0.48502 val 0.55571
+[   651.7s]   aux_0.3 s2 L4 blend    mlp   inner 0.48188 val 0.55246
+[   652.0s]   aux_0.3 s2 L4 offset   ridge inner 0.49571 val 0.56339
+[   653.5s]   aux_0.3 s2 L4 offset   mlp   inner 0.49142 val 0.55751
+[   653.6s]   aux_0.3 s2 L3 plain    ridge inner 0.49725 val 0.55895
+[   656.8s]   aux_0.3 s2 L3 plain    mlp   inner 0.49577 val 0.56388
+[   656.8s]   aux_0.3 s2 head direct inner 0.50321 val 0.57284
+[   656.8s] encoder aux_1.0 seed 0: selection run (inner fit <= 2021-05-12)
+[   663.8s]   aux_1.0 s0 epoch 5 loss 0.95056 inner-probe 0.50523 best 0.50523@5
+[   670.7s]   aux_1.0 s0 epoch 10 loss 0.94117 inner-probe 0.50475 best 0.50475@10
+[   677.7s]   aux_1.0 s0 epoch 15 loss 0.92474 inner-probe 0.50559 best 0.50475@10
+[   684.6s]   aux_1.0 s0 epoch 20 loss 0.90620 inner-probe 0.50613 best 0.50475@10
+[   691.5s]   aux_1.0 s0 epoch 25 loss 0.88930 inner-probe 0.50658 best 0.50475@10
+[   700.6s]   aux_1.0 s0 epoch 30 loss 0.86966 inner-probe 0.51393 best 0.50475@10
+[   711.2s]   aux_1.0 s0 epoch 35 loss 0.85075 inner-probe 0.52301 best 0.50475@10
+[   721.8s]   aux_1.0 s0 epoch 40 loss 0.83118 inner-probe 0.53121 best 0.50475@10
+[   721.8s] encoder aux_1.0 seed 0: final run on all training targets for 10 epochs
+[   744.7s]   aux_1.0 s0 L4 plain    ridge inner 0.50475 val 0.56471
+[   746.4s]   aux_1.0 s0 L4 plain    mlp   inner 0.50038 val 0.56449
+[   746.6s]   aux_1.0 s0 L4 residual ridge inner 0.49985 val 0.57692
+[   750.4s]   aux_1.0 s0 L4 residual mlp   inner 0.51042 val 0.59837
+[   750.6s]   aux_1.0 s0 L4 baseline ridge inner 0.49373 val 0.55608
+[   754.3s]   aux_1.0 s0 L4 baseline mlp   inner 0.48900 val 0.56044
+[   754.6s]   aux_1.0 s0 L4 blend    ridge inner 0.48767 val 0.55626
+[   756.3s]   aux_1.0 s0 L4 blend    mlp   inner 0.48691 val 0.55397
+[   756.6s]   aux_1.0 s0 L4 offset   ridge inner 0.50077 val 0.56110
+[   758.4s]   aux_1.0 s0 L4 offset   mlp   inner 0.49860 val 0.56041
+[   758.5s]   aux_1.0 s0 L3 plain    ridge inner 0.50054 val 0.55981
+[   760.4s]   aux_1.0 s0 L3 plain    mlp   inner 0.50377 val 0.56157
+[   760.4s]   aux_1.0 s0 head direct inner 0.50700 val 0.56951
+[   760.4s] encoder aux_1.0 seed 1: selection run (inner fit <= 2021-05-12)
+[   770.3s]   aux_1.0 s1 epoch 5 loss 0.94548 inner-probe 0.50141 best 0.50141@5
+[   778.5s]   aux_1.0 s1 epoch 10 loss 0.94649 inner-probe 0.50395 best 0.50141@5
+[   788.6s]   aux_1.0 s1 epoch 15 loss 0.93057 inner-probe 0.50567 best 0.50141@5
+[   797.8s]   aux_1.0 s1 epoch 20 loss 0.91235 inner-probe 0.51020 best 0.50141@5
+[   804.6s]   aux_1.0 s1 epoch 25 loss 0.88786 inner-probe 0.51379 best 0.50141@5
+[   811.7s]   aux_1.0 s1 epoch 30 loss 0.86779 inner-probe 0.51509 best 0.50141@5
+[   818.5s]   aux_1.0 s1 epoch 35 loss 0.85111 inner-probe 0.52316 best 0.50141@5
+[   818.5s] encoder aux_1.0 seed 1: final run on all training targets for 5 epochs
+[   826.7s]   aux_1.0 s1 L4 plain    ridge inner 0.50141 val 0.56870
+[   829.8s]   aux_1.0 s1 L4 plain    mlp   inner 0.49634 val 0.56201
+[   829.9s]   aux_1.0 s1 L4 residual ridge inner 0.50167 val 0.57795
+[   832.1s]   aux_1.0 s1 L4 residual mlp   inner 0.50789 val 0.58832
+[   832.2s]   aux_1.0 s1 L4 baseline ridge inner 0.48944 val 0.55848
+[   835.4s]   aux_1.0 s1 L4 baseline mlp   inner 0.48871 val 0.55662
+[   835.6s]   aux_1.0 s1 L4 blend    ridge inner 0.48863 val 0.56082
+[   838.8s]   aux_1.0 s1 L4 blend    mlp   inner 0.48491 val 0.55480
+[   839.1s]   aux_1.0 s1 L4 offset   ridge inner 0.49835 val 0.56394
+[   842.3s]   aux_1.0 s1 L4 offset   mlp   inner 0.49495 val 0.55709
+[   842.5s]   aux_1.0 s1 L3 plain    ridge inner 0.49872 val 0.56106
+[   845.6s]   aux_1.0 s1 L3 plain    mlp   inner 0.49789 val 0.56156
+[   845.6s]   aux_1.0 s1 head direct inner 0.51323 val 0.57020
+[   845.6s] encoder aux_1.0 seed 2: selection run (inner fit <= 2021-05-12)
+[   852.2s]   aux_1.0 s2 epoch 5 loss 0.97501 inner-probe 0.50605 best 0.50605@5
+[   859.0s]   aux_1.0 s2 epoch 10 loss 0.95073 inner-probe 0.50115 best 0.50115@10
+[   865.7s]   aux_1.0 s2 epoch 15 loss 0.92523 inner-probe 0.50335 best 0.50115@10
+[   872.5s]   aux_1.0 s2 epoch 20 loss 0.90833 inner-probe 0.50401 best 0.50115@10
+[   879.2s]   aux_1.0 s2 epoch 25 loss 0.88579 inner-probe 0.50872 best 0.50115@10
+[   886.0s]   aux_1.0 s2 epoch 30 loss 0.87033 inner-probe 0.50969 best 0.50115@10
+[   892.7s]   aux_1.0 s2 epoch 35 loss 0.84735 inner-probe 0.51960 best 0.50115@10
+[   899.4s]   aux_1.0 s2 epoch 40 loss 0.83044 inner-probe 0.52303 best 0.50115@10
+[   899.4s] encoder aux_1.0 seed 2: final run on all training targets for 10 epochs
+[   914.8s]   aux_1.0 s2 L4 plain    ridge inner 0.50115 val 0.56472
+[   916.1s]   aux_1.0 s2 L4 plain    mlp   inner 0.49320 val 0.56248
+[   916.3s]   aux_1.0 s2 L4 residual ridge inner 0.49709 val 0.57672
+[   919.9s]   aux_1.0 s2 L4 residual mlp   inner 0.50893 val 0.58647
+[   920.1s]   aux_1.0 s2 L4 baseline ridge inner 0.48865 val 0.55123
+[   923.2s]   aux_1.0 s2 L4 baseline mlp   inner 0.48989 val 0.55509
+[   923.5s]   aux_1.0 s2 L4 blend    ridge inner 0.48550 val 0.55756
+[   924.9s]   aux_1.0 s2 L4 blend    mlp   inner 0.48114 val 0.55150
+[   925.1s]   aux_1.0 s2 L4 offset   ridge inner 0.49825 val 0.56076
+[   926.6s]   aux_1.0 s2 L4 offset   mlp   inner 0.49232 val 0.55704
+[   926.7s]   aux_1.0 s2 L3 plain    ridge inner 0.49911 val 0.55718
+[   929.8s]   aux_1.0 s2 L3 plain    mlp   inner 0.49901 val 0.56627
+[   929.8s]   aux_1.0 s2 head direct inner 0.50876 val 0.57124
+[   929.8s] encoder magnitude seed 0: selection run (inner fit <= 2021-05-12)
+[   936.4s]   magnitude s0 epoch 5 loss 1.28025 inner-probe 0.50851 best 0.50851@5
+[   943.2s]   magnitude s0 epoch 10 loss 1.30612 inner-probe 0.50442 best 0.50442@10
+[   949.9s]   magnitude s0 epoch 15 loss 1.30641 inner-probe 0.50592 best 0.50442@10
+[   956.5s]   magnitude s0 epoch 20 loss 1.31141 inner-probe 0.51434 best 0.50442@10
+[   963.0s]   magnitude s0 epoch 25 loss 1.31753 inner-probe 0.51342 best 0.50442@10
+[   969.5s]   magnitude s0 epoch 30 loss 1.31891 inner-probe 0.51989 best 0.50442@10
+[   976.0s]   magnitude s0 epoch 35 loss 1.30972 inner-probe 0.52700 best 0.50442@10
+[   982.5s]   magnitude s0 epoch 40 loss 1.30760 inner-probe 0.53331 best 0.50442@10
+[   982.5s] encoder magnitude seed 0: final run on all training targets for 10 epochs
+[   999.8s]   magnitude s0 L4 plain    ridge inner 0.50442 val 0.57145
+[  1004.2s]   magnitude s0 L4 plain    mlp   inner 0.49998 val 0.56658
+[  1004.3s]   magnitude s0 L4 residual ridge inner 0.50017 val 0.58015
+[  1006.9s]   magnitude s0 L4 residual mlp   inner 0.50973 val 0.59073
+[  1007.1s]   magnitude s0 L4 baseline ridge inner 0.49096 val 0.56092
+[  1008.8s]   magnitude s0 L4 baseline mlp   inner 0.49382 val 0.56454
+[  1009.1s]   magnitude s0 L4 blend    ridge inner 0.48716 val 0.55937
+[  1013.1s]   magnitude s0 L4 blend    mlp   inner 0.48659 val 0.55743
+[  1013.4s]   magnitude s0 L4 offset   ridge inner 0.50150 val 0.56683
+[  1017.6s]   magnitude s0 L4 offset   mlp   inner 0.49833 val 0.56266
+[  1017.7s]   magnitude s0 L3 plain    ridge inner 0.51302 val 0.57186
+[  1021.8s]   magnitude s0 L3 plain    mlp   inner 0.50619 val 0.57580
+[  1021.8s] encoder magnitude seed 1: selection run (inner fit <= 2021-05-12)
+[  1031.0s]   magnitude s1 epoch 5 loss 1.25245 inner-probe 0.50294 best 0.50294@5
+[  1040.4s]   magnitude s1 epoch 10 loss 1.26331 inner-probe 0.50411 best 0.50294@5
+[  1048.7s]   magnitude s1 epoch 15 loss 1.26517 inner-probe 0.50583 best 0.50294@5
+[  1055.4s]   magnitude s1 epoch 20 loss 1.26452 inner-probe 0.50592 best 0.50294@5
+[  1064.1s]   magnitude s1 epoch 25 loss 1.28241 inner-probe 0.50798 best 0.50294@5
+[  1074.2s]   magnitude s1 epoch 30 loss 1.26792 inner-probe 0.51227 best 0.50294@5
+[  1084.0s]   magnitude s1 epoch 35 loss 1.26823 inner-probe 0.51353 best 0.50294@5
+[  1084.0s] encoder magnitude seed 1: final run on all training targets for 5 epochs
+[  1095.5s]   magnitude s1 L4 plain    ridge inner 0.50294 val 0.57062
+[  1099.3s]   magnitude s1 L4 plain    mlp   inner 0.49806 val 0.56799
+[  1099.4s]   magnitude s1 L4 residual ridge inner 0.50078 val 0.58027
+[  1103.4s]   magnitude s1 L4 residual mlp   inner 0.50833 val 0.58781
+[  1103.7s]   magnitude s1 L4 baseline ridge inner 0.49034 val 0.55963
+[  1107.4s]   magnitude s1 L4 baseline mlp   inner 0.48883 val 0.55967
+[  1107.7s]   magnitude s1 L4 blend    ridge inner 0.48688 val 0.55932
+[  1111.6s]   magnitude s1 L4 blend    mlp   inner 0.48573 val 0.55678
+[  1112.0s]   magnitude s1 L4 offset   ridge inner 0.50029 val 0.56663
+[  1115.6s]   magnitude s1 L4 offset   mlp   inner 0.49647 val 0.56372
+[  1115.8s]   magnitude s1 L3 plain    ridge inner 0.50809 val 0.57351
+[  1119.6s]   magnitude s1 L3 plain    mlp   inner 0.50301 val 0.57054
+[  1119.6s] encoder magnitude seed 2: selection run (inner fit <= 2021-05-12)
+[  1128.3s]   magnitude s2 epoch 5 loss 1.25826 inner-probe 0.50332 best 0.50332@5
+[  1137.5s]   magnitude s2 epoch 10 loss 1.27180 inner-probe 0.50301 best 0.50301@10
+[  1147.0s]   magnitude s2 epoch 15 loss 1.27892 inner-probe 0.50526 best 0.50301@10
+[  1156.5s]   magnitude s2 epoch 20 loss 1.28786 inner-probe 0.51166 best 0.50301@10
+[  1165.8s]   magnitude s2 epoch 25 loss 1.29111 inner-probe 0.51328 best 0.50301@10
+[  1174.6s]   magnitude s2 epoch 30 loss 1.28966 inner-probe 0.51956 best 0.50301@10
+[  1182.5s]   magnitude s2 epoch 35 loss 1.29056 inner-probe 0.52531 best 0.50301@10
+[  1189.8s]   magnitude s2 epoch 40 loss 1.29299 inner-probe 0.52881 best 0.50301@10
+[  1189.8s] encoder magnitude seed 2: final run on all training targets for 10 epochs
+[  1204.8s]   magnitude s2 L4 plain    ridge inner 0.50301 val 0.57783
+[  1207.9s]   magnitude s2 L4 plain    mlp   inner 0.49992 val 0.57210
+[  1208.1s]   magnitude s2 L4 residual ridge inner 0.49681 val 0.58028
+[  1210.2s]   magnitude s2 L4 residual mlp   inner 0.50777 val 0.59189
+[  1210.3s]   magnitude s2 L4 baseline ridge inner 0.48799 val 0.56078
+[  1213.5s]   magnitude s2 L4 baseline mlp   inner 0.49127 val 0.56274
+[  1213.7s]   magnitude s2 L4 blend    ridge inner 0.48593 val 0.56297
+[  1216.8s]   magnitude s2 L4 blend    mlp   inner 0.48531 val 0.55801
+[  1217.1s]   magnitude s2 L4 offset   ridge inner 0.50010 val 0.57365
+[  1220.3s]   magnitude s2 L4 offset   mlp   inner 0.49657 val 0.56705
+[  1220.5s]   magnitude s2 L3 plain    ridge inner 0.51137 val 0.57656
+[  1223.5s]   magnitude s2 L3 plain    mlp   inner 0.50647 val 0.57820
+[  1223.6s] pick aux_0.3|L4|blend|mlp 0.5552706190228333 | frozen pick frozen|L4|blend|mlp 0.5580400476494195 | guard denied 0
+exit=0

@@ -1,0 +1,13 @@
+{
+ "created_utc": "2026-10-10T10:00:47.999735+00:00",
+ "roots": {
+  "F:\\synth\\.venv-mlp": {
+   "files": 19085,
+   "listing_sha256": "a1fd46d703bd3e806e37dd320757d68ea0154804fac85dd1358d20baf7621f64"
+  },
+  "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python": {
+   "files": 12120,
+   "listing_sha256": "0f06190eeff4e599fd38f14236df9fba7363e74412fdb7eca41dd2a9ba772491"
+  }
+ }
+}

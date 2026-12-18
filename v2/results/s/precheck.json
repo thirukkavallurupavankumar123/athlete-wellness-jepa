@@ -1,0 +1,25 @@
+{
+ "S0_retrained_vs_T14_2020Q4_s0": {
+  "predictions_identical": true,
+  "max_abs_prediction_diff": 0.0,
+  "fields_identical": {
+   "encoder_best_epoch": true,
+   "encoder_epochs_run": true,
+   "readout_stop_epoch": true,
+   "blend_weights": true,
+   "inner_score": true,
+   "inner_fit_score": true,
+   "train_score": true,
+   "encoder_history": true
+  },
+  "passed": true
+ },
+ "S1_identity_at_init_2020Q4_s0": {
+  "windows": 4672,
+  "film_identity_exact": true,
+  "gates_exactly_one": true,
+  "target_equals_online": true,
+  "passed": true
+ },
+ "passed": true
+}

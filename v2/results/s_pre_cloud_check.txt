@@ -1,0 +1,4 @@
+pre-chosen improved model (aux_0.3 / L4 / blend / MLP)       0.555271   0.555271    -2.75e-10
+
+per-seed: refit [0.564862, 0.569539, 0.567778] (ref [0.564862, 0.569539, 0.567778]); pick [0.55696, 0.556395, 0.552456] (ref [0.55696, 0.556395, 0.552456])
+max |difference| 4.72e-07 (tolerance 0.001); guard denied opens 0; 37s -> PASS

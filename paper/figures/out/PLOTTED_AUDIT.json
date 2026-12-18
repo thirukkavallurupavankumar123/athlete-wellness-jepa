@@ -1,0 +1,106 @@
+{
+ "Figure 2": {
+  "values": 108,
+  "matched": 108,
+  "unmatched": []
+ },
+ "Figure 3": {
+  "values": 40,
+  "matched": 40,
+  "unmatched": []
+ },
+ "Figure 4": {
+  "values": 123,
+  "matched": 123,
+  "unmatched": []
+ },
+ "Figure 5": {
+  "values": 74,
+  "matched": 74,
+  "unmatched": []
+ },
+ "Supplementary Figure S1": {
+  "values": 246,
+  "matched": 246,
+  "unmatched": []
+ },
+ "Supplementary Figure S2": {
+  "values": 64,
+  "matched": 64,
+  "unmatched": []
+ },
+ "Figure 1": {
+  "counts": [
+   [
+    "SoccerMon",
+    "calendar_rows",
+    23076,
+    23076,
+    "PASS"
+   ],
+   [
+    "SoccerMon",
+    "report_days",
+    15072,
+    15072,
+    "PASS"
+   ],
+   [
+    "SoccerMon",
+    "complete_days",
+    14998,
+    14998,
+    "PASS"
+   ],
+   [
+    "SoccerMon",
+    "eligible_targets",
+    14605,
+    14605,
+    "PASS"
+   ],
+   [
+    "SoccerMon",
+    "evaluation_windows",
+    9733,
+    9733,
+    "PASS"
+   ],
+   [
+    "PMData",
+    "calendar_rows",
+    2299,
+    2299,
+    "PASS"
+   ],
+   [
+    "PMData",
+    "report_days",
+    1724,
+    1724,
+    "PASS"
+   ],
+   [
+    "PMData",
+    "complete_days",
+    1651,
+    1651,
+    "PASS"
+   ],
+   [
+    "PMData",
+    "eligible_targets",
+    1546,
+    1546,
+    "PASS"
+   ],
+   [
+    "PMData",
+    "evaluation_windows",
+    995,
+    995,
+    "PASS"
+   ]
+  ]
+ }
+}

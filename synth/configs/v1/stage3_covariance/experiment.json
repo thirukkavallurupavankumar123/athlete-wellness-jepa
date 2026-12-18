@@ -1,0 +1,57 @@
+{
+  "dimension": 64,
+  "variants": [
+    "both",
+    "wellness_only"
+  ],
+  "encoder_seeds": [
+    0,
+    1,
+    2
+  ],
+  "probe_seeds": [
+    0,
+    1,
+    2
+  ],
+  "jepa_fits": 6,
+  "mlp_fits": 18,
+  "covariance": {
+    "coefficient": 0.01,
+    "branch": "prediction",
+    "normalize_eps": 1e-12,
+    "scale": 8.0,
+    "correction": 1,
+    "off_diagonal_entries": 4032,
+    "reduction": "mean_squared",
+    "athlete_weighted": false,
+    "epsilon": 0.0,
+    "dtype": "float32",
+    "singleton": "connected_zero"
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 6,
+    "evaluation_every": 5
+  },
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 1729,
+  "gates": {
+    "rank_ratio_min": 1.2,
+    "covariance_ratio_max": 0.8,
+    "mean_trace_ratio_min": 0.95,
+    "preservation_margin": 0.002,
+    "max_variable_deterioration": 0.05,
+    "ridge_promotion_margin": 0.005
+  },
+  "primary_variant": "both",
+  "primary_probe": "ridge",
+  "development_only": true,
+  "offline_gradient_rows": 128,
+  "max_jepa_steps": 55200,
+  "max_mlp_steps": 165600
+}

@@ -1,0 +1,60 @@
+test_deterministic (confirmation.tests.test_analysis.EndToEnd.test_deterministic) ... ok
+test_populations_and_comparisons (confirmation.tests.test_analysis.EndToEnd.test_populations_and_comparisons) ... ok
+test_report_exclusions_before_metrics (confirmation.tests.test_analysis.EndToEnd.test_report_exclusions_before_metrics) ... ok
+test_athlete_bootstrap_coverage_near_95 (confirmation.tests.test_bootstrap.Coverage.test_athlete_bootstrap_coverage_near_95) ... ok
+test_crossed_never_narrower_with_calendar_variance (confirmation.tests.test_bootstrap.Crossed.test_crossed_never_narrower_with_calendar_variance) ... ok
+test_athletes_weighted_equally_not_by_window_count (confirmation.tests.test_bootstrap.Weighting.test_athletes_weighted_equally_not_by_window_count) ... ok
+test_dropout_fraction_reported (confirmation.tests.test_bootstrap.Weighting.test_dropout_fraction_reported) ... ok
+test_equal_athlete_with_multiplicity (confirmation.tests.test_bootstrap.Weighting.test_equal_athlete_with_multiplicity) ... ok
+test_shared_draws_and_crossed_reduces_to_athlete_with_one_week (confirmation.tests.test_bootstrap.Weighting.test_shared_draws_and_crossed_reduces_to_athlete_with_one_week) ... ok
+test_a_fails (confirmation.tests.test_decide.Gatekeeping.test_a_fails) ... ok
+test_all_open (confirmation.tests.test_decide.Gatekeeping.test_all_open) ... ok
+test_b_fails (confirmation.tests.test_decide.Gatekeeping.test_b_fails) ... ok
+test_c_fails_then_d_descriptive (confirmation.tests.test_decide.Gatekeeping.test_c_fails_then_d_descriptive) ... ok
+test_not_robust_opens_gate (confirmation.tests.test_decide.Gatekeeping.test_not_robust_opens_gate) ... ok
+test_boundaries (confirmation.tests.test_decide.Labels.test_boundaries) ... ok
+test_confirmed (confirmation.tests.test_decide.Labels.test_confirmed) ... ok
+test_confirmed_not_robust (confirmation.tests.test_decide.Labels.test_confirmed_not_robust) ... ok
+test_inconclusive (confirmation.tests.test_decide.Labels.test_inconclusive) ... ok
+test_not_confirmed (confirmation.tests.test_decide.Labels.test_not_confirmed) ... ok
+test_reversed (confirmation.tests.test_decide.Labels.test_reversed) ... ok
+test_unclassified_gap (confirmation.tests.test_decide.Labels.test_unclassified_gap) ... ok
+test_precedence_and_codes (confirmation.tests.test_eligibility.Codes.test_precedence_and_codes) ... ok
+test_unrostered_athlete_refused (confirmation.tests.test_eligibility.Codes.test_unrostered_athlete_refused) ... ok
+test_dst_days_are_single_calendar_days (confirmation.tests.test_eligibility.RunIn.test_dst_days_are_single_calendar_days) ... ok
+test_export_relative_start_unknown_before_first_record (confirmation.tests.test_eligibility.RunIn.test_export_relative_start_unknown_before_first_record) ... ok
+test_gap_cap_28 (confirmation.tests.test_eligibility.RunIn.test_gap_cap_28) ... ok
+test_never_seen_training_still_eligible (confirmation.tests.test_eligibility.RunIn.test_never_seen_training_still_eligible) ... ok
+test_on_or_before_boundary (confirmation.tests.test_eligibility.RunIn.test_on_or_before_boundary) ... ok
+test_session_id_duplicate_refused_but_multi_session_days_allowed (confirmation.tests.test_io.DuplicateIngest.test_session_id_duplicate_refused_but_multi_session_days_allowed) ... ok
+test_value_columns_refused (confirmation.tests.test_io.DuplicateIngest.test_value_columns_refused) ... ok
+test_wellness_duplicate_refused_with_counts (confirmation.tests.test_io.DuplicateIngest.test_wellness_duplicate_refused_with_counts) ... ok
+test_eligibility_codes (confirmation.tests.test_io.Schema.test_eligibility_codes) ... ok
+test_missing_variable_and_unpaired_keys (confirmation.tests.test_io.Schema.test_missing_variable_and_unpaired_keys) ... ok
+test_nonfinite_refused (confirmation.tests.test_io.Schema.test_nonfinite_refused) ... ok
+test_target_sd_must_be_frozen (confirmation.tests.test_io.Schema.test_target_sd_must_be_frozen) ... ok
+test_truth_must_agree_across_fits (confirmation.tests.test_io.Schema.test_truth_must_agree_across_fits) ... ok
+test_unknown_and_missing_fit (confirmation.tests.test_io.Schema.test_unknown_and_missing_fit) ... ok
+test_valid_passes (confirmation.tests.test_io.Schema.test_valid_passes) ... ok
+test_wrong_columns (confirmation.tests.test_io.Schema.test_wrong_columns) ... ok
+test_composites_reproduce_metric (confirmation.tests.test_metric.FrozenEquivalence.test_composites_reproduce_metric) ... ok
+test_per_variable_equals_level_metrics (confirmation.tests.test_metric.FrozenEquivalence.test_per_variable_equals_level_metrics) ... ok
+test_score_equals_frozen_score_and_level_metrics (confirmation.tests.test_metric.FrozenEquivalence.test_score_equals_frozen_score_and_level_metrics) ... ok
+test_formula_reproduces_frozen_model_h_ref (confirmation.tests.test_projection.Projection.test_formula_reproduces_frozen_model_h_ref) ... ok
+test_presence_keys_match_valued_export (confirmation.tests.test_projection.Projection.test_presence_keys_match_valued_export) ... ok
+test_project_counts_and_min_targets (confirmation.tests.test_projection.Projection.test_project_counts_and_min_targets) ... ok
+test_rejects_outcome_columns (confirmation.tests.test_projection.Projection.test_rejects_outcome_columns) ... ok
+test_stopping_rule (confirmation.tests.test_projection.Projection.test_stopping_rule) ... ok
+test_contrast_signs (confirmation.tests.test_seeds.Order.test_contrast_signs) ... ok
+test_incomplete_seed_set_refused (confirmation.tests.test_seeds.Order.test_incomplete_seed_set_refused) ... ok
+test_metric_mean_differs_from_metric_of_mean_prediction (confirmation.tests.test_seeds.Order.test_metric_mean_differs_from_metric_of_mean_prediction) ... ok
+test_mlp_probe_mean_within_encoder_then_encoder_mean (confirmation.tests.test_seeds.Order.test_mlp_probe_mean_within_encoder_then_encoder_mean) ... ok
+test_predictions_never_ensembled (confirmation.tests.test_seeds.Order.test_predictions_never_ensembled) ... ok
+test_ridge_uses_three_encoder_fits_of_its_width (confirmation.tests.test_seeds.Order.test_ridge_uses_three_encoder_fits_of_its_width) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 4.051s
+
+OK
+
+[coverage] 500 studies, N=25, 150 days, R=2000: 0.936

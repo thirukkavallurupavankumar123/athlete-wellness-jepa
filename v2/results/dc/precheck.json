@@ -1,0 +1,307 @@
+{
+ "C1": {
+  "2020-Q4 s0": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2020-Q4 s1": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2020-Q4 s2": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q1 s0": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q1 s1": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q1 s2": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q2 s0": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q2 s1": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q2 s2": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q3 s0": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q3 s1": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  },
+  "2021-Q3 s2": {
+   "identical_to_T7": true,
+   "identical_to_R0_v1_final": true,
+   "max_abs_diff_T7": 0.0,
+   "fields_identical": {
+    "encoder_best_epoch": true,
+    "encoder_epochs_run": true,
+    "encoder_inner_probe": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true,
+    "inner_fit_score": true,
+    "train_score": true,
+    "encoder_history": true
+   },
+   "passed": true
+  }
+ },
+ "C2": {
+  "2020-Q4 s0": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 33,
+   "cached_best_epoch": 33,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 s1": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 37,
+   "cached_best_epoch": 37,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 s2": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 56,
+   "cached_best_epoch": 56,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 s0": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 35,
+   "cached_best_epoch": 35,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 s1": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 36,
+   "cached_best_epoch": 36,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 s2": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 43,
+   "cached_best_epoch": 43,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 s0": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 43,
+   "cached_best_epoch": 43,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 s1": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 58,
+   "cached_best_epoch": 58,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 s2": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 49,
+   "cached_best_epoch": 49,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 s0": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 27,
+   "cached_best_epoch": 27,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 s1": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 37,
+   "cached_best_epoch": 37,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 s2": {
+   "final_identical_to_R0_concat": true,
+   "max_abs_diff": 0.0,
+   "epochs": 32,
+   "cached_best_epoch": 32,
+   "inner_identical": true,
+   "passed": true
+  }
+ },
+ "passed": true
+}

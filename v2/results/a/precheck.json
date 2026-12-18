@@ -1,0 +1,30 @@
+{
+ "reference": "stage-T T-28, 2020-Q4, seed 0",
+ "checks": {
+  "A0": {
+   "predictions_identical": true,
+   "max_abs_prediction_diff": 0.0,
+   "selection_identical": {
+    "encoder_best_epoch": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true
+   },
+   "encoder_history_identical": true,
+   "passed": true
+  },
+  "A1frozen": {
+   "predictions_identical": true,
+   "max_abs_prediction_diff": 0.0,
+   "selection_identical": {
+    "encoder_best_epoch": true,
+    "readout_stop_epoch": true,
+    "blend_weights": true,
+    "inner_score": true
+   },
+   "encoder_history_identical": true,
+   "passed": true
+  }
+ },
+ "passed": true
+}

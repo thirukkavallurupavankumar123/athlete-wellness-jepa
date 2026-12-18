@@ -1,0 +1,7 @@
+variant,seed,best_epoch,epochs_run,stopped_early,validation_primary_MAE,checkpoint_reload_exact,parameters
+both,0,13,28,True,0.5779065181863656,True,3079
+both,1,7,22,True,0.5765478829871371,True,3079
+both,2,9,24,True,0.5794369367429676,True,3079
+wellness_only,0,12,27,True,0.5844375303442214,True,3079
+wellness_only,1,25,40,True,0.5803894861728344,True,3079
+wellness_only,2,19,34,True,0.5829774092850675,True,3079

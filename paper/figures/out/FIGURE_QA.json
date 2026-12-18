@@ -1,0 +1,291 @@
+{
+ "font": {
+  "preference": "Courier",
+  "family": "Courier 10 Pitch",
+  "route": "Bitstream Courier 10 Pitch Type 1 outlines (Debian xfonts-scalable; Bitstream licence permits use, modification and redistribution) converted to TrueType locally by paper/figures/fonts.py",
+  "files": {
+   "Bold": {
+    "path": "Courier10Pitch-Bold-from-708bbc1a259f.ttf",
+    "sha256": "0c55f7a780c09ad4bbba94ddd1c1e322f3d3ace71a789f6b9a9665669cbad1c8",
+    "name_table_family": "Courier 10 Pitch"
+   },
+   "Bold Italic": {
+    "path": "Courier10Pitch-BoldItalic-from-69dd50c4078f.ttf",
+    "sha256": "d34bb24ca6e9fe7bc079106cd8033cb0e92bf2ad9daa318fe1b998a1c491a8e0",
+    "name_table_family": "Courier 10 Pitch"
+   },
+   "Italic": {
+    "path": "Courier10Pitch-Italic-from-9ecc1d370c5e.ttf",
+    "sha256": "977821bedc1ddf0897e4d6a42eab801b741d57f9ab408b4efad825f111634e87",
+    "name_table_family": "Courier 10 Pitch"
+   },
+   "Regular": {
+    "path": "Courier10Pitch-Regular-from-0e15626ca60d.ttf",
+    "sha256": "d8c66777701fa146c34a0803e69d01d8b3dee992675ea1c78e1829c820e66919",
+    "name_table_family": "Courier 10 Pitch"
+   }
+  },
+  "source_type1": {
+   "Regular": {
+    "file": "/usr/share/fonts/X11/Type1/c0419bt_.pfb",
+    "sha256": "0e15626ca60d95e49ac15352f5c7f1837eb6dc9b6a353357012ce54a5b37015c"
+   },
+   "Italic": {
+    "file": "/usr/share/fonts/X11/Type1/c0582bt_.pfb",
+    "sha256": "9ecc1d370c5ee96c8b58d144d92a9fbeb416e2a33746f4ef86ed4e7490389dc6"
+   },
+   "Bold": {
+    "file": "/usr/share/fonts/X11/Type1/c0583bt_.pfb",
+    "sha256": "708bbc1a259fbdf4f8c0fde683dd604f1e0677a72078567d70328f9a428248b7"
+   },
+   "Bold Italic": {
+    "file": "/usr/share/fonts/X11/Type1/c0611bt_.pfb",
+    "sha256": "69dd50c4078f8b7c3d50dedc85dec8e4316c0b4f86df1737c3af9b9b8aa51eef"
+   }
+  },
+  "matplotlib": "3.10.9",
+  "fonttools": "4.69.1"
+ },
+ "text_size_pt": 7,
+ "tiff_dpi": 1000,
+ "png_preview_dpi": 300,
+ "figures": {
+  "Figure1": {
+   "width_mm": 175.0,
+   "height_mm": 104.0,
+   "texts": 45,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Bold",
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    295
+   ],
+   "tiff_px": [
+    6889,
+    4094
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  },
+  "Figure2": {
+   "width_mm": 175.0,
+   "height_mm": 112.0,
+   "texts": 43,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Bold",
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    318
+   ],
+   "tiff_px": [
+    6889,
+    4409
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  },
+  "Figure3": {
+   "width_mm": 175.0,
+   "height_mm": 93.0,
+   "texts": 64,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Bold",
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    264
+   ],
+   "tiff_px": [
+    6889,
+    3661
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  },
+  "Figure4": {
+   "width_mm": 175.0,
+   "height_mm": 160.1,
+   "texts": 63,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Bold",
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    454
+   ],
+   "tiff_px": [
+    6889,
+    6303
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  },
+  "Figure5": {
+   "width_mm": 175.0,
+   "height_mm": 83.0,
+   "texts": 46,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Bold",
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    236
+   ],
+   "tiff_px": [
+    6889,
+    3267
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  },
+  "FigureS1_per_quarter_month": {
+   "width_mm": 175.0,
+   "height_mm": 206.0,
+   "texts": 96,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    584
+   ],
+   "tiff_px": [
+    6889,
+    8110
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  },
+  "FigureS2_history_length": {
+   "width_mm": 175.0,
+   "height_mm": 74.0,
+   "texts": 33,
+   "min_font_pt": 7.0,
+   "max_font_pt": 7.0,
+   "below_7pt": [],
+   "missing_glyphs": [],
+   "outside_canvas": [],
+   "overlapping_text_pairs": [],
+   "families": [
+    "Courier 10 Pitch"
+   ],
+   "inexact_tick_labels": [],
+   "text_inside_other_panel": [],
+   "eps_fonts_embedded": [
+    "Courier10Pitch-Bold",
+    "Courier10Pitch-Regular"
+   ],
+   "eps_font_type": "Type 42 (TrueType outlines in sfnts)",
+   "eps_boundingbox_pt": [
+    0,
+    0,
+    497,
+    210
+   ],
+   "tiff_px": [
+    6889,
+    2913
+   ],
+   "tiff_dpi": 1000,
+   "tiff_mode": "RGB",
+   "png_dpi": 300
+  }
+ }
+}

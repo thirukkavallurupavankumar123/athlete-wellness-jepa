@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the SoccerMon and PMData data descriptors."
+title: "Athlete wellness forecasting with a JEPA-based hybrid model: code, protocols and aggregate results"
+type: software
+license: MIT
+repository-code: "https://github.com/thirukkavallurupavankumar123/athlete-wellness-jepa"
+authors:
+  - family-names: Thirukkavalluru
+    given-names: Pavankumar
+    orcid: "https://orcid.org/0009-0009-1835-2307"
+    affiliation: "Geethanjali College of Engineering and Technology"
+  - family-names: Sivapuram
+    given-names: Manoj Kumar
+    orcid: "https://orcid.org/0009-0004-9541-9441"
+    affiliation: "Geethanjali College of Engineering and Technology"
+  - family-names: Itukulapati
+    given-names: Srujan Prabhu
+    orcid: "https://orcid.org/0009-0004-9246-7974"
+    affiliation: "Geethanjali College of Engineering and Technology"
+  - family-names: Lakkadi
+    given-names: Kiran Kumar Reddy
+    orcid: "https://orcid.org/0000-0002-9334-5301"
+    affiliation: "Geethanjali College of Engineering and Technology"
+  - family-names: Kanapala
+    given-names: Ambedkar
+    orcid: "https://orcid.org/0000-0002-3732-9737"
+    affiliation: "Geethanjali College of Engineering and Technology"
+  - family-names: Vemula
+    given-names: Ganesh
+    orcid: "https://orcid.org/0009-0007-4658-9948"
+    affiliation: "Geethanjali College of Engineering and Technology"
+keywords:
+  - athlete wellness forecasting
+  - joint-embedding predictive architecture
+  - personal baselines
+  - temporal evaluation
+  - SoccerMon
+  - PMData

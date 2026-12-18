@@ -1,0 +1,269 @@
+[     0.0s] 1 tasks
+[    14.7s] [2020-Q4 L0 s0]   s0 epoch 5 loss 0.50661 inner-probe 0.57597 best 0.57597@5
+[    22.4s] [2020-Q4 L0 s0]   s0 epoch 10 loss 0.50940 inner-probe 0.57299 best 0.57299@10
+[    29.7s] [2020-Q4 L0 s0]   s0 epoch 15 loss 0.50542 inner-probe 0.57818 best 0.57299@10
+[    37.2s] [2020-Q4 L0 s0]   s0 epoch 20 loss 0.49695 inner-probe 0.57559 best 0.57299@10
+[    44.4s] [2020-Q4 L0 s0]   s0 epoch 25 loss 0.48609 inner-probe 0.57684 best 0.57299@10
+[    51.7s] [2020-Q4 L0 s0]   s0 epoch 30 loss 0.47987 inner-probe 0.58934 best 0.57299@10
+[    59.2s] [2020-Q4 L0 s0]   s0 epoch 35 loss 0.46535 inner-probe 0.59474 best 0.57299@10
+[    66.7s] [2020-Q4 L0 s0]   s0 epoch 40 loss 0.45660 inner-probe 0.59823 best 0.57299@10
+[    66.7s] [2020-Q4 L0 s0] final encoder on all 4672 training-side windows for 10 epochs
+[    90.7s] [2020-Q4 L0 s0] done in 89.3s (best epoch 10, inner 0.53081)
+[    91.0s] 2020-Q4 L0 s0: fitted
+[    91.0s] check L0 retrained: passed True
+[    91.0s] 24 tasks
+[    13.2s] [2020-Q4 L1 s2]   s2 epoch 5 loss 0.74604 inner-probe 0.57491 best 0.57491@5
+[    13.5s] [2020-Q4 L1 s1]   s1 epoch 5 loss 0.73328 inner-probe 0.57697 best 0.57697@5
+[    13.8s] [2020-Q4 L1 s0]   s0 epoch 5 loss 0.75591 inner-probe 0.57710 best 0.57710@5
+[    18.6s] [2021-Q1 L1 s0]   s0 epoch 5 loss 0.72128 inner-probe 0.59342 best 0.59342@5
+[    21.3s] [2020-Q4 L1 s2]   s2 epoch 10 loss 0.71104 inner-probe 0.56955 best 0.56955@10
+[    21.5s] [2020-Q4 L1 s1]   s1 epoch 10 loss 0.68941 inner-probe 0.57290 best 0.57290@10
+[    22.2s] [2020-Q4 L1 s0]   s0 epoch 10 loss 0.69574 inner-probe 0.57226 best 0.57226@10
+[    28.9s] [2020-Q4 L1 s2]   s2 epoch 15 loss 0.66961 inner-probe 0.56826 best 0.56826@15
+[    29.4s] [2020-Q4 L1 s1]   s1 epoch 15 loss 0.66177 inner-probe 0.57930 best 0.57290@10
+[    29.5s] [2020-Q4 L1 s0]   s0 epoch 15 loss 0.66816 inner-probe 0.57717 best 0.57226@10
+[    31.4s] [2021-Q1 L1 s0]   s0 epoch 10 loss 0.68966 inner-probe 0.59587 best 0.59342@5
+[    37.1s] [2020-Q4 L1 s0]   s0 epoch 20 loss 0.63307 inner-probe 0.58063 best 0.57226@10
+[    37.4s] [2020-Q4 L1 s2]   s2 epoch 20 loss 0.64552 inner-probe 0.57876 best 0.56826@15
+[    37.9s] [2020-Q4 L1 s1]   s1 epoch 20 loss 0.63951 inner-probe 0.58287 best 0.57290@10
+[    44.3s] [2021-Q1 L1 s0]   s0 epoch 15 loss 0.66493 inner-probe 0.60241 best 0.59342@5
+[    44.8s] [2020-Q4 L1 s0]   s0 epoch 25 loss 0.60598 inner-probe 0.59100 best 0.57226@10
+[    45.2s] [2020-Q4 L1 s1]   s1 epoch 25 loss 0.61192 inner-probe 0.58850 best 0.57290@10
+[    45.9s] [2020-Q4 L1 s2]   s2 epoch 25 loss 0.61924 inner-probe 0.58334 best 0.56826@15
+[    52.4s] [2020-Q4 L1 s0]   s0 epoch 30 loss 0.58342 inner-probe 0.60252 best 0.57226@10
+[    52.5s] [2020-Q4 L1 s1]   s1 epoch 30 loss 0.59049 inner-probe 0.59712 best 0.57290@10
+[    54.5s] [2020-Q4 L1 s2]   s2 epoch 30 loss 0.59509 inner-probe 0.59062 best 0.56826@15
+[    57.5s] [2021-Q1 L1 s0]   s0 epoch 20 loss 0.64398 inner-probe 0.60190 best 0.59342@5
+[    60.1s] [2020-Q4 L1 s1]   s1 epoch 35 loss 0.57496 inner-probe 0.59954 best 0.57290@10
+[    60.9s] [2020-Q4 L1 s0]   s0 epoch 35 loss 0.56089 inner-probe 0.60504 best 0.57226@10
+[    63.2s] [2020-Q4 L1 s2]   s2 epoch 35 loss 0.57372 inner-probe 0.59561 best 0.56826@15
+[    68.3s] [2020-Q4 L1 s0]   s0 epoch 40 loss 0.54171 inner-probe 0.61515 best 0.57226@10
+[    68.3s] [2020-Q4 L1 s0] final encoder on all 4672 training-side windows for 10 epochs
+[    68.6s] [2020-Q4 L1 s1]   s1 epoch 40 loss 0.55703 inner-probe 0.59736 best 0.57290@10
+[    68.6s] [2020-Q4 L1 s1] final encoder on all 4672 training-side windows for 10 epochs
+[    70.8s] [2021-Q1 L1 s0]   s0 epoch 25 loss 0.62251 inner-probe 0.60198 best 0.59342@5
+[    71.4s] [2020-Q4 L1 s2]   s2 epoch 40 loss 0.55428 inner-probe 0.60786 best 0.56826@15
+[    80.7s] [2020-Q4 L1 s2]   s2 epoch 45 loss 0.53324 inner-probe 0.60915 best 0.56826@15
+[    80.7s] [2020-Q4 L1 s2] final encoder on all 4672 training-side windows for 15 epochs
+[    85.5s] [2021-Q1 L1 s0]   s0 epoch 30 loss 0.60013 inner-probe 0.60681 best 0.59342@5
+[    94.3s] [2020-Q4 L1 s1] done in 92.8s (best epoch 10, inner 0.53285)
+[   185.5s] 2020-Q4 L1 s1: fitted
+[    95.2s] [2020-Q4 L1 s0] done in 93.9s (best epoch 10, inner 0.53261)
+[   186.5s] 2020-Q4 L1 s0: fitted
+[    99.5s] [2021-Q1 L1 s0]   s0 epoch 35 loss 0.58495 inner-probe 0.61787 best 0.59342@5
+[    99.5s] [2021-Q1 L1 s0] final encoder on all 6759 training-side windows for 5 epochs
+[   108.7s] [2021-Q1 L1 s2]   s2 epoch 5 loss 0.72751 inner-probe 0.59378 best 0.59378@5
+[   109.5s] [2021-Q1 L1 s1]   s1 epoch 5 loss 0.71721 inner-probe 0.58912 best 0.58912@5
+[   117.8s] [2020-Q4 L1 s2] done in 116.4s (best epoch 15, inner 0.53433)
+[   209.1s] 2020-Q4 L1 s2: fitted
+[   121.9s] [2021-Q1 L1 s0] done in 120.6s (best epoch 5, inner 0.57797)
+[   213.2s] 2021-Q1 L1 s0: fitted
+[   122.2s] [2021-Q1 L1 s2]   s2 epoch 10 loss 0.69366 inner-probe 0.59630 best 0.59378@5
+[   124.6s] [2021-Q1 L1 s1]   s1 epoch 10 loss 0.68801 inner-probe 0.59787 best 0.58912@5
+[   134.6s] [2021-Q1 L1 s2]   s2 epoch 15 loss 0.67410 inner-probe 0.59551 best 0.59378@5
+[   136.2s] [2021-Q2 L1 s0]   s0 epoch 5 loss 0.72256 inner-probe 0.51770 best 0.51770@5
+[   137.8s] [2021-Q1 L1 s1]   s1 epoch 15 loss 0.66755 inner-probe 0.60150 best 0.58912@5
+[   139.6s] [2021-Q2 L1 s1]   s1 epoch 5 loss 0.71720 inner-probe 0.51808 best 0.51808@5
+[   148.0s] [2021-Q1 L1 s2]   s2 epoch 20 loss 0.65232 inner-probe 0.59907 best 0.59378@5
+[   153.2s] [2021-Q1 L1 s1]   s1 epoch 20 loss 0.64723 inner-probe 0.60099 best 0.58912@5
+[   154.9s] [2021-Q2 L1 s0]   s0 epoch 10 loss 0.68995 inner-probe 0.52033 best 0.51770@5
+[   157.4s] [2021-Q2 L1 s1]   s1 epoch 10 loss 0.69468 inner-probe 0.51657 best 0.51657@10
+[   161.3s] [2021-Q1 L1 s2]   s2 epoch 25 loss 0.62781 inner-probe 0.60135 best 0.59378@5
+[   167.6s] [2021-Q1 L1 s1]   s1 epoch 25 loss 0.62627 inner-probe 0.60899 best 0.58912@5
+[   172.6s] [2021-Q2 L1 s0]   s0 epoch 15 loss 0.66420 inner-probe 0.52544 best 0.51770@5
+[   173.9s] [2021-Q2 L1 s1]   s1 epoch 15 loss 0.67322 inner-probe 0.51800 best 0.51657@10
+[   174.3s] [2021-Q1 L1 s2]   s2 epoch 30 loss 0.60781 inner-probe 0.60656 best 0.59378@5
+[   180.8s] [2021-Q1 L1 s1]   s1 epoch 30 loss 0.60907 inner-probe 0.61186 best 0.58912@5
+[   187.2s] [2021-Q1 L1 s2]   s2 epoch 35 loss 0.58861 inner-probe 0.61145 best 0.59378@5
+[   187.2s] [2021-Q1 L1 s2] final encoder on all 6759 training-side windows for 5 epochs
+[   189.6s] [2021-Q2 L1 s0]   s0 epoch 20 loss 0.64226 inner-probe 0.52799 best 0.51770@5
+[   190.9s] [2021-Q2 L1 s1]   s1 epoch 20 loss 0.65324 inner-probe 0.52824 best 0.51657@10
+[   194.0s] [2021-Q1 L1 s1]   s1 epoch 35 loss 0.58560 inner-probe 0.61746 best 0.58912@5
+[   194.0s] [2021-Q1 L1 s1] final encoder on all 6759 training-side windows for 5 epochs
+[   207.3s] [2021-Q2 L1 s0]   s0 epoch 25 loss 0.62456 inner-probe 0.53338 best 0.51770@5
+[   207.8s] [2021-Q2 L1 s1]   s1 epoch 25 loss 0.62701 inner-probe 0.53204 best 0.51657@10
+[   214.4s] [2021-Q1 L1 s2] done in 119.2s (best epoch 5, inner 0.57859)
+[   305.7s] 2021-Q1 L1 s2: fitted
+[   215.2s] [2021-Q1 L1 s1] done in 120.8s (best epoch 5, inner 0.57806)
+[   306.4s] 2021-Q1 L1 s1: fitted
+[   225.0s] [2021-Q2 L1 s1]   s1 epoch 30 loss 0.60539 inner-probe 0.53381 best 0.51657@10
+[   225.7s] [2021-Q2 L1 s0]   s0 epoch 30 loss 0.60273 inner-probe 0.53762 best 0.51770@5
+[   232.3s] [2021-Q2 L1 s2]   s2 epoch 5 loss 0.72266 inner-probe 0.51940 best 0.51940@5
+[   238.8s] [2021-Q3 L1 s0]   s0 epoch 5 loss 0.66368 inner-probe 0.50482 best 0.50482@5
+[   242.4s] [2021-Q2 L1 s1]   s1 epoch 35 loss 0.58972 inner-probe 0.54497 best 0.51657@10
+[   245.3s] [2021-Q2 L1 s0]   s0 epoch 35 loss 0.58206 inner-probe 0.54463 best 0.51770@5
+[   245.3s] [2021-Q2 L1 s0] final encoder on all 9150 training-side windows for 5 epochs
+[   250.0s] [2021-Q2 L1 s2]   s2 epoch 10 loss 0.68840 inner-probe 0.52516 best 0.51940@5
+[   259.1s] [2021-Q2 L1 s1]   s1 epoch 40 loss 0.57280 inner-probe 0.55051 best 0.51657@10
+[   259.1s] [2021-Q2 L1 s1] final encoder on all 9150 training-side windows for 10 epochs
+[   261.0s] [2021-Q3 L1 s0]   s0 epoch 10 loss 0.64162 inner-probe 0.50346 best 0.50346@10
+[   267.1s] [2021-Q2 L1 s2]   s2 epoch 15 loss 0.67066 inner-probe 0.52705 best 0.51940@5
+[   271.4s] [2021-Q2 L1 s0] done in 153.6s (best epoch 5, inner 0.49796)
+[   362.7s] 2021-Q2 L1 s0: fitted
+[   282.2s] [2021-Q3 L1 s0]   s0 epoch 15 loss 0.62346 inner-probe 0.51322 best 0.50346@10
+[   282.8s] [2021-Q2 L1 s2]   s2 epoch 20 loss 0.64314 inner-probe 0.52764 best 0.51940@5
+[   293.4s] [2021-Q3 L1 s1]   s1 epoch 5 loss 0.66242 inner-probe 0.50694 best 0.50694@5
+[   299.1s] [2021-Q2 L1 s1] done in 177.1s (best epoch 10, inner 0.49494)
+[   390.3s] 2021-Q2 L1 s1: fitted
+[   299.3s] [2021-Q2 L1 s2]   s2 epoch 25 loss 0.61990 inner-probe 0.53389 best 0.51940@5
+[   304.9s] [2021-Q3 L1 s0]   s0 epoch 20 loss 0.60900 inner-probe 0.51384 best 0.50346@10
+[   317.4s] [2021-Q3 L1 s1]   s1 epoch 10 loss 0.64086 inner-probe 0.50799 best 0.50694@5
+[   317.7s] [2021-Q2 L1 s2]   s2 epoch 30 loss 0.60136 inner-probe 0.53613 best 0.51940@5
+[   324.0s] [2021-Q3 L1 s2]   s2 epoch 5 loss 0.66364 inner-probe 0.50985 best 0.50985@5
+[   328.3s] [2021-Q3 L1 s0]   s0 epoch 25 loss 0.59327 inner-probe 0.51673 best 0.50346@10
+[   336.3s] [2021-Q2 L1 s2]   s2 epoch 35 loss 0.58231 inner-probe 0.54079 best 0.51940@5
+[   336.3s] [2021-Q2 L1 s2] final encoder on all 9150 training-side windows for 5 epochs
+[   342.1s] [2021-Q3 L1 s1]   s1 epoch 15 loss 0.62572 inner-probe 0.50709 best 0.50694@5
+[   348.5s] [2021-Q3 L1 s2]   s2 epoch 10 loss 0.64261 inner-probe 0.51183 best 0.50985@5
+[   352.2s] [2021-Q3 L1 s0]   s0 epoch 30 loss 0.57830 inner-probe 0.51973 best 0.50346@10
+[   361.7s] [2021-Q2 L1 s2] done in 147.3s (best epoch 5, inner 0.49784)
+[   453.0s] 2021-Q2 L1 s2: fitted
+[   366.9s] [2021-Q3 L1 s1]   s1 epoch 20 loss 0.61140 inner-probe 0.51108 best 0.50694@5
+[   369.1s] [2020-Q4 L2 s0]   s0 epoch 5 loss 0.72162 inner-probe 0.57803 best 0.57803@5
+[   371.2s] [2021-Q3 L1 s2]   s2 epoch 15 loss 0.62307 inner-probe 0.51344 best 0.50985@5
+[   374.4s] [2021-Q3 L1 s0]   s0 epoch 35 loss 0.56624 inner-probe 0.52772 best 0.50346@10
+[   377.6s] [2020-Q4 L2 s0]   s0 epoch 10 loss 0.67094 inner-probe 0.57114 best 0.57114@10
+[   385.7s] [2020-Q4 L2 s0]   s0 epoch 15 loss 0.63184 inner-probe 0.57322 best 0.57114@10
+[   392.8s] [2020-Q4 L2 s0]   s0 epoch 20 loss 0.59926 inner-probe 0.57472 best 0.57114@10
+[   394.0s] [2021-Q3 L1 s1]   s1 epoch 25 loss 0.59907 inner-probe 0.51457 best 0.50694@5
+[   395.1s] [2021-Q3 L1 s2]   s2 epoch 20 loss 0.60826 inner-probe 0.50999 best 0.50985@5
+[   396.6s] [2021-Q3 L1 s0]   s0 epoch 40 loss 0.55429 inner-probe 0.52812 best 0.50346@10
+[   396.6s] [2021-Q3 L1 s0] final encoder on all 11563 training-side windows for 10 epochs
+[   400.2s] [2020-Q4 L2 s0]   s0 epoch 25 loss 0.57405 inner-probe 0.57855 best 0.57114@10
+[   407.1s] [2020-Q4 L2 s0]   s0 epoch 30 loss 0.55395 inner-probe 0.58102 best 0.57114@10
+[   414.8s] [2020-Q4 L2 s0]   s0 epoch 35 loss 0.54017 inner-probe 0.58917 best 0.57114@10
+[   418.7s] [2021-Q3 L1 s2]   s2 epoch 25 loss 0.59331 inner-probe 0.51447 best 0.50985@5
+[   420.8s] [2021-Q3 L1 s1]   s1 epoch 30 loss 0.58144 inner-probe 0.52018 best 0.50694@5
+[   423.3s] [2020-Q4 L2 s0]   s0 epoch 40 loss 0.51859 inner-probe 0.58948 best 0.57114@10
+[   423.3s] [2020-Q4 L2 s0] final encoder on all 4672 training-side windows for 10 epochs
+[   444.8s] [2021-Q3 L1 s2]   s2 epoch 30 loss 0.57913 inner-probe 0.51405 best 0.50985@5
+[   447.8s] [2020-Q4 L2 s0] done in 86.1s (best epoch 10, inner 0.53608)
+[   539.1s] 2020-Q4 L2 s0: fitted
+[   448.0s] [2021-Q3 L1 s1]   s1 epoch 35 loss 0.56955 inner-probe 0.52389 best 0.50694@5
+[   448.0s] [2021-Q3 L1 s1] final encoder on all 11563 training-side windows for 5 epochs
+[   455.9s] [2020-Q4 L2 s1]   s1 epoch 5 loss 0.71019 inner-probe 0.56927 best 0.56927@5
+[   457.6s] [2021-Q3 L1 s0] done in 242.5s (best epoch 10, inner 0.48635)
+[   548.9s] 2021-Q3 L1 s0: fitted
+[   463.3s] [2020-Q4 L2 s1]   s1 epoch 10 loss 0.66096 inner-probe 0.57212 best 0.56927@5
+[   465.0s] [2020-Q4 L2 s2]   s2 epoch 5 loss 0.71891 inner-probe 0.57566 best 0.57566@5
+[   468.5s] [2021-Q3 L1 s2]   s2 epoch 35 loss 0.56484 inner-probe 0.52166 best 0.50985@5
+[   468.5s] [2021-Q3 L1 s2] final encoder on all 11563 training-side windows for 5 epochs
+[   471.1s] [2020-Q4 L2 s1]   s1 epoch 15 loss 0.63098 inner-probe 0.57545 best 0.56927@5
+[   471.7s] [2020-Q4 L2 s2]   s2 epoch 10 loss 0.67540 inner-probe 0.57227 best 0.57227@10
+[   478.6s] [2020-Q4 L2 s2]   s2 epoch 15 loss 0.64029 inner-probe 0.57099 best 0.57099@15
+[   479.4s] [2020-Q4 L2 s1]   s1 epoch 20 loss 0.60827 inner-probe 0.57223 best 0.56927@5
+[   480.5s] [2021-Q3 L1 s1] done in 209.0s (best epoch 5, inner 0.49197)
+[   571.7s] 2021-Q3 L1 s1: fitted
+[   486.6s] [2020-Q4 L2 s2]   s2 epoch 20 loss 0.61359 inner-probe 0.57396 best 0.57099@15
+[   488.0s] [2020-Q4 L2 s1]   s1 epoch 25 loss 0.57934 inner-probe 0.57482 best 0.56927@5
+[   493.2s] [2021-Q1 L2 s0]   s0 epoch 5 loss 0.69167 inner-probe 0.59089 best 0.59089@5
+[   493.8s] [2020-Q4 L2 s2]   s2 epoch 25 loss 0.58433 inner-probe 0.57973 best 0.57099@15
+[   495.5s] [2020-Q4 L2 s1]   s1 epoch 30 loss 0.55743 inner-probe 0.58001 best 0.56927@5
+[   501.5s] [2021-Q3 L1 s2] done in 202.4s (best epoch 5, inner 0.49103)
+[   592.8s] 2021-Q3 L1 s2: fitted
+[   501.9s] [2020-Q4 L2 s2]   s2 epoch 30 loss 0.56095 inner-probe 0.58641 best 0.57099@15
+[   503.5s] [2020-Q4 L2 s1]   s1 epoch 35 loss 0.53675 inner-probe 0.58001 best 0.56927@5
+[   503.5s] [2020-Q4 L2 s1] final encoder on all 4672 training-side windows for 5 epochs
+[   506.3s] [2021-Q1 L2 s0]   s0 epoch 10 loss 0.65569 inner-probe 0.59461 best 0.59089@5
+[   509.1s] [2020-Q4 L2 s2]   s2 epoch 35 loss 0.53666 inner-probe 0.58906 best 0.57099@15
+[   512.8s] [2021-Q1 L2 s1]   s1 epoch 5 loss 0.69439 inner-probe 0.59113 best 0.59113@5
+[   514.8s] [2020-Q4 L2 s1] done in 67.0s (best epoch 5, inner 0.53291)
+[   606.1s] 2020-Q4 L2 s1: fitted
+[   516.8s] [2020-Q4 L2 s2]   s2 epoch 40 loss 0.51495 inner-probe 0.59662 best 0.57099@15
+[   518.3s] [2021-Q1 L2 s0]   s0 epoch 15 loss 0.62747 inner-probe 0.59730 best 0.59089@5
+[   523.8s] [2020-Q4 L2 s2]   s2 epoch 45 loss 0.49981 inner-probe 0.59549 best 0.57099@15
+[   523.8s] [2020-Q4 L2 s2] final encoder on all 4672 training-side windows for 15 epochs
+[   525.3s] [2021-Q1 L2 s1]   s1 epoch 10 loss 0.65874 inner-probe 0.59195 best 0.59113@5
+[   527.3s] [2021-Q1 L2 s2]   s2 epoch 5 loss 0.69575 inner-probe 0.58693 best 0.58693@5
+[   530.0s] [2021-Q1 L2 s0]   s0 epoch 20 loss 0.60648 inner-probe 0.60210 best 0.59089@5
+[   537.6s] [2021-Q1 L2 s1]   s1 epoch 15 loss 0.63589 inner-probe 0.59130 best 0.59113@5
+[   540.7s] [2021-Q1 L2 s2]   s2 epoch 10 loss 0.65942 inner-probe 0.59199 best 0.58693@5
+[   542.5s] [2021-Q1 L2 s0]   s0 epoch 25 loss 0.58417 inner-probe 0.60624 best 0.59089@5
+[   551.5s] [2021-Q1 L2 s1]   s1 epoch 20 loss 0.61688 inner-probe 0.58922 best 0.58922@20
+[   554.4s] [2021-Q1 L2 s2]   s2 epoch 15 loss 0.63825 inner-probe 0.59430 best 0.58693@5
+[   555.3s] [2021-Q1 L2 s0]   s0 epoch 30 loss 0.56211 inner-probe 0.60846 best 0.59089@5
+[   555.8s] [2020-Q4 L2 s2] done in 98.2s (best epoch 15, inner 0.53468)
+[   647.1s] 2020-Q4 L2 s2: fitted
+[   564.2s] [2021-Q1 L2 s1]   s1 epoch 25 loss 0.59523 inner-probe 0.59052 best 0.58922@20
+[   567.1s] [2021-Q1 L2 s2]   s2 epoch 20 loss 0.61596 inner-probe 0.59549 best 0.58693@5
+[   567.8s] [2021-Q1 L2 s0]   s0 epoch 35 loss 0.54729 inner-probe 0.61554 best 0.59089@5
+[   567.8s] [2021-Q1 L2 s0] final encoder on all 6759 training-side windows for 5 epochs
+[   572.7s] [2021-Q2 L2 s0]   s0 epoch 5 loss 0.68877 inner-probe 0.51562 best 0.51562@5
+[   576.7s] [2021-Q1 L2 s1]   s1 epoch 30 loss 0.57419 inner-probe 0.59548 best 0.58922@20
+[   581.0s] [2021-Q1 L2 s2]   s2 epoch 25 loss 0.58629 inner-probe 0.59732 best 0.58693@5
+[   587.6s] [2021-Q1 L2 s0] done in 107.1s (best epoch 5, inner 0.58025)
+[   678.9s] 2021-Q1 L2 s0: fitted
+[   589.5s] [2021-Q2 L2 s0]   s0 epoch 10 loss 0.65859 inner-probe 0.51683 best 0.51562@5
+[   592.4s] [2021-Q1 L2 s1]   s1 epoch 35 loss 0.55377 inner-probe 0.59860 best 0.58922@20
+[   594.6s] [2021-Q1 L2 s2]   s2 epoch 30 loss 0.56891 inner-probe 0.60146 best 0.58693@5
+[   605.4s] [2021-Q2 L2 s1]   s1 epoch 5 loss 0.69017 inner-probe 0.51260 best 0.51260@5
+[   605.8s] [2021-Q1 L2 s1]   s1 epoch 40 loss 0.53899 inner-probe 0.60474 best 0.58922@20
+[   606.8s] [2021-Q2 L2 s0]   s0 epoch 15 loss 0.63080 inner-probe 0.52286 best 0.51562@5
+[   609.3s] [2021-Q1 L2 s2]   s2 epoch 35 loss 0.55229 inner-probe 0.61062 best 0.58693@5
+[   609.3s] [2021-Q1 L2 s2] final encoder on all 6759 training-side windows for 5 epochs
+[   618.4s] [2021-Q1 L2 s1]   s1 epoch 45 loss 0.52436 inner-probe 0.60425 best 0.58922@20
+[   622.5s] [2021-Q2 L2 s1]   s1 epoch 10 loss 0.65787 inner-probe 0.51781 best 0.51260@5
+[   623.9s] [2021-Q2 L2 s0]   s0 epoch 20 loss 0.60806 inner-probe 0.52431 best 0.51562@5
+[   628.6s] [2021-Q1 L2 s2] done in 113.7s (best epoch 5, inner 0.57675)
+[   719.8s] 2021-Q1 L2 s2: fitted
+[   631.6s] [2021-Q1 L2 s1]   s1 epoch 50 loss 0.50380 inner-probe 0.60884 best 0.58922@20
+[   631.6s] [2021-Q1 L2 s1] final encoder on all 6759 training-side windows for 20 epochs
+[   640.4s] [2021-Q2 L2 s1]   s1 epoch 15 loss 0.63310 inner-probe 0.52210 best 0.51260@5
+[   641.3s] [2021-Q2 L2 s0]   s0 epoch 25 loss 0.59323 inner-probe 0.52888 best 0.51562@5
+[   647.5s] [2021-Q2 L2 s2]   s2 epoch 5 loss 0.68885 inner-probe 0.51152 best 0.51152@5
+[   659.9s] [2021-Q2 L2 s1]   s1 epoch 20 loss 0.61356 inner-probe 0.52476 best 0.51260@5
+[   661.0s] [2021-Q2 L2 s0]   s0 epoch 30 loss 0.56975 inner-probe 0.53393 best 0.51562@5
+[   666.3s] [2021-Q2 L2 s2]   s2 epoch 10 loss 0.65328 inner-probe 0.52217 best 0.51152@5
+[   677.2s] [2021-Q2 L2 s1]   s1 epoch 25 loss 0.59071 inner-probe 0.52982 best 0.51260@5
+[   678.3s] [2021-Q2 L2 s0]   s0 epoch 35 loss 0.54831 inner-probe 0.54483 best 0.51562@5
+[   678.3s] [2021-Q2 L2 s0] final encoder on all 9150 training-side windows for 5 epochs
+[   683.1s] [2021-Q2 L2 s2]   s2 epoch 15 loss 0.63436 inner-probe 0.52607 best 0.51152@5
+[   693.6s] [2021-Q1 L2 s1] done in 192.1s (best epoch 20, inner 0.57828)
+[   784.9s] 2021-Q1 L2 s1: fitted
+[   694.0s] [2021-Q2 L2 s1]   s1 epoch 30 loss 0.57034 inner-probe 0.53651 best 0.51260@5
+[   699.6s] [2021-Q2 L2 s2]   s2 epoch 20 loss 0.61310 inner-probe 0.52898 best 0.51152@5
+[   701.9s] [2021-Q2 L2 s0] done in 146.1s (best epoch 5, inner 0.49757)
+[   793.1s] 2021-Q2 L2 s0: fitted
+[   710.2s] [2021-Q2 L2 s1]   s1 epoch 35 loss 0.55260 inner-probe 0.54219 best 0.51260@5
+[   710.2s] [2021-Q2 L2 s1] final encoder on all 9150 training-side windows for 5 epochs
+[   717.0s] [2021-Q2 L2 s2]   s2 epoch 25 loss 0.59085 inner-probe 0.53366 best 0.51152@5
+[   719.0s] [2021-Q3 L2 s0]   s0 epoch 5 loss 0.63472 inner-probe 0.50340 best 0.50340@5
+[   724.4s] [2021-Q3 L2 s1]   s1 epoch 5 loss 0.63429 inner-probe 0.50800 best 0.50800@5
+[   733.6s] [2021-Q2 L2 s2]   s2 epoch 30 loss 0.56755 inner-probe 0.53735 best 0.51152@5
+[   734.4s] [2021-Q2 L2 s1] done in 146.8s (best epoch 5, inner 0.49612)
+[   825.6s] 2021-Q2 L2 s1: fitted
+[   741.6s] [2021-Q3 L2 s0]   s0 epoch 10 loss 0.61114 inner-probe 0.50113 best 0.50113@10
+[   746.3s] [2021-Q3 L2 s1]   s1 epoch 10 loss 0.61011 inner-probe 0.50515 best 0.50515@10
+[   750.6s] [2021-Q2 L2 s2]   s2 epoch 35 loss 0.55106 inner-probe 0.54267 best 0.51152@5
+[   750.6s] [2021-Q2 L2 s2] final encoder on all 9150 training-side windows for 5 epochs
+[   757.2s] [2021-Q3 L2 s2]   s2 epoch 5 loss 0.63003 inner-probe 0.50555 best 0.50555@5
+[   763.4s] [2021-Q3 L2 s0]   s0 epoch 15 loss 0.59262 inner-probe 0.50885 best 0.50113@10
+[   769.4s] [2021-Q3 L2 s1]   s1 epoch 15 loss 0.59467 inner-probe 0.50979 best 0.50515@10
+[   774.7s] [2021-Q2 L2 s2] done in 146.1s (best epoch 5, inner 0.49686)
+[   865.9s] 2021-Q2 L2 s2: fitted
+[   780.0s] [2021-Q3 L2 s2]   s2 epoch 10 loss 0.61011 inner-probe 0.50647 best 0.50555@5
+[   786.5s] [2021-Q3 L2 s0]   s0 epoch 20 loss 0.57935 inner-probe 0.51347 best 0.50113@10
+[   790.9s] [2021-Q3 L2 s1]   s1 epoch 20 loss 0.57999 inner-probe 0.51116 best 0.50515@10
+[   800.1s] [2021-Q3 L2 s2]   s2 epoch 15 loss 0.59152 inner-probe 0.50774 best 0.50555@5
+[   808.9s] [2021-Q3 L2 s0]   s0 epoch 25 loss 0.56384 inner-probe 0.51589 best 0.50113@10
+[   812.2s] [2021-Q3 L2 s1]   s1 epoch 25 loss 0.56546 inner-probe 0.51471 best 0.50515@10
+[   822.6s] [2021-Q3 L2 s2]   s2 epoch 20 loss 0.57408 inner-probe 0.50817 best 0.50555@5
+[   830.0s] [2021-Q3 L2 s0]   s0 epoch 30 loss 0.54748 inner-probe 0.52102 best 0.50113@10
+[   836.8s] [2021-Q3 L2 s1]   s1 epoch 30 loss 0.55124 inner-probe 0.51848 best 0.50515@10
+[   846.6s] [2021-Q3 L2 s2]   s2 epoch 25 loss 0.56181 inner-probe 0.51267 best 0.50555@5
+[   853.0s] [2021-Q3 L2 s0]   s0 epoch 35 loss 0.53516 inner-probe 0.52332 best 0.50113@10
+[   860.2s] [2021-Q3 L2 s1]   s1 epoch 35 loss 0.53624 inner-probe 0.52523 best 0.50515@10
+[   869.4s] [2021-Q3 L2 s2]   s2 epoch 30 loss 0.54905 inner-probe 0.51440 best 0.50555@5
+[   875.6s] [2021-Q3 L2 s0]   s0 epoch 40 loss 0.52065 inner-probe 0.52456 best 0.50113@10
+[   875.6s] [2021-Q3 L2 s0] final encoder on all 11563 training-side windows for 10 epochs
+[   881.6s] [2021-Q3 L2 s1]   s1 epoch 40 loss 0.52578 inner-probe 0.53033 best 0.50515@10
+[   881.6s] [2021-Q3 L2 s1] final encoder on all 11563 training-side windows for 10 epochs
+[   893.7s] [2021-Q3 L2 s2]   s2 epoch 35 loss 0.53502 inner-probe 0.52022 best 0.50555@5
+[   893.7s] [2021-Q3 L2 s2] final encoder on all 11563 training-side windows for 5 epochs
+[   925.5s] [2021-Q3 L2 s2] done in 191.1s (best epoch 5, inner 0.49005)
+[  1016.7s] 2021-Q3 L2 s2: fitted
+[   931.2s] [2021-Q3 L2 s0] done in 237.6s (best epoch 10, inner 0.48583)
+[  1022.5s] 2021-Q3 L2 s0: fitted
+[   937.0s] [2021-Q3 L2 s1] done in 235.2s (best epoch 10, inner 0.48797)
+[  1028.3s] 2021-Q3 L2 s1: fitted
+[  1034.2s] done: L* = L0; null: L* = L0; no confirmatory test; V2-INC remains incumbent; promoted = False

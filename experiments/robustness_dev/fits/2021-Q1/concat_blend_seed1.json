@@ -1,0 +1,46 @@
+{
+ "split": "2021-Q1",
+ "arm": "concat_blend",
+ "seed": 1,
+ "eval_score": 0.5353941256102617,
+ "seconds": 16.1,
+ "protocol_sha256": "c92fbdf4d20e12d9457f0682074d3d3d6fb996b15b030457fb8f0a9257e9f755",
+ "code_sha256": "926d4245d8edb27a2dd721ca495d91fb29ba0e366b172e2024a0ef0155d4ccff",
+ "data_checks": {
+  "rows_kept": 23076,
+  "rows_after_2021_09_30_discarded_unparsed": 0,
+  "max_date_loaded": "2021-09-30",
+  "train": 6759,
+  "inner_fit": 5824,
+  "inner_slice": [
+   "2020-11-13",
+   "2020-12-24"
+  ],
+  "eval": 2556,
+  "eval_athletes": 41,
+  "ath14": 39,
+  "eval14": 2545,
+  "train_targets": [
+   "2020-01-16",
+   "2020-12-24"
+  ],
+  "eval_targets": [
+   "2021-01-01",
+   "2021-03-31"
+  ],
+  "inner_fit_end": "2020-11-05"
+ },
+ "concat_best_epoch": 36,
+ "concat_inner_score_plain": 0.5987206653350249,
+ "inner_score": 0.5806972119322428,
+ "blend_weights": [
+  0.4,
+  0.4,
+  0.1,
+  0.5,
+  1.0,
+  0.0,
+  1.0
+ ],
+ "selection_model_regenerated_exactly": true
+}

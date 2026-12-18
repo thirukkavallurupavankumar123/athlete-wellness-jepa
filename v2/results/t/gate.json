@@ -1,0 +1,94 @@
+{
+ "tolerance": 0.002,
+ "quarters": {
+  "2020-Q4": {
+   "t7_score": 0.5488001879683798,
+   "v1_final_score": 0.5488001879683798,
+   "delta_quarter_mean": 0.0,
+   "per_seed_delta": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_abs_prediction_diff_raw_units": 0.0,
+   "selection_identical": [
+    true,
+    true,
+    true
+   ],
+   "inner_score_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "passed": true
+  },
+  "2021-Q1": {
+   "t7_score": 0.5358914583894817,
+   "v1_final_score": 0.5358914583894817,
+   "delta_quarter_mean": 0.0,
+   "per_seed_delta": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_abs_prediction_diff_raw_units": 0.0,
+   "selection_identical": [
+    true,
+    true,
+    true
+   ],
+   "inner_score_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "passed": true
+  },
+  "2021-Q2": {
+   "t7_score": 0.5004113883991151,
+   "v1_final_score": 0.5004113883991151,
+   "delta_quarter_mean": 0.0,
+   "per_seed_delta": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_abs_prediction_diff_raw_units": 0.0,
+   "selection_identical": [
+    true,
+    true,
+    true
+   ],
+   "inner_score_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "passed": true
+  },
+  "2021-Q3": {
+   "t7_score": 0.5588434647626593,
+   "v1_final_score": 0.5588434647626593,
+   "delta_quarter_mean": 0.0,
+   "per_seed_delta": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_abs_prediction_diff_raw_units": 0.0,
+   "selection_identical": [
+    true,
+    true,
+    true
+   ],
+   "inner_score_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "passed": true
+  }
+ },
+ "passed": true
+}

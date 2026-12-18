@@ -1,0 +1,625 @@
+{
+ "split": "2021-Q2",
+ "arm": "concat",
+ "seed": 1,
+ "eval_score": 0.5250474059634964,
+ "seconds": 117.2,
+ "protocol_sha256": "b51f832894a0d3c331bec8254c1549ee845e119c287755473b247fcea2f2d753",
+ "code_sha256": "6eb69f96d518ea82630c5d3ca82ae5f12e840a4e539e52893fedd00e25283bc5",
+ "data_checks": {
+  "rows_kept": 23076,
+  "rows_after_2021_09_30_discarded_unparsed": 0,
+  "max_date_loaded": "2021-09-30",
+  "train": 9150,
+  "inner_fit": 7657,
+  "inner_slice": [
+   "2021-02-11",
+   "2021-03-24"
+  ],
+  "eval": 2397,
+  "eval_athletes": 42,
+  "ath14": 39,
+  "eval14": 2372,
+  "train_targets": [
+   "2020-01-16",
+   "2021-03-24"
+  ],
+  "eval_targets": [
+   "2021-04-01",
+   "2021-06-30"
+  ],
+  "inner_fit_end": "2021-02-03"
+ },
+ "best_epoch": 58,
+ "epochs_run": 73,
+ "stop_reason": "validation_patience",
+ "inner_primary_standardized": 0.5338499897941321,
+ "inner_score": 0.5338499897941322,
+ "wrapper_exact": true,
+ "history": [
+  {
+   "epoch": 1,
+   "training_weighted_standardized_MSE": 0.9858236091635441,
+   "validation_primary_MAE": 0.6235732181685018,
+   "best_so_far_MAE": 0.6235732181685018,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 4.53360652923584
+  },
+  {
+   "epoch": 2,
+   "training_weighted_standardized_MSE": 0.8743144421815966,
+   "validation_primary_MAE": 0.5923157673083452,
+   "best_so_far_MAE": 0.5923157673083452,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.7303099632263184
+  },
+  {
+   "epoch": 3,
+   "training_weighted_standardized_MSE": 0.8356331440336604,
+   "validation_primary_MAE": 0.5690335778314312,
+   "best_so_far_MAE": 0.5690335778314312,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.926215887069702
+  },
+  {
+   "epoch": 4,
+   "training_weighted_standardized_MSE": 0.8014431698399828,
+   "validation_primary_MAE": 0.5677200011701274,
+   "best_so_far_MAE": 0.5677200011701274,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 4.119214057922363
+  },
+  {
+   "epoch": 5,
+   "training_weighted_standardized_MSE": 0.7925163475467936,
+   "validation_primary_MAE": 0.5603346029033,
+   "best_so_far_MAE": 0.5603346029033,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 2.96085786819458
+  },
+  {
+   "epoch": 6,
+   "training_weighted_standardized_MSE": 0.7819032560787298,
+   "validation_primary_MAE": 0.5687723933897505,
+   "best_so_far_MAE": 0.5603346029033,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 5.58527135848999
+  },
+  {
+   "epoch": 7,
+   "training_weighted_standardized_MSE": 0.7730143728853439,
+   "validation_primary_MAE": 0.5578920142995801,
+   "best_so_far_MAE": 0.5578920142995801,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.051579475402832
+  },
+  {
+   "epoch": 8,
+   "training_weighted_standardized_MSE": 0.7698669077771847,
+   "validation_primary_MAE": 0.551406379146447,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.489989995956421
+  },
+  {
+   "epoch": 9,
+   "training_weighted_standardized_MSE": 0.7623575004940324,
+   "validation_primary_MAE": 0.559676568601068,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 2.757047414779663
+  },
+  {
+   "epoch": 10,
+   "training_weighted_standardized_MSE": 0.765265034441383,
+   "validation_primary_MAE": 0.5577904957808484,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.4165070056915283
+  },
+  {
+   "epoch": 11,
+   "training_weighted_standardized_MSE": 0.7546071438591957,
+   "validation_primary_MAE": 0.5517007340112337,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.4996516704559326
+  },
+  {
+   "epoch": 12,
+   "training_weighted_standardized_MSE": 0.7556823643377623,
+   "validation_primary_MAE": 0.558763418141151,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.751014709472656
+  },
+  {
+   "epoch": 13,
+   "training_weighted_standardized_MSE": 0.7527013359251044,
+   "validation_primary_MAE": 0.5598032787472956,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.368497371673584
+  },
+  {
+   "epoch": 14,
+   "training_weighted_standardized_MSE": 0.7506117803925585,
+   "validation_primary_MAE": 0.5614920485600262,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.1592016220092773
+  },
+  {
+   "epoch": 15,
+   "training_weighted_standardized_MSE": 0.7497594404099145,
+   "validation_primary_MAE": 0.5536659043716476,
+   "best_so_far_MAE": 0.551406379146447,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.2665114402770996
+  },
+  {
+   "epoch": 16,
+   "training_weighted_standardized_MSE": 0.7371276961273416,
+   "validation_primary_MAE": 0.5445016478234134,
+   "best_so_far_MAE": 0.5445016478234134,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.4123311042785645
+  },
+  {
+   "epoch": 17,
+   "training_weighted_standardized_MSE": 0.7434227665472983,
+   "validation_primary_MAE": 0.5456016199470758,
+   "best_so_far_MAE": 0.5445016478234134,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 6.353804111480713
+  },
+  {
+   "epoch": 18,
+   "training_weighted_standardized_MSE": 0.7328249822012264,
+   "validation_primary_MAE": 0.5500963506733128,
+   "best_so_far_MAE": 0.5445016478234134,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.5516209602355957
+  },
+  {
+   "epoch": 19,
+   "training_weighted_standardized_MSE": 0.7304044080119976,
+   "validation_primary_MAE": 0.5440493299783674,
+   "best_so_far_MAE": 0.5440493299783674,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.0626206398010254
+  },
+  {
+   "epoch": 20,
+   "training_weighted_standardized_MSE": 0.7313568657615624,
+   "validation_primary_MAE": 0.5421519684841793,
+   "best_so_far_MAE": 0.5421519684841793,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.8201937675476074
+  },
+  {
+   "epoch": 21,
+   "training_weighted_standardized_MSE": 0.7255735611641579,
+   "validation_primary_MAE": 0.54722120018561,
+   "best_so_far_MAE": 0.5421519684841793,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.2393202781677246
+  },
+  {
+   "epoch": 22,
+   "training_weighted_standardized_MSE": 0.7234016927381214,
+   "validation_primary_MAE": 0.5480722135047073,
+   "best_so_far_MAE": 0.5421519684841793,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.678187847137451
+  },
+  {
+   "epoch": 23,
+   "training_weighted_standardized_MSE": 0.7311336957429087,
+   "validation_primary_MAE": 0.5482090048833553,
+   "best_so_far_MAE": 0.5421519684841793,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.8110551834106445
+  },
+  {
+   "epoch": 24,
+   "training_weighted_standardized_MSE": 0.7186215537964745,
+   "validation_primary_MAE": 0.5408499645655181,
+   "best_so_far_MAE": 0.5408499645655181,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.2730541229248047
+  },
+  {
+   "epoch": 25,
+   "training_weighted_standardized_MSE": 0.7193702375108835,
+   "validation_primary_MAE": 0.5424939766096665,
+   "best_so_far_MAE": 0.5408499645655181,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.8278653621673584
+  },
+  {
+   "epoch": 26,
+   "training_weighted_standardized_MSE": 0.722655806900145,
+   "validation_primary_MAE": 0.5395824391784466,
+   "best_so_far_MAE": 0.5395824391784466,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 4.3983588218688965
+  },
+  {
+   "epoch": 27,
+   "training_weighted_standardized_MSE": 0.7205033816306697,
+   "validation_primary_MAE": 0.5376915719877053,
+   "best_so_far_MAE": 0.5376915719877053,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.6026101112365723
+  },
+  {
+   "epoch": 28,
+   "training_weighted_standardized_MSE": 0.7217408977025667,
+   "validation_primary_MAE": 0.542081927201825,
+   "best_so_far_MAE": 0.5376915719877053,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.840712785720825
+  },
+  {
+   "epoch": 29,
+   "training_weighted_standardized_MSE": 0.7152436549052941,
+   "validation_primary_MAE": 0.5392405290400296,
+   "best_so_far_MAE": 0.5376915719877053,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.6350417137145996
+  },
+  {
+   "epoch": 30,
+   "training_weighted_standardized_MSE": 0.7132718389722718,
+   "validation_primary_MAE": 0.5388179723216396,
+   "best_so_far_MAE": 0.5376915719877053,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.270843029022217
+  },
+  {
+   "epoch": 31,
+   "training_weighted_standardized_MSE": 0.7118694129929898,
+   "validation_primary_MAE": 0.5400521695381938,
+   "best_so_far_MAE": 0.5376915719877053,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.6244568824768066
+  },
+  {
+   "epoch": 32,
+   "training_weighted_standardized_MSE": 0.7133341144920718,
+   "validation_primary_MAE": 0.5368534383475628,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.5189850330352783
+  },
+  {
+   "epoch": 33,
+   "training_weighted_standardized_MSE": 0.7125738991899528,
+   "validation_primary_MAE": 0.5480337468808519,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.8605051040649414
+  },
+  {
+   "epoch": 34,
+   "training_weighted_standardized_MSE": 0.7094726858226845,
+   "validation_primary_MAE": 0.547150610149156,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.007821559906006
+  },
+  {
+   "epoch": 35,
+   "training_weighted_standardized_MSE": 0.7094887754181369,
+   "validation_primary_MAE": 0.5395365724912222,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.446830749511719
+  },
+  {
+   "epoch": 36,
+   "training_weighted_standardized_MSE": 0.7156023090138236,
+   "validation_primary_MAE": 0.5410987958812202,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.953131914138794
+  },
+  {
+   "epoch": 37,
+   "training_weighted_standardized_MSE": 0.7052433113135136,
+   "validation_primary_MAE": 0.5373866309966283,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.5672266483306885
+  },
+  {
+   "epoch": 38,
+   "training_weighted_standardized_MSE": 0.7033313586519766,
+   "validation_primary_MAE": 0.5400188930053468,
+   "best_so_far_MAE": 0.5368534383475628,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.6198713779449463
+  },
+  {
+   "epoch": 39,
+   "training_weighted_standardized_MSE": 0.7104665915072704,
+   "validation_primary_MAE": 0.5367153146206204,
+   "best_so_far_MAE": 0.5367153146206204,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 5.321118354797363
+  },
+  {
+   "epoch": 40,
+   "training_weighted_standardized_MSE": 0.7074323277241787,
+   "validation_primary_MAE": 0.5345500984796642,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.3376686573028564
+  },
+  {
+   "epoch": 41,
+   "training_weighted_standardized_MSE": 0.7047070887718684,
+   "validation_primary_MAE": 0.5386901270515317,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.4729578495025635
+  },
+  {
+   "epoch": 42,
+   "training_weighted_standardized_MSE": 0.7015857607713953,
+   "validation_primary_MAE": 0.5390064795498665,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.068321228027344
+  },
+  {
+   "epoch": 43,
+   "training_weighted_standardized_MSE": 0.7079045173003092,
+   "validation_primary_MAE": 0.5398724710018432,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.306904315948486
+  },
+  {
+   "epoch": 44,
+   "training_weighted_standardized_MSE": 0.7009229749009116,
+   "validation_primary_MAE": 0.5382049961282743,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.404119968414307
+  },
+  {
+   "epoch": 45,
+   "training_weighted_standardized_MSE": 0.7013997012569059,
+   "validation_primary_MAE": 0.5371233904286029,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.620769500732422
+  },
+  {
+   "epoch": 46,
+   "training_weighted_standardized_MSE": 0.7006530013332888,
+   "validation_primary_MAE": 0.538089959056169,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.8560800552368164
+  },
+  {
+   "epoch": 47,
+   "training_weighted_standardized_MSE": 0.7025822330520688,
+   "validation_primary_MAE": 0.5403476276853663,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.839099407196045
+  },
+  {
+   "epoch": 48,
+   "training_weighted_standardized_MSE": 0.7025298019045246,
+   "validation_primary_MAE": 0.5380444104292209,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 5.608160018920898
+  },
+  {
+   "epoch": 49,
+   "training_weighted_standardized_MSE": 0.6998175060031339,
+   "validation_primary_MAE": 0.5469739467562796,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.6647560596466064
+  },
+  {
+   "epoch": 50,
+   "training_weighted_standardized_MSE": 0.6987900452621927,
+   "validation_primary_MAE": 0.5434714285951825,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.7636327743530273
+  },
+  {
+   "epoch": 51,
+   "training_weighted_standardized_MSE": 0.6952795099150314,
+   "validation_primary_MAE": 0.547892579798,
+   "best_so_far_MAE": 0.5345500984796642,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 2.979851245880127
+  },
+  {
+   "epoch": 52,
+   "training_weighted_standardized_MSE": 0.6899244624951559,
+   "validation_primary_MAE": 0.5339277949876416,
+   "best_so_far_MAE": 0.5339277949876416,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 3.733187437057495
+  },
+  {
+   "epoch": 53,
+   "training_weighted_standardized_MSE": 0.6960081179568268,
+   "validation_primary_MAE": 0.5452313105062817,
+   "best_so_far_MAE": 0.5339277949876416,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.8064897060394287
+  },
+  {
+   "epoch": 54,
+   "training_weighted_standardized_MSE": 0.6900179149183792,
+   "validation_primary_MAE": 0.5381142246703539,
+   "best_so_far_MAE": 0.5339277949876416,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.553175449371338
+  },
+  {
+   "epoch": 55,
+   "training_weighted_standardized_MSE": 0.6901304981206281,
+   "validation_primary_MAE": 0.5425130320028269,
+   "best_so_far_MAE": 0.5339277949876416,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.8337533473968506
+  },
+  {
+   "epoch": 56,
+   "training_weighted_standardized_MSE": 0.6931681495524269,
+   "validation_primary_MAE": 0.5384076602610923,
+   "best_so_far_MAE": 0.5339277949876416,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.457618713378906
+  },
+  {
+   "epoch": 57,
+   "training_weighted_standardized_MSE": 0.6859925572299547,
+   "validation_primary_MAE": 0.5409213048137438,
+   "best_so_far_MAE": 0.5339277949876416,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.7101035118103027
+  },
+  {
+   "epoch": 58,
+   "training_weighted_standardized_MSE": 0.690200404770866,
+   "validation_primary_MAE": 0.5338499897941321,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": true,
+   "maximum_preclip_grad_norm": 2.9289088249206543
+  },
+  {
+   "epoch": 59,
+   "training_weighted_standardized_MSE": 0.6943242344856885,
+   "validation_primary_MAE": 0.5373114637337463,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.3844804763793945
+  },
+  {
+   "epoch": 60,
+   "training_weighted_standardized_MSE": 0.6926050865028988,
+   "validation_primary_MAE": 0.5384406127143809,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.0773119926452637
+  },
+  {
+   "epoch": 61,
+   "training_weighted_standardized_MSE": 0.6853107318439761,
+   "validation_primary_MAE": 0.5387956540085652,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.349752902984619
+  },
+  {
+   "epoch": 62,
+   "training_weighted_standardized_MSE": 0.684147020217347,
+   "validation_primary_MAE": 0.5454042823513501,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.510819435119629
+  },
+  {
+   "epoch": 63,
+   "training_weighted_standardized_MSE": 0.6878909243138664,
+   "validation_primary_MAE": 0.5370902337839492,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.274308204650879
+  },
+  {
+   "epoch": 64,
+   "training_weighted_standardized_MSE": 0.6819283860041452,
+   "validation_primary_MAE": 0.5371920495329686,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.357847213745117
+  },
+  {
+   "epoch": 65,
+   "training_weighted_standardized_MSE": 0.6813385442387767,
+   "validation_primary_MAE": 0.5383205042037712,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.274159908294678
+  },
+  {
+   "epoch": 66,
+   "training_weighted_standardized_MSE": 0.6846284001415667,
+   "validation_primary_MAE": 0.5383467891081686,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.7480316162109375
+  },
+  {
+   "epoch": 67,
+   "training_weighted_standardized_MSE": 0.679558569190551,
+   "validation_primary_MAE": 0.5348639710174884,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 3.673917055130005
+  },
+  {
+   "epoch": 68,
+   "training_weighted_standardized_MSE": 0.6877504166508057,
+   "validation_primary_MAE": 0.5414316721882187,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.798454761505127
+  },
+  {
+   "epoch": 69,
+   "training_weighted_standardized_MSE": 0.6837431433790266,
+   "validation_primary_MAE": 0.5379827347187232,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 5.033005714416504
+  },
+  {
+   "epoch": 70,
+   "training_weighted_standardized_MSE": 0.6855164702869324,
+   "validation_primary_MAE": 0.5406813329345276,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.938115119934082
+  },
+  {
+   "epoch": 71,
+   "training_weighted_standardized_MSE": 0.6830406426464871,
+   "validation_primary_MAE": 0.5375380223103142,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 5.53823709487915
+  },
+  {
+   "epoch": 72,
+   "training_weighted_standardized_MSE": 0.6825461405616089,
+   "validation_primary_MAE": 0.5418432197893622,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.669808864593506
+  },
+  {
+   "epoch": 73,
+   "training_weighted_standardized_MSE": 0.678369303829788,
+   "validation_primary_MAE": 0.5355999958062508,
+   "best_so_far_MAE": 0.5338499897941321,
+   "selected_checkpoint_updated": false,
+   "maximum_preclip_grad_norm": 4.161677360534668
+  }
+ ]
+}

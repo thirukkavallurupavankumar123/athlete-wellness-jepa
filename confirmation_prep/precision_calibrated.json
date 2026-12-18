@@ -1,0 +1,953 @@
+{
+ "status": "calibrated",
+ "read_only": true,
+ "inputs_sha256": {
+  "analysis/jepa_attention_h7/normalization.json": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+  "confirmation_prep/precision_design.py": "5cd93ced68c5984e9ea025757b434a1ccb44b017985b04d6ebe48d34f347b1c3",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/predictions_validation_ridge.csv": "94afd3948276e61118cf577158e747de1feb321d9a1097c07bae0c9285637478",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/predictions_validation_ridge.csv": "bed2d70dfc16eb49d2d5be51432cf2435c0d1d9c88ddc83b8168e9a57d0ce527",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/predictions_validation_ridge.csv": "d7a5e9d2df793886a5f8a66704720ca8c2d8fac58c8573bf821a502c344210db",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/predictions_validation_ridge.csv": "5eec96e45a9d8e110b31d92a83d6d4b6d4029338b08a147674f45b53695f0590",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/predictions_validation_ridge.csv": "47e93b03eb37bb23ffe78d7daf5dc82c3c891b317b855703fb47c4794411202c",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/predictions_validation_ridge.csv": "0b48b231ef0e8d5cd2d6bc8150b4c97ee7affb5f3599db2565baf390c527137d",
+  "analysis/v1/stage2_capacity/run_002/fit_scores.csv": "3cd5d9230d7ac11083f4b48f3635ca294d227b32f8a51adb211dfe2fd30d497a"
+ },
+ "consistency_check": {
+  "per_seed": [
+   {
+    "dimension": 16,
+    "encoder_seed": 0,
+    "recomputed": 0.5897134400157016,
+    "saved": 0.5897134400157016,
+    "abs_diff": 0.0
+   },
+   {
+    "dimension": 16,
+    "encoder_seed": 1,
+    "recomputed": 0.5948560893422794,
+    "saved": 0.5948560893422794,
+    "abs_diff": 0.0
+   },
+   {
+    "dimension": 16,
+    "encoder_seed": 2,
+    "recomputed": 0.5853048715029121,
+    "saved": 0.5853048715029122,
+    "abs_diff": 1.1102230246251565e-16
+   },
+   {
+    "dimension": 64,
+    "encoder_seed": 0,
+    "recomputed": 0.5701130186868902,
+    "saved": 0.5701130186868902,
+    "abs_diff": 0.0
+   },
+   {
+    "dimension": 64,
+    "encoder_seed": 1,
+    "recomputed": 0.5736746121123477,
+    "saved": 0.5736746121123477,
+    "abs_diff": 0.0
+   },
+   {
+    "dimension": 64,
+    "encoder_seed": 2,
+    "recomputed": 0.5728409657110369,
+    "saved": 0.5728409657110369,
+    "abs_diff": 0.0
+   }
+  ],
+  "seed_means": {
+   "16": {
+    "recomputed": 0.5899581336202977,
+    "saved": 0.589958,
+    "abs_diff": 1.3362029771535333e-07
+   },
+   "64": {
+    "recomputed": 0.5722095321700916,
+    "saved": 0.57221,
+    "abs_diff": 4.6782990836824467e-07
+   }
+  },
+  "passed_1e-6": true
+ },
+ "reference_design": {
+  "N": 47,
+  "T": 85,
+  "windows": 2607,
+  "n_mean": 55.46808510638298,
+  "n_harmonic": 33.868595217133176,
+  "replaces_placeholder": {
+   "N": 45,
+   "T": 85,
+   "windows": 2607
+  }
+ },
+ "components": {
+  "N": 47,
+  "T": 85,
+  "windows": 2607,
+  "tau2": 0.0003429104694215429,
+  "s2w": 0.003735886675907188,
+  "phi_w": 0.08994691362515997,
+  "s2c": 3.075263365815162e-05,
+  "phi_c": 0.046358771881391425
+ },
+ "design_effects": {
+  "Dw": 1.1976739928072986,
+  "Dc": 1.0972247644386144
+ },
+ "variance_shares_at_reference": {
+  "athlete": 0.6946035842576435,
+  "within": 0.2676032629521103,
+  "calendar": 0.03779315279024624
+ },
+ "h_ref": {
+  "athlete_bootstrap": 0.005910910308889431,
+  "week_bootstrap": 0.0025273696336914515,
+  "model_implied": 0.0063521541374801154,
+  "relative_difference_week_vs_athlete": -0.5724229430633493,
+  "material_disagreement_gt_25pct": true,
+  "bootstrap": {
+   "draws": 1000,
+   "seed": 1729
+  }
+ },
+ "autocorrelation": {
+  "lag1": {
+   "within_athlete_median": 0.08994691362515997,
+   "within_athlete_iqr": [
+    -0.055291279084805633,
+    0.16306324389871213
+   ],
+   "athletes_used": 44,
+   "calendar_series": 0.046358771881391425
+  },
+  "lag7": {
+   "within_athlete_median": -0.01623735014008182,
+   "within_athlete_iqr": [
+    -0.1427040815078872,
+    0.1332516150322378
+   ],
+   "athletes_used": 44,
+   "calendar_series": 0.14154534527194812
+  }
+ },
+ "club_calendar_supplement": {
+  "teams": {
+   "TeamA": {
+    "athletes": 26,
+    "days": 85,
+    "mean_athletes_per_day": 20.741176470588236,
+    "s2c_team": 8.899761920617776e-05
+   },
+   "TeamB": {
+    "athletes": 21,
+    "days": 84,
+    "mean_athletes_per_day": 10.047619047619047,
+    "s2c_team": 0.0
+   }
+  },
+  "cross_team_daily_shock_corr": -0.011474519633409943,
+  "s2c_club": 4.449880960308888e-05,
+  "s2c_club_max": 8.899761920617776e-05,
+  "rho_used_clipped_0_1": 0.0,
+  "note": "Supplementary estimate outside calibrate_from_dev_errors(); used only for single-/two-club layouts."
+ },
+ "layouts_calendar_coefficient": {
+  "as_calibrated": 3.3742551221432414e-05,
+  "single_club": 4.882519588454795e-05,
+  "two_club": 2.4412597942273975e-05,
+  "single_club_conservative": 9.76503917690959e-05
+ },
+ "assumptions": {
+  "completeness": 0.7,
+  "attrition": 0.1,
+  "imbalance_cv": 0.3,
+  "runin_days": 14,
+  "months_to_days": 30.4,
+  "Z": 1.959964
+ },
+ "halfwidth_grid_abs": {
+  "N": [
+   15,
+   25,
+   35,
+   50,
+   75
+  ],
+  "months": [
+   3,
+   6,
+   9,
+   12
+  ],
+  "tables": {
+   "as_calibrated": [
+    [
+     0.01069,
+     0.01,
+     0.00978,
+     0.00968
+    ],
+    [
+     0.00832,
+     0.00777,
+     0.00759,
+     0.00751
+    ],
+    [
+     0.00707,
+     0.00658,
+     0.00643,
+     0.00635
+    ],
+    [
+     0.00596,
+     0.00553,
+     0.00539,
+     0.00533
+    ],
+    [
+     0.00492,
+     0.00454,
+     0.00442,
+     0.00436
+    ]
+   ],
+   "single_club": [
+    [
+     0.01073,
+     0.01002,
+     0.00979,
+     0.00969
+    ],
+    [
+     0.00837,
+     0.00779,
+     0.00761,
+     0.00752
+    ],
+    [
+     0.00712,
+     0.00661,
+     0.00644,
+     0.00637
+    ],
+    [
+     0.00602,
+     0.00556,
+     0.00541,
+     0.00534
+    ],
+    [
+     0.005,
+     0.00458,
+     0.00445,
+     0.00438
+    ]
+   ],
+   "two_club": [
+    [
+     0.01067,
+     0.00999,
+     0.00978,
+     0.00967
+    ],
+    [
+     0.0083,
+     0.00775,
+     0.00758,
+     0.0075
+    ],
+    [
+     0.00704,
+     0.00656,
+     0.00642,
+     0.00634
+    ],
+    [
+     0.00592,
+     0.00551,
+     0.00538,
+     0.00532
+    ],
+    [
+     0.00487,
+     0.00452,
+     0.00441,
+     0.00435
+    ]
+   ],
+   "single_club_conservative": [
+    [
+     0.01084,
+     0.01007,
+     0.00983,
+     0.00971
+    ],
+    [
+     0.00851,
+     0.00786,
+     0.00765,
+     0.00755
+    ],
+    [
+     0.00729,
+     0.00669,
+     0.0065,
+     0.00641
+    ],
+    [
+     0.00622,
+     0.00566,
+     0.00548,
+     0.00539
+    ],
+    [
+     0.00523,
+     0.0047,
+     0.00453,
+     0.00444
+    ]
+   ]
+  }
+ },
+ "sensitivity_N35_6mo": {
+  "as_calibrated": {
+   "base_N35_6mo": {
+    "h": 0.00658,
+    "pct_change_vs_base": 0.0
+   },
+   "completeness_0.50": {
+    "h": 0.00673,
+    "pct_change_vs_base": 2.2
+   },
+   "completeness_0.85": {
+    "h": 0.00651,
+    "pct_change_vs_base": -1.0
+   },
+   "attrition_0.30": {
+    "h": 0.00664,
+    "pct_change_vs_base": 0.9
+   },
+   "imbalance_cv_0.8": {
+    "h": 0.00676,
+    "pct_change_vs_base": 2.7
+   },
+   "runin_42d": {
+    "h": 0.00667,
+    "pct_change_vs_base": 1.3
+   }
+  },
+  "single_club": {
+   "base_N35_6mo": {
+    "h": 0.00661,
+    "pct_change_vs_base": 0.0
+   },
+   "completeness_0.50": {
+    "h": 0.00675,
+    "pct_change_vs_base": 2.2
+   },
+   "completeness_0.85": {
+    "h": 0.00654,
+    "pct_change_vs_base": -1.0
+   },
+   "attrition_0.30": {
+    "h": 0.00667,
+    "pct_change_vs_base": 0.9
+   },
+   "imbalance_cv_0.8": {
+    "h": 0.00679,
+    "pct_change_vs_base": 2.7
+   },
+   "runin_42d": {
+    "h": 0.0067,
+    "pct_change_vs_base": 1.4
+   }
+  },
+  "two_club": {
+   "base_N35_6mo": {
+    "h": 0.00656,
+    "pct_change_vs_base": 0.0
+   },
+   "completeness_0.50": {
+    "h": 0.00671,
+    "pct_change_vs_base": 2.2
+   },
+   "completeness_0.85": {
+    "h": 0.0065,
+    "pct_change_vs_base": -1.0
+   },
+   "attrition_0.30": {
+    "h": 0.00663,
+    "pct_change_vs_base": 0.9
+   },
+   "imbalance_cv_0.8": {
+    "h": 0.00674,
+    "pct_change_vs_base": 2.8
+   },
+   "runin_42d": {
+    "h": 0.00665,
+    "pct_change_vs_base": 1.3
+   }
+  },
+  "single_club_conservative": {
+   "base_N35_6mo": {
+    "h": 0.00669,
+    "pct_change_vs_base": 0.0
+   },
+   "completeness_0.50": {
+    "h": 0.00683,
+    "pct_change_vs_base": 2.2
+   },
+   "completeness_0.85": {
+    "h": 0.00662,
+    "pct_change_vs_base": -1.0
+   },
+   "attrition_0.30": {
+    "h": 0.00675,
+    "pct_change_vs_base": 0.9
+   },
+   "imbalance_cv_0.8": {
+    "h": 0.00687,
+    "pct_change_vs_base": 2.7
+   },
+   "runin_42d": {
+    "h": 0.0068,
+    "pct_change_vs_base": 1.6
+   }
+  }
+ },
+ "candidate_h_designs": {
+  "h1": {
+   "h": 0.006,
+   "single_club": [
+    {
+     "months": 3,
+     "min_total_athletes": 51,
+     "per_club": 51,
+     "achieved_h": 0.00596,
+     "calendar_floor_h": 0.00156,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 43,
+     "per_club": 43,
+     "achieved_h": 0.00598,
+     "calendar_floor_h": 0.00106,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 41,
+     "per_club": 41,
+     "achieved_h": 0.00596,
+     "calendar_floor_h": 0.00085,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 40,
+     "per_club": 40,
+     "achieved_h": 0.00596,
+     "calendar_floor_h": 0.00073,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 39,
+     "per_club": 39,
+     "achieved_h": 0.00596,
+     "calendar_floor_h": 0.00059,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 38,
+     "per_club": 38,
+     "achieved_h": 0.006,
+     "calendar_floor_h": 0.00051,
+     "attainable": true
+    }
+   ],
+   "two_club": [
+    {
+     "months": 3,
+     "min_total_athletes": 50,
+     "per_club": 25,
+     "achieved_h": 0.00592,
+     "calendar_floor_h": 0.0011,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 42,
+     "per_club": 21,
+     "achieved_h": 0.006,
+     "calendar_floor_h": 0.00075,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 42,
+     "per_club": 21,
+     "achieved_h": 0.00586,
+     "calendar_floor_h": 0.0006,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 40,
+     "per_club": 20,
+     "achieved_h": 0.00594,
+     "calendar_floor_h": 0.00052,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 40,
+     "per_club": 20,
+     "achieved_h": 0.00587,
+     "calendar_floor_h": 0.00042,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 38,
+     "per_club": 19,
+     "achieved_h": 0.00599,
+     "calendar_floor_h": 0.00036,
+     "attainable": true
+    }
+   ],
+   "single_club_conservative": [
+    {
+     "months": 3,
+     "min_total_athletes": 55,
+     "per_club": 55,
+     "achieved_h": 0.00597,
+     "calendar_floor_h": 0.0022,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 45,
+     "per_club": 45,
+     "achieved_h": 0.00594,
+     "calendar_floor_h": 0.00149,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 42,
+     "per_club": 42,
+     "achieved_h": 0.00595,
+     "calendar_floor_h": 0.0012,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 41,
+     "per_club": 41,
+     "achieved_h": 0.00593,
+     "calendar_floor_h": 0.00103,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 39,
+     "per_club": 39,
+     "achieved_h": 0.00599,
+     "calendar_floor_h": 0.00084,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 39,
+     "per_club": 39,
+     "achieved_h": 0.00594,
+     "calendar_floor_h": 0.00072,
+     "attainable": true
+    }
+   ]
+  },
+  "h2": {
+   "h": 0.009,
+   "single_club": [
+    {
+     "months": 3,
+     "min_total_athletes": 22,
+     "per_club": 22,
+     "achieved_h": 0.0089,
+     "calendar_floor_h": 0.00156,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 19,
+     "per_club": 19,
+     "achieved_h": 0.00891,
+     "calendar_floor_h": 0.00106,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 18,
+     "per_club": 18,
+     "achieved_h": 0.00895,
+     "calendar_floor_h": 0.00085,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 18,
+     "per_club": 18,
+     "achieved_h": 0.00885,
+     "calendar_floor_h": 0.00073,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 18,
+     "per_club": 18,
+     "achieved_h": 0.00875,
+     "calendar_floor_h": 0.00059,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 17,
+     "per_club": 17,
+     "achieved_h": 0.00895,
+     "calendar_floor_h": 0.00051,
+     "attainable": true
+    }
+   ],
+   "two_club": [
+    {
+     "months": 3,
+     "min_total_athletes": 22,
+     "per_club": 11,
+     "achieved_h": 0.00884,
+     "calendar_floor_h": 0.0011,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 20,
+     "per_club": 10,
+     "achieved_h": 0.00866,
+     "calendar_floor_h": 0.00075,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 18,
+     "per_club": 9,
+     "achieved_h": 0.00893,
+     "calendar_floor_h": 0.0006,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 18,
+     "per_club": 9,
+     "achieved_h": 0.00883,
+     "calendar_floor_h": 0.00052,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 18,
+     "per_club": 9,
+     "achieved_h": 0.00874,
+     "calendar_floor_h": 0.00042,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 18,
+     "per_club": 9,
+     "achieved_h": 0.00869,
+     "calendar_floor_h": 0.00036,
+     "attainable": true
+    }
+   ],
+   "single_club_conservative": [
+    {
+     "months": 3,
+     "min_total_athletes": 23,
+     "per_club": 23,
+     "achieved_h": 0.00885,
+     "calendar_floor_h": 0.0022,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 19,
+     "per_club": 19,
+     "achieved_h": 0.00898,
+     "calendar_floor_h": 0.00149,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 18,
+     "per_club": 18,
+     "achieved_h": 0.00899,
+     "calendar_floor_h": 0.0012,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 18,
+     "per_club": 18,
+     "achieved_h": 0.00888,
+     "calendar_floor_h": 0.00103,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 18,
+     "per_club": 18,
+     "achieved_h": 0.00877,
+     "calendar_floor_h": 0.00084,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 17,
+     "per_club": 17,
+     "achieved_h": 0.00897,
+     "calendar_floor_h": 0.00072,
+     "attainable": true
+    }
+   ]
+  },
+  "h3": {
+   "h": 0.012,
+   "single_club": [
+    {
+     "months": 3,
+     "min_total_athletes": 12,
+     "per_club": 12,
+     "achieved_h": 0.01197,
+     "calendar_floor_h": 0.00156,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 11,
+     "per_club": 11,
+     "achieved_h": 0.01168,
+     "calendar_floor_h": 0.00106,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01198,
+     "calendar_floor_h": 0.00085,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01185,
+     "calendar_floor_h": 0.00073,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01173,
+     "calendar_floor_h": 0.00059,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01166,
+     "calendar_floor_h": 0.00051,
+     "attainable": true
+    }
+   ],
+   "two_club": [
+    {
+     "months": 3,
+     "min_total_athletes": 12,
+     "per_club": 6,
+     "achieved_h": 0.01192,
+     "calendar_floor_h": 0.0011,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 12,
+     "per_club": 6,
+     "achieved_h": 0.01116,
+     "calendar_floor_h": 0.00075,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 10,
+     "per_club": 5,
+     "achieved_h": 0.01197,
+     "calendar_floor_h": 0.0006,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 10,
+     "per_club": 5,
+     "achieved_h": 0.01184,
+     "calendar_floor_h": 0.00052,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 10,
+     "per_club": 5,
+     "achieved_h": 0.01172,
+     "calendar_floor_h": 0.00042,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 10,
+     "per_club": 5,
+     "achieved_h": 0.01166,
+     "calendar_floor_h": 0.00036,
+     "attainable": true
+    }
+   ],
+   "single_club_conservative": [
+    {
+     "months": 3,
+     "min_total_athletes": 13,
+     "per_club": 13,
+     "achieved_h": 0.01161,
+     "calendar_floor_h": 0.0022,
+     "attainable": true
+    },
+    {
+     "months": 6,
+     "min_total_athletes": 11,
+     "per_club": 11,
+     "achieved_h": 0.01173,
+     "calendar_floor_h": 0.00149,
+     "attainable": true
+    },
+    {
+     "months": 9,
+     "min_total_athletes": 11,
+     "per_club": 11,
+     "achieved_h": 0.01146,
+     "calendar_floor_h": 0.0012,
+     "attainable": true
+    },
+    {
+     "months": 12,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01187,
+     "calendar_floor_h": 0.00103,
+     "attainable": true
+    },
+    {
+     "months": 18,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01174,
+     "calendar_floor_h": 0.00084,
+     "attainable": true
+    },
+    {
+     "months": 24,
+     "min_total_athletes": 10,
+     "per_club": 10,
+     "achieved_h": 0.01167,
+     "calendar_floor_h": 0.00072,
+     "attainable": true
+    }
+   ]
+  }
+ },
+ "effect_size_sensitivity": {
+  "deltas_label": "design scenario only",
+  "h": [
+   0.004,
+   0.006,
+   0.008,
+   0.009,
+   0.012,
+   0.015
+  ],
+  "P_upper_bound_below_zero": {
+   "+0.0000": {
+    "label": "design scenario only",
+    "0.004": 0.025,
+    "0.006": 0.025,
+    "0.008": 0.025,
+    "0.009": 0.025,
+    "0.012": 0.025,
+    "0.015": 0.025
+   },
+   "-0.0030": {
+    "label": "design scenario only",
+    "0.004": 0.312,
+    "0.006": 0.164,
+    "0.008": 0.11,
+    "0.009": 0.096,
+    "0.012": 0.071,
+    "0.015": 0.058
+   },
+   "-0.0059": {
+    "label": "design scenario only",
+    "0.004": 0.824,
+    "0.006": 0.487,
+    "0.008": 0.303,
+    "0.009": 0.25,
+    "0.012": 0.16,
+    "0.015": 0.117
+   },
+   "-0.0089": {
+    "label": "design scenario only",
+    "0.004": 0.992,
+    "0.006": 0.828,
+    "0.008": 0.587,
+    "0.009": 0.491,
+    "0.012": 0.306,
+    "0.015": 0.213
+   },
+   "-0.0178": {
+    "label": "design scenario only",
+    "0.004": 1.0,
+    "0.006": 1.0,
+    "0.008": 0.992,
+    "0.009": 0.972,
+    "0.012": 0.828,
+    "0.015": 0.643
+   }
+  },
+  "detectable_80pct": {
+   "0.004": 0.0057,
+   "0.006": 0.0086,
+   "0.008": 0.0114,
+   "0.009": 0.0129,
+   "0.012": 0.0172,
+   "0.015": 0.0214
+  }
+ },
+ "not_reported": [
+  "development contrast (delta_hat_dev) discarded by design; it is not a planning effect",
+  "no h selected or recommended"
+ ]
+}

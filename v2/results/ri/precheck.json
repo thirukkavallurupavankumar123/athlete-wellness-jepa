@@ -1,0 +1,149 @@
+{
+ "fits": {
+  "2020-Q4 D0 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 D0 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 D0 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 D2 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 D2 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2020-Q4 D2 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 D0 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 D0 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 D0 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 D2 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 D2 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q1 D2 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 D0 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 D0 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 D0 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 D2 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 D2 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q2 D2 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 D0 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 D0 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 D0 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 D2 s0": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 D2 s1": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  },
+  "2021-Q3 D2 s2": {
+   "predictions_identical": true,
+   "max_abs_diff": 0.0,
+   "inner_identical": true,
+   "passed": true
+  }
+ },
+ "passed": true
+}

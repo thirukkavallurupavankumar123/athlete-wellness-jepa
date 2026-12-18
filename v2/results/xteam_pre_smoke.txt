@@ -1,0 +1,62 @@
+[     0.2s] 12 tasks
+[     9.6s] [2020-Q4 B->A T28 s0]   s0 epoch 3 loss 0.53914 inner-probe 0.44887 best 0.44887@3
+[     9.6s] [2020-Q4 B->A T28 s0] final encoder on all 2022 training-side windows for 3 epochs
+[    10.0s] [2020-Q4 B->A N s0]   s0 epoch 3 loss 0.53824 inner-probe 0.44944 best 0.44944@3
+[    10.0s] [2020-Q4 B->A N s0] final encoder on all 2022 training-side windows for 3 epochs
+[    10.6s] [2020-Q4 A->B N s0]   s0 epoch 3 loss 0.55524 inner-probe 0.66893 best 0.66893@3
+[    10.6s] [2020-Q4 A->B N s0] final encoder on all 2650 training-side windows for 3 epochs
+[    10.6s] [2020-Q4 A->B T28 s0]   s0 epoch 3 loss 0.55646 inner-probe 0.66945 best 0.66945@3
+[    10.6s] [2020-Q4 A->B T28 s0] final encoder on all 2650 training-side windows for 3 epochs
+[    16.5s] [2020-Q4 B->A T28 s0] done in 14.9s (best epoch 3, inner 0.38684)
+[    17.1s] 2020-Q4 B->A T28 s0: fitted
+[    17.4s] [2020-Q4 B->A N s0] done in 16.1s (best epoch 3, inner 0.38669)
+[    17.9s] 2020-Q4 B->A N s0: fitted
+[    18.7s] [2020-Q4 A->B S1 s0]   s0 epoch 3 loss 0.44473 inner-probe 0.65950 best 0.65950@3
+[    18.7s] [2020-Q4 A->B S1 s0] final encoder on all 2650 training-side windows for 3 epochs
+[    19.3s] [2020-Q4 B->A S1 s0]   s0 epoch 3 loss 0.44734 inner-probe 0.47460 best 0.47460@3
+[    19.3s] [2020-Q4 B->A S1 s0] final encoder on all 2022 training-side windows for 3 epochs
+[    20.1s] [2020-Q4 A->B T28 s0] done in 18.5s (best epoch 3, inner 0.60324)
+[    20.6s] 2020-Q4 A->B T28 s0: fitted
+[    20.3s] [2020-Q4 A->B N s0] done in 18.9s (best epoch 3, inner 0.60295)
+[    20.7s] 2020-Q4 A->B N s0: fitted
+[    22.5s] [2020-Q4 B->A V2INC s0]   s0 epoch 3 loss 0.53773 inner-probe 0.45139 best 0.45139@3
+[    22.5s] [2020-Q4 B->A V2INC s0] final encoder on all 2022 training-side windows for 3 epochs
+[    22.7s] [2020-Q4 B->A S1 s0] done in 5.3s (best epoch 3, inner 0.38517)
+[    23.2s] 2020-Q4 B->A S1 s0: fitted
+[    22.6s] [2020-Q4 A->B V2INC s0]   s0 epoch 3 loss 0.55808 inner-probe 0.66650 best 0.66650@3
+[    22.6s] [2020-Q4 A->B V2INC s0] final encoder on all 2650 training-side windows for 3 epochs
+[    25.2s] [2020-Q4 A->B L2 s0]   s0 epoch 3 loss 0.80190 inner-probe 0.66158 best 0.66158@3
+[    25.2s] [2020-Q4 A->B L2 s0] final encoder on all 2650 training-side windows for 3 epochs
+[    25.5s] [2020-Q4 A->B S1 s0] done in 8.9s (best epoch 3, inner 0.60411)
+[    26.0s] 2020-Q4 A->B S1 s0: fitted
+[    26.4s] [2020-Q4 B->A V2INC s0] done in 6.0s (best epoch 3, inner 0.38714)
+[    26.7s] 2020-Q4 B->A V2INC s0: fitted
+[    27.3s] [2020-Q4 B->A L2 s0]   s0 epoch 3 loss 0.76888 inner-probe 0.44565 best 0.44565@3
+[    27.3s] [2020-Q4 B->A L2 s0] final encoder on all 2022 training-side windows for 3 epochs
+[    27.8s] [2020-Q4 A->B V1F s0]   s0 epoch 3 loss 0.56668 inner-probe 0.67221 best 0.67221@3
+[    27.8s] [2020-Q4 A->B V1F s0] final encoder on all 2650 training-side windows for 3 epochs
+[    28.7s] [2020-Q4 A->B V2INC s0] done in 8.6s (best epoch 3, inner 0.60406)
+[    29.3s] 2020-Q4 A->B V2INC s0: fitted
+[    30.0s] [2020-Q4 B->A V1F s0]   s0 epoch 3 loss 0.54136 inner-probe 0.44859 best 0.44859@3
+[    30.0s] [2020-Q4 B->A V1F s0] final encoder on all 2022 training-side windows for 3 epochs
+[    31.1s] [2020-Q4 A->B V1F s0] done in 4.7s (best epoch 3, inner 0.60459)
+[    31.4s] 2020-Q4 A->B V1F s0: fitted
+[    31.1s] [2020-Q4 A->B L2 s0] done in 8.4s (best epoch 3, inner 0.60167)
+[    31.5s] 2020-Q4 A->B L2 s0: fitted
+[    31.6s] [2020-Q4 B->A L2 s0] done in 6.1s (best epoch 3, inner 0.39061)
+[    32.2s] 2020-Q4 B->A L2 s0: fitted
+[    32.3s] [2020-Q4 B->A V1F s0] done in 3.6s (best epoch 3, inner 0.38571)
+[    32.8s] 2020-Q4 B->A V1F s0: fitted
+[    32.9s] smoke A->B N: H 28, n_train 2650, n_eval 569, inner 0.60295, seconds 18.9
+[    32.9s] smoke B->A N: H 28, n_train 2022, n_eval 1381, inner 0.38669, seconds 16.1
+[    32.9s] smoke A->B T28: H 28, n_train 2650, n_eval 569, inner 0.60324, seconds 18.5
+[    32.9s] smoke B->A T28: H 28, n_train 2022, n_eval 1381, inner 0.38684, seconds 14.9
+[    32.9s] smoke A->B S1: H 14, n_train 2650, n_eval 569, inner 0.60411, seconds 8.9
+[    32.9s] smoke B->A S1: H 14, n_train 2022, n_eval 1381, inner 0.38517, seconds 5.3
+[    32.9s] smoke A->B V2INC: H 14, n_train 2650, n_eval 569, inner 0.60406, seconds 8.6
+[    32.9s] smoke B->A V2INC: H 14, n_train 2022, n_eval 1381, inner 0.38714, seconds 6.0
+[    32.9s] smoke A->B L2: H 14, n_train 2650, n_eval 569, inner 0.60167, seconds 8.4
+[    32.9s] smoke B->A L2: H 14, n_train 2022, n_eval 1381, inner 0.39061, seconds 6.1
+[    32.9s] smoke A->B V1F: H 7, n_train 2650, n_eval 569, inner 0.60459, seconds 4.7
+[    32.9s] smoke B->A V1F: H 7, n_train 2022, n_eval 1381, inner 0.38571, seconds 3.6
+[    32.9s] smoke done; guard denials 0

@@ -1,0 +1,71 @@
+{
+  "version": "supervised-gru-h7-v1",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "both",
+    "wellness_only"
+  ],
+  "model_names": {
+    "both": "GRU training+wellness",
+    "wellness_only": "strict wellness-only GRU"
+  },
+  "history_days": 7,
+  "input": "[B,7,26], oldest to newest; never flattened",
+  "hidden_state_carryover": false,
+  "config": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 15
+  },
+  "parameter_count": 2231,
+  "optimizer": "AdamW",
+  "primary_endpoint": "mean of seven equal-athlete standardized validation MAEs",
+  "validation_check": "every epoch",
+  "loss": "standardized MSE; same mean-one inverse-athlete N/(A*n_i) weights and uniform shuffled windows as MLP",
+  "selection": "strictly lower primary MAE; patience15, max100; restore best checkpoint",
+  "normalizer_refitted": false,
+  "normalization_sha256": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+  "strict_wellness_only": "training6 and per-day indices20/22/24 zero; no availability array, ID or team consumed",
+  "prediction_clipping": false,
+  "seed_std_ddof": 1,
+  "paired_seeds": "same initialization and row shuffle/dropout seeds within GRU variants",
+  "train_windows": 11775,
+  "validation_windows": 2607,
+  "train_athletes": 45,
+  "validation_athletes": 47,
+  "known_athlete_definition": "membership in training-period normalizer/mean-reference fit IDs, matching the prior strata",
+  "test_model_data_loaded": false,
+  "test_evaluation_performed": false,
+  "data_fingerprint": "7408d3499dedf9ed0690230fb82cd2b8d561e0f5a6537f2d5cd683947f00c025",
+  "uncertainty": "1000 paired whole-athlete percentile95% draws, seed1729; average individual-seed errors, not ensemble; conditional on selection",
+  "runtime": {
+    "python": "3.12.14",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  },
+  "device": "cpu",
+  "torch_threads": 1,
+  "deterministic_algorithms": true,
+  "code_sha256": {
+    "run_supervised_gru.py": "47c963b73700b74a73d1f2d2443c9a4e75e1e008c0002b4b3609ac1bc3c4cabd",
+    "run_supervised_mlp.py": "06786f5b140878980a0066d74475707a796c86cdd5d8d491c0bc7e5de2327805",
+    "synth_v0\\supervised_gru.py": "effff2221bb5f7ae9f7efdcd39e3707c52426d255116e3763bd88d71669e4213",
+    "synth_v0\\supervised_mlp.py": "85e3e7c9ced15e6acf989cf2b4e33bce830ef5fbc3fa3c10047882339112840c",
+    "synth_v0\\mlp_data.py": "de14756ffb81dd584ef4a2629f6bb5a1bec5cadc9cda49354bfa164f5cac4525",
+    "synth_v0\\calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+    "synth_v0\\calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+    "synth_v0\\calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+    "synth_v0\\calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+    "synth_v0\\soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699",
+    "tests\\test_supervised_gru.py": "d04e80a4dc76f7608f55ee7f39964afb254c0eeaec20360d5ad35a50bea95fe6",
+    "tools\\verify_gru_artifacts.py": "1b79bed978d52b331e3caf9dd4d715e7948e78a9ec5c7c3464abaf6d359d82f1"
+  }
+}

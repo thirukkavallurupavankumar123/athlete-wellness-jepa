@@ -1,0 +1,9 @@
+{
+ "pre": "retro_prep/pre_snapshot.json",
+ "post": "retro_prep/post_snapshot.json",
+ "changed": [],
+ "added": [],
+ "removed": [],
+ "env_trees_identical": true,
+ "violation": false
+}

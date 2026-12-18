@@ -1,0 +1,248 @@
+{
+ "env": "main_codex_runtime",
+ "captured_utc": "2026-10-10T09:25:30.480336+00:00",
+ "python": {
+  "version": "3.12.14",
+  "full": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "prefix": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python",
+  "base_prefix": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python",
+  "path": [
+   "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python312.zip",
+   "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\DLLs",
+   "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib",
+   "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python",
+   "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  ],
+  "implementation": "CPython"
+ },
+ "distributions": [
+  {
+   "name": "annotated-types",
+   "version": "0.8.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "artifact_tool_v2",
+   "version": "2.8.89",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "cffi",
+   "version": "2.1.1",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "charset-normalizer",
+   "version": "3.5.2",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "cryptography",
+   "version": "50.0.2",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "et_xmlfile",
+   "version": "2.0.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "lxml",
+   "version": "6.1.1",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "numpy",
+   "version": "2.3.5",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "openpyxl",
+   "version": "3.1.5",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "packaging",
+   "version": "26.3",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pandas",
+   "version": "3.0.1",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pdf2image",
+   "version": "1.17.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pdfminer.six",
+   "version": "20251230",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pdfplumber",
+   "version": "0.11.9",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pillow",
+   "version": "12.3.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pip",
+   "version": "26.2.1",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pycparser",
+   "version": "3.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pydantic",
+   "version": "2.13.5",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pydantic_core",
+   "version": "2.46.5",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pyhumps",
+   "version": "3.8.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pypdf",
+   "version": "6.10.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "pypdfium2",
+   "version": "5.13.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "python-dateutil",
+   "version": "2.9.0.post0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "python-docx",
+   "version": "1.2.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "python-pptx",
+   "version": "1.0.2",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "reportlab",
+   "version": "4.4.9",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "setuptools",
+   "version": "84.0.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "six",
+   "version": "1.17.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "typing-inspection",
+   "version": "0.4.4",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026.4",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "wheel",
+   "version": "0.48.0",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  },
+  {
+   "name": "xlsxwriter",
+   "version": "3.2.9",
+   "location": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages"
+  }
+ ],
+ "pip_freeze_all": {
+  "returncode": 0,
+  "stdout": [
+   "annotated-types==0.8.0",
+   "artifact_tool_v2 @ file:///C:/Users/RUNNER~1/AppData/Local/Temp/codex-primary-runtime-XM32KJ/generated-source--oai-artifact-tool/lib/agent/tools/artifact_tool_v2",
+   "cffi==2.1.1",
+   "charset-normalizer==3.5.2",
+   "cryptography==50.0.2",
+   "et_xmlfile==2.0.0",
+   "lxml==6.1.1",
+   "numpy==2.3.5",
+   "openpyxl==3.1.5",
+   "packaging==26.3",
+   "pandas==3.0.1",
+   "pdf2image==1.17.0",
+   "pdfminer.six==20251230",
+   "pdfplumber==0.11.9",
+   "pillow==12.3.0",
+   "pip @ file:///C:/actions-runner/python-build-standalone/python-build-standalone/build/pip-26.2.1-py3-none-any.whl#sha256=71138adf1f4ca900cdb7d289c21b7494329f2332b6d85f0e1c42108c0384ed3e",
+   "pycparser==3.0",
+   "pydantic==2.13.5",
+   "pydantic_core==2.46.5",
+   "pyhumps==3.8.0",
+   "pypdf==6.10.0",
+   "pypdfium2==5.13.0",
+   "python-dateutil==2.9.0.post0",
+   "python-docx==1.2.0",
+   "python-pptx==1.0.2",
+   "reportlab==4.4.9",
+   "setuptools==84.0.0",
+   "six==1.17.0",
+   "typing-inspection==0.4.4",
+   "typing_extensions==4.16.0",
+   "tzdata==2026.4",
+   "wheel==0.48.0",
+   "xlsxwriter==3.2.9"
+  ],
+  "stderr": ""
+ },
+ "torch": {
+  "import_error": "ModuleNotFoundError(\"No module named 'torch'\")"
+ },
+ "numpy": {
+  "version": "2.3.5",
+  "show_config": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35219\",\n      \"commands\": \"cl\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.2.1\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35219\",\n      \"commands\": \"cl\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.30\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-q7k2ejt3/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-q7k2ejt3/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    },\n    \"lapack\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.30\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-q7k2ejt3/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-q7k2ejt3/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\build-env-fls87aak\\\\Scripts\\\\python.exe\",\n    \"version\": \"3.12\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"SSE\",\n      \"SSE2\",\n      \"SSE3\"\n    ],\n    \"found\": [\n      \"SSSE3\",\n      \"SSE41\",\n      \"POPCNT\",\n      \"SSE42\",\n      \"AVX\",\n      \"F16C\",\n      \"FMA3\",\n      \"AVX2\"\n    ],\n    \"not found\": [\n      \"AVX512F\",\n      \"AVX512CD\",\n      \"AVX512_SKX\",\n      \"AVX512_CLX\",\n      \"AVX512_CNL\",\n      \"AVX512_ICL\"\n    ]\n  }\n}\n",
+  "file": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages\\numpy\\__init__.py"
+ },
+ "pandas": {
+  "version": "3.0.1",
+  "file": "C:\\Users\\GCET\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages\\pandas\\__init__.py"
+ },
+ "os_cpu": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "system": "Windows",
+  "release": "11",
+  "version": "10.0.26200",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "cpu_count": 20,
+  "PROCESSOR_IDENTIFIER": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "NUMBER_OF_PROCESSORS": "20"
+ }
+}

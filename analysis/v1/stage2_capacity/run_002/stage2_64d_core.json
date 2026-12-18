@@ -1,0 +1,30 @@
+{
+  "dimension": 64,
+  "encoder_hidden": 32,
+  "heads": 4,
+  "ffn_hidden": 128,
+  "predictor_hidden": 64,
+  "gru_layers": 1,
+  "history_days": 7,
+  "dropout": 0.1,
+  "ema_momentum": 0.99,
+  "variance_threshold": 0.0625,
+  "variance_epsilon": 0.0001,
+  "loss_coefficients": [
+    1,
+    1,
+    1
+  ],
+  "covariance_coefficient": 0,
+  "modality_dropout": 0,
+  "temporal_summary": "final_hidden",
+  "training": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 6,
+    "evaluation_every": 5
+  }
+}

@@ -1,0 +1,1370 @@
+{
+ "locks": {
+  "main_codex_runtime": {
+   "python": "3.12.14",
+   "torch_runtime": null,
+   "numpy": "2.3.5",
+   "pandas": "3.0.1",
+   "scipy": null,
+   "scikit-learn": null,
+   "pytest": null,
+   "pip": "26.2.1"
+  },
+  "venv_mlp": {
+   "python": "3.12.14",
+   "torch_runtime": "2.8.0+cpu",
+   "numpy": "2.3.5",
+   "pandas": "3.0.1",
+   "scipy": null,
+   "scikit-learn": null,
+   "pytest": null,
+   "pip": "26.2.1"
+  }
+ },
+ "records_scanned": 64,
+ "comparisons": [
+  {
+   "file": "analysis/baselines_h7/baseline_protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7/baseline_protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7/baseline_protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7/baseline_protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7/baseline_protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7/baseline_protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7_fold00/baseline_protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7_fold00/baseline_protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7_fold00/baseline_protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7_fold00/baseline_protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7_fold00/baseline_protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/baselines_h7_fold00/baseline_protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/pipeline_h7/verification.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/pipeline_h7/verification.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/pipeline_h7/verification.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/pipeline_h7/verification.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/pipeline_h7/verification.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/pipeline_h7/verification.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "main_codex_runtime",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/python",
+   "package": "python",
+   "recorded": "3.12.14",
+   "env": "venv_mlp",
+   "current": "3.12.14",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/pytorch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/pytorch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/numpy",
+   "package": "numpy",
+   "recorded": "2.3.5",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/pandas",
+   "package": "pandas",
+   "recorded": "3.0.1",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH"
+  },
+  {
+   "file": "synth/requirements-data.txt",
+   "key": "numpy>=1.24",
+   "package": "numpy",
+   "recorded": ">=1.24",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements-data.txt",
+   "key": "numpy>=1.24",
+   "package": "numpy",
+   "recorded": ">=1.24",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements-data.txt",
+   "key": "pandas>=2.0",
+   "package": "pandas",
+   "recorded": ">=2.0",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements-data.txt",
+   "key": "pandas>=2.0",
+   "package": "pandas",
+   "recorded": ">=2.0",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements-mlp.txt",
+   "key": "torch==2.8.0",
+   "package": "torch",
+   "recorded": "==2.8.0",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements-mlp.txt",
+   "key": "torch==2.8.0",
+   "package": "torch",
+   "recorded": "==2.8.0",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH(local-tag differs)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "numpy>=1.24",
+   "package": "numpy",
+   "recorded": ">=1.24",
+   "env": "main_codex_runtime",
+   "current": "2.3.5",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "numpy>=1.24",
+   "package": "numpy",
+   "recorded": ">=1.24",
+   "env": "venv_mlp",
+   "current": "2.3.5",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "pandas>=2.0",
+   "package": "pandas",
+   "recorded": ">=2.0",
+   "env": "main_codex_runtime",
+   "current": "3.0.1",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "pandas>=2.0",
+   "package": "pandas",
+   "recorded": ">=2.0",
+   "env": "venv_mlp",
+   "current": "3.0.1",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scipy>=1.10",
+   "package": "scipy",
+   "recorded": ">=1.10",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scipy>=1.10",
+   "package": "scipy",
+   "recorded": ">=1.10",
+   "env": "venv_mlp",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scikit-learn>=1.3",
+   "package": "scikit-learn",
+   "recorded": ">=1.3",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scikit-learn>=1.3",
+   "package": "scikit-learn",
+   "recorded": ">=1.3",
+   "env": "venv_mlp",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "torch>=2.1",
+   "package": "torch",
+   "recorded": ">=2.1",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "torch>=2.1",
+   "package": "torch",
+   "recorded": ">=2.1",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH(>=)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "pytest>=7",
+   "package": "pytest",
+   "recorded": ">=7",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "pytest>=7",
+   "package": "pytest",
+   "recorded": ">=7",
+   "env": "venv_mlp",
+   "current": null,
+   "status": "ABSENT"
+  }
+ ],
+ "non_matches": [
+  {
+   "file": "analysis/jepa_attention_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/supervised_attention_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/supervised_gru_h7/protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/supervised_mlp_h7/mlp_protocol.json",
+   "key": "/runtime/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/fresh_data_source_identification/SOURCE_IDENTIFICATION_AUDIT.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_recorded/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/frozen_confirmation_preparation/FROZEN_ARTIFACT_READINESS.json",
+   "key": "/environment_current/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_001/provenance.json",
+   "key": "/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage1_probe_audit/run_002/provenance.json",
+   "key": "/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage2_capacity/run_002/provenance.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/v1/stage3_covariance/run_001/provenance.json",
+   "key": "/environment/torch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "analysis/validation_reproducibility_h7/environment.json",
+   "key": "/pytorch",
+   "package": "torch",
+   "recorded": "2.8.0+cpu",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements-mlp.txt",
+   "key": "torch==2.8.0",
+   "package": "torch",
+   "recorded": "==2.8.0",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements-mlp.txt",
+   "key": "torch==2.8.0",
+   "package": "torch",
+   "recorded": "==2.8.0",
+   "env": "venv_mlp",
+   "current": "2.8.0+cpu",
+   "status": "MATCH(local-tag differs)"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scipy>=1.10",
+   "package": "scipy",
+   "recorded": ">=1.10",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scipy>=1.10",
+   "package": "scipy",
+   "recorded": ">=1.10",
+   "env": "venv_mlp",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scikit-learn>=1.3",
+   "package": "scikit-learn",
+   "recorded": ">=1.3",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "scikit-learn>=1.3",
+   "package": "scikit-learn",
+   "recorded": ">=1.3",
+   "env": "venv_mlp",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "torch>=2.1",
+   "package": "torch",
+   "recorded": ">=2.1",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "pytest>=7",
+   "package": "pytest",
+   "recorded": ">=7",
+   "env": "main_codex_runtime",
+   "current": null,
+   "status": "ABSENT"
+  },
+  {
+   "file": "synth/requirements.txt",
+   "key": "pytest>=7",
+   "package": "pytest",
+   "recorded": ">=7",
+   "env": "venv_mlp",
+   "current": null,
+   "status": "ABSENT"
+  }
+ ]
+}

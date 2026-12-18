@@ -1,0 +1,403 @@
+{
+ "mode": "dev-reproduction",
+ "started_utc": "2026-10-10T09:59:29.413342+00:00",
+ "finished_utc": "2026-10-10T09:59:32.517130+00:00",
+ "runtime": {
+  "python": "3.12.14",
+  "torch": "2.8.0+cpu",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "executable": "F:\\synth\\.venv-mlp\\Scripts\\python.exe",
+  "prefix": "F:\\synth\\.venv-mlp",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_num_threads": 1,
+  "torch_num_interop_threads": 20,
+  "deterministic_algorithms": true,
+  "device": "cpu",
+  "dont_write_bytecode": true
+ },
+ "input_checks": {
+  "windows": 2607,
+  "athletes": 47,
+  "window_ids_equal_frozen_validation_manifest": true,
+  "tensor_fields_equal_frozen_validation_pack": {
+   "training": true,
+   "wellness": true,
+   "metadata": true,
+   "training_present": true,
+   "wellness_present": true,
+   "y_raw": true,
+   "y_standardized": true,
+   "target_wellness": true,
+   "history_raw": true,
+   "athlete_id": true,
+   "team": true,
+   "target_date": true,
+   "window_id": true,
+   "training_present_cohort": true
+  },
+  "rows_kept": 23076,
+  "rows_after_2021_09_30_discarded_unparsed": 4600,
+  "max_date_loaded": "2021-09-30"
+ },
+ "models": {
+  "d16_e0": {
+   "checkpoint_version": "jepa-attention-h7-v1",
+   "selected_epoch": 65,
+   "ridge_alphas": [
+    0.01,
+    0.01,
+    1.0,
+    100.0,
+    0.01,
+    100.0,
+    0.01
+   ]
+  },
+  "d16_e0_p0": {
+   "selected_epoch": 23
+  },
+  "d16_e0_p1": {
+   "selected_epoch": 45
+  },
+  "d16_e0_p2": {
+   "selected_epoch": 32
+  },
+  "d16_e1": {
+   "checkpoint_version": "jepa-attention-h7-v1",
+   "selected_epoch": 95,
+   "ridge_alphas": [
+    0.01,
+    0.01,
+    1000.0,
+    0.1,
+    0.1,
+    0.01,
+    1.0
+   ]
+  },
+  "d16_e1_p0": {
+   "selected_epoch": 23
+  },
+  "d16_e1_p1": {
+   "selected_epoch": 15
+  },
+  "d16_e1_p2": {
+   "selected_epoch": 24
+  },
+  "d16_e2": {
+   "checkpoint_version": "jepa-attention-h7-v1",
+   "selected_epoch": 80,
+   "ridge_alphas": [
+    0.01,
+    0.01,
+    0.1,
+    1.0,
+    0.01,
+    10.0,
+    1000.0
+   ]
+  },
+  "d16_e2_p0": {
+   "selected_epoch": 23
+  },
+  "d16_e2_p1": {
+   "selected_epoch": 15
+  },
+  "d16_e2_p2": {
+   "selected_epoch": 40
+  },
+  "d64_e0": {
+   "checkpoint_version": "stage2-capacity-v1",
+   "selected_epoch": 20,
+   "ridge_alphas": [
+    1.0,
+    0.01,
+    100.0,
+    100.0,
+    1000.0,
+    1000.0,
+    10.0
+   ]
+  },
+  "d64_e0_p0": {
+   "selected_epoch": 37
+  },
+  "d64_e0_p1": {
+   "selected_epoch": 15
+  },
+  "d64_e0_p2": {
+   "selected_epoch": 7
+  },
+  "d64_e1": {
+   "checkpoint_version": "stage2-capacity-v1",
+   "selected_epoch": 15,
+   "ridge_alphas": [
+    1.0,
+    1000.0,
+    100.0,
+    10.0,
+    10.0,
+    100.0,
+    10.0
+   ]
+  },
+  "d64_e1_p0": {
+   "selected_epoch": 23
+  },
+  "d64_e1_p1": {
+   "selected_epoch": 15
+  },
+  "d64_e1_p2": {
+   "selected_epoch": 22
+  },
+  "d64_e2": {
+   "checkpoint_version": "stage2-capacity-v1",
+   "selected_epoch": 15,
+   "ridge_alphas": [
+    0.01,
+    10.0,
+    1.0,
+    1000.0,
+    0.01,
+    10.0,
+    100.0
+   ]
+  },
+  "d64_e2_p0": {
+   "selected_epoch": 37
+  },
+  "d64_e2_p1": {
+   "selected_epoch": 30
+  },
+  "d64_e2_p2": {
+   "selected_epoch": 30
+  },
+  "_eval_checks": {
+   "torch_no_grad": true,
+   "optimizer_objects": 0,
+   "grad_enabled_after": true
+  }
+ },
+ "fits": [
+  "d16_mlp_e0_p0",
+  "d16_mlp_e0_p1",
+  "d16_mlp_e0_p2",
+  "d16_mlp_e1_p0",
+  "d16_mlp_e1_p1",
+  "d16_mlp_e1_p2",
+  "d16_mlp_e2_p0",
+  "d16_mlp_e2_p1",
+  "d16_mlp_e2_p2",
+  "d16_ridge_e0",
+  "d16_ridge_e1",
+  "d16_ridge_e2",
+  "d64_mlp_e0_p0",
+  "d64_mlp_e0_p1",
+  "d64_mlp_e0_p2",
+  "d64_mlp_e1_p0",
+  "d64_mlp_e1_p1",
+  "d64_mlp_e1_p2",
+  "d64_mlp_e2_p0",
+  "d64_mlp_e2_p1",
+  "d64_mlp_e2_p2",
+  "d64_ridge_e0",
+  "d64_ridge_e1",
+  "d64_ridge_e2",
+  "persistence",
+  "rolling_mean_7d"
+ ],
+ "artifact_sha256_before": {
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/best_checkpoint.pt": "1e6f4486255491f39f34de5083f4690fc97d5c8eb4c13656d18a1d2894c61f16",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz": "664f5aa75cf46292fdd58a5cc2d6e9135ab23d4fbc7ad71b2a822f3dba0c5392",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_0/selected_mlp.pt": "e67b4009be25ae5b9a8c8cec462cdae98c1dd7a697534b517d70a77a6447fd87",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_1/selected_mlp.pt": "553d2bed4dc2b388afd6c32c1f66dfeb9cfad2dc3ba0a18d477f255c5aa9bff6",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_2/selected_mlp.pt": "3d2a63f21f4729bdde3143d4ad47cf4adac9d4803b36d934f8f81e7e0ddb708f",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/best_checkpoint.pt": "3be9d6a7880f89aa8a02fc9d618741f991c5c3970f327944ec973c6e465612d9",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz": "a4ba838bf22e36d2acca271a404f45cbf063e8ccc2b13e31ab89eb402553304c",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_0/selected_mlp.pt": "228cfdb9c99a5bed6c3ab79ea9747183658097d61586d8762694d63c2ab7389e",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_1/selected_mlp.pt": "823e547b8ac89488906424a3efbf7bcc321c963adf967a3bfcf393ee94935e27",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_2/selected_mlp.pt": "ee5b87708ee27eb85144d982fafc85aacdd80354116be3be3687da096993349e",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/best_checkpoint.pt": "db7638a583c16fa9d8ed3b67a88d51a48ed5d0a605bfd762af0daddc68b2a130",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz": "666848aacaf0126316f3c42d640f0233526b48841d3a201b04f1d4022a340a54",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_0/selected_mlp.pt": "59111270b17e15b08816d231370daae6ed5a92e21d4470ba7379fa964d05842e",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_1/selected_mlp.pt": "474fcc704f1dd24b0193296fb0b4b30032801b272e0e1742e4571417ffcc7fff",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_2/selected_mlp.pt": "c8307f1f392b47f0a1a48e62d86b71c9dc914ec4f82ce461f2431a676b2ec63e",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/best_checkpoint.pt": "6404e5be229714c68714a954feae82a3aa460e56a263c63f1885f171a38f613a",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz": "864e5203d1a7e64a4fad454aea895de432d28be5716758326001b2106c8062eb",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_0/selected_mlp.pt": "3eccc5e4f7eb49fa0e503cfbba5cd6b8b478fec50e1b7700908dc46e5c070457",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_1/selected_mlp.pt": "2dfa6068a1ef31bc397396e314295a44ca4f29e0ddf7b43b02c49f03a870aed2",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_2/selected_mlp.pt": "296de56313296a1e2d7b9e02bfafd43d3fb7fb48ddf4c4cdd0af5d9bbe8854fc",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/best_checkpoint.pt": "749fd877d25f235833f8708c4c5fb1e7ba5ab03ccbb29402555dae7ff9bac768",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz": "e5564e69129ffa9beaef2fd09f39596f534d07069360706124817eb8f5a509ed",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_0/selected_mlp.pt": "f41553201966a276f7a754d8355c50110dc8921ecc4341caf67a373141e53a23",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_1/selected_mlp.pt": "219dbd1003957c60d66ab06d8392e59fa29f062a212af10e4473b72fdf4ef638",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_2/selected_mlp.pt": "5b5a6916a0af08e6bed76fa79c9d8aa8720289a54b333a1daded43810a79a40c",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/best_checkpoint.pt": "8c72d8f2aa8a80975518c6cc4695fe8a0ff0abd3c5dd2e3e1b36dfe5fecd10ea",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz": "50430f6c93621f985e80d6071b7540615c446df74077c115adf1bb44bc8a4f4a",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_0/selected_mlp.pt": "56ef4550895b8d97e954990e15a3ac9cde45d72dc66e30315506e6aa191046bd",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_1/selected_mlp.pt": "ad5b0af51a0fbe4a24dbfe7faddde0916f5839116cce7ecbdee2f444cf14cd3f",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_2/selected_mlp.pt": "499a56ea88ef5064dc80d1e5f8330364476b189aeab398bd2f0b111a66ef0ac5",
+  "analysis/jepa_attention_h7/normalization.json": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+  "analysis/baselines_h7/athlete_training_means.csv": "b4a54ae1c63ce1c463c5babadeb6aa51e938fa3748de66416195642cf38d73d5",
+  "analysis/v1/stage2_capacity/run_002/checkpoint_manifest.json": "8c381cdc64ac96586d49f71bee0bafee6dd16963e79191dfbb9c2b8f2167f8c5",
+  "synth/synth_v0/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "synth/synth_v0/attention_training.py": "9df0eb76109919889eee16f5a10fcfc7bb28e8b48a5ae4e9eb36f180d023a120",
+  "synth/synth_v0/baselines.py": "2071beb177b972f8df92839cba12b2c1082193d519b902fb828377918bec54f7",
+  "synth/synth_v0/calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+  "synth/synth_v0/calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+  "synth/synth_v0/calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+  "synth/synth_v0/calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+  "synth/synth_v0/config.py": "2813ff83da2ef5359854b3ffb108ab9e4e526ef4ac89eb9fbe6897d5769b2054",
+  "synth/synth_v0/data.py": "e3ef31551e6a3cca8bf0a6e6514cf40ef526023269bdd5c7d9eb520b94808130",
+  "synth/synth_v0/jepa_attention.py": "224afd27e842b46adf22ab2dedfa397d60c36800eb9cae97e9a8aa60b7788b0f",
+  "synth/synth_v0/jepa_probes.py": "048e34705aa282b30d0e7fa771e88901bf046fe0eed0563c46a3718fd620c4d2",
+  "synth/synth_v0/jepa_training.py": "89d22da1c5a2aaaf5058c475ebff4e6c6d2152c56b7934f03a0a3a30c17cbada",
+  "synth/synth_v0/locked_test.py": "cdcd260e83133b8cde4fcc654b309b535703b5e2b36945c097f1c2ce48dbdc70",
+  "synth/synth_v0/metrics.py": "71f1c928a8af2aba6b7f368c339a34f84c040cb8829ce51107709f5f73a07da8",
+  "synth/synth_v0/mlp_data.py": "de14756ffb81dd584ef4a2629f6bb5a1bec5cadc9cda49354bfa164f5cac4525",
+  "synth/synth_v0/models.py": "a5e88aba1a2717bd7e1f1e9e792e856fe0da87aac3556b10a20a6ecf8f77f361",
+  "synth/synth_v0/numerical_reproducibility.py": "5c40ea75aab6edd873a2c937902da4746d70992f6d9998a87ee1352462bd9cf1",
+  "synth/synth_v0/probes.py": "59ea7d44a660fce147c413a5aced8425a2abca5247e9b0128ea2d99d80b98813",
+  "synth/synth_v0/soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699",
+  "synth/synth_v0/supervised_attention.py": "66de2625d2a03597c9d115eb549df88ca48fab11f1991077a30aa9eabeed7029",
+  "synth/synth_v0/supervised_gru.py": "effff2221bb5f7ae9f7efdcd39e3707c52426d255116e3763bd88d71669e4213",
+  "synth/synth_v0/supervised_mlp.py": "85e3e7c9ced15e6acf989cf2b4e33bce830ef5fbc3fa3c10047882339112840c",
+  "synth/synth_v0/synthetic.py": "a01b51e119bb038b5346ef4f45be3596070886325ef9dfc30b21711381fd07d9",
+  "synth/synth_v0/training.py": "ecd31db6f2755786968d4617c716f05b57ef439831379d9bf9e695395669dd4e",
+  "synth/synth_v1/__init__.py": "64be3290530a8f6b5158fcb10d47a6d7e80d0646aef8b72b4b048c3fef2187c3",
+  "synth/synth_v1/stage1_artifacts.py": "f176573c019be5395b25bd89d05cf459e480df9fc84382f3e36dffa01d12ea9a",
+  "synth/synth_v1/stage1_metrics.py": "16506edc320c39df64c9457d66aebd492613bbb34dd7763032e4d44304c5bea0",
+  "synth/synth_v1/stage1_probe.py": "496daacc8e52795fe4a7208ada89cdec10d67e1c42aaeba012aaf498a8cb6605",
+  "synth/synth_v1/stage2/__init__.py": "4176b0750fa27e94e2e2e9d938654eb18ac94e670098ccbd8b951804381bc755",
+  "synth/synth_v1/stage2/artifacts.py": "ee740ca727b8985068182017b121a1ca160c2dbd4b81e388ceae956d5da88f1f",
+  "synth/synth_v1/stage2/config.py": "f274a2f5141b4051b60c02ff23665223d12125baf5d48dc43217b9f0453857ed",
+  "synth/synth_v1/stage2/data.py": "84d7ecb3b0fe3f2def29f43283b6f282cffb136974d51187ed53dfb16e189774",
+  "synth/synth_v1/stage2/evaluation.py": "5914a87529aadcda25e5fec231dca48770a36dbc69b490426d776fa2b28d0c3e",
+  "synth/synth_v1/stage2/losses.py": "4e9788c588da6f75fb6b4319e115490cf1b65d4fcd53c0e0ce08e4725aa48895",
+  "synth/synth_v1/stage2/models.py": "1d7a80cf255e1e4c926018f89179c6fb17870c6238e1038c33a196422ebf2b7b",
+  "synth/synth_v1/stage2/probes.py": "f713e4e743b7f7edd95a747cb4e7e0da19b94819527ef82da806bb54e2689415",
+  "synth/synth_v1/stage2/run.py": "14006ad3497127e45e69d31b8c597d11f38a0cf82a51d60c97e4872182de3cfb",
+  "synth/synth_v1/stage2/training.py": "cc091d71ad2601a4d22484b9bae52271224a1b042920bdce0b5320b4bab54070",
+  "synth/synth_v1/stage2/verification.py": "e2e408e94d2f55b824760a283ad7f93ec4a3234abd860d3fc64a9235dc8c194e",
+  "synth/synth_v1/stage3_covariance/__init__.py": "03f050087c0e1dca816fa5fd91aa649a1e5f0e75890660acebbd19845dbf9417",
+  "synth/synth_v1/stage3_covariance/artifacts.py": "7a3a265733d4952612caf537e5f139a6a60f12e060571b14308ecbf710d91e4d",
+  "synth/synth_v1/stage3_covariance/config.py": "bc4f599a9e6544f48e5417e68d78198b5bfb811fdec5e7f468719af92824199c",
+  "synth/synth_v1/stage3_covariance/diagnostics.py": "2144e242bf3f309d89478eeb69b3ac3997eaf98e49f1c30fcff11aa93f82dda3",
+  "synth/synth_v1/stage3_covariance/evaluation.py": "a7d7f9bdd273188732eb4ac94788699a47b9a035279a0d445b29870abefc7236",
+  "synth/synth_v1/stage3_covariance/losses.py": "1e52848c0f08b1e71c9571f23280734585ef5640efec5bd7ec6ca4c0816d3617",
+  "synth/synth_v1/stage3_covariance/replay.py": "127e041eee469e4e45c5fcaf4067c83138815514c10fac6d6b3f885215a8e72c",
+  "synth/synth_v1/stage3_covariance/run.py": "a07f7c81764c4172786a819306426aaeaaa02a31ad88de79bbf53df0eb320ceb",
+  "synth/synth_v1/stage3_covariance/training.py": "e50a8742f5398115987a2caa7163e84556f1f5ad7661569499dfa692fca77637",
+  "synth/synth_v1/stage3_covariance/verification.py": "88ce6b44d09287494217fe285baa25718d8df8aa47993d82ce3c91dd408cf0c3",
+  "synth/configs/v1/stage1_probe_audit.json": "1e8cde4ff68d68e2a58fff38842c6b122efc103d40c6e8fdf5fcafa0d3af3636",
+  "synth/configs/v1/stage2_16d_reference.json": "76db936d3b9209a4a3371e928b93db7bb0ceb46053d16e528750f469e6efc37d",
+  "synth/configs/v1/stage2_64d_core.json": "9b50fb9447ccac9b95e0ace04d3ac60bea1a196b24cfc1792b28bdfbe594c6bf",
+  "synth/configs/v1/stage2_inputs.json": "eb0af9848b43e49cc4019d9e741641cee27bd2e4187f9cff29778d7c95713f4f",
+  "synth/configs/v1/stage2_matrix.json": "6d20e9e310612ef3abb080862b683d282e5d8664af4d1a7e6b52ce9e379f96b5",
+  "analysis/pipeline_h7/athlete_days.csv": "9ea3cd718daa100589228e7b8276cd92f42c66fd3d648383df5df9dbfc61b6f2",
+  "analysis/pipeline_h7/verification.json": "26b3430590ef16e680722b955f5ae05a5235e2c42043aabdebb5da56fa52c9d0",
+  "analysis/pipeline_h7/pipeline_contract.json": "08bfad15a2e8b05d00c14d9042b77f02c223c15672e73f4c9f956345b3e16e5e",
+  "analysis/baselines_h7/validation_tensors.npz": "6e85039768f6d3f55a6684f4228ad6080f0a7c5d0a281c53d784b70e5e12d275",
+  "analysis/jepa_attention_h7/validation_window_manifest.csv": "81f1b4e6f641acbad771e1bbdac290afd2c2ac488f629fb557eb83a5ef8ee79e"
+ },
+ "artifact_sha256_after": {
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/best_checkpoint.pt": "1e6f4486255491f39f34de5083f4690fc97d5c8eb4c13656d18a1d2894c61f16",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/selected_prediction_probe.npz": "664f5aa75cf46292fdd58a5cc2d6e9135ab23d4fbc7ad71b2a822f3dba0c5392",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_0/selected_mlp.pt": "e67b4009be25ae5b9a8c8cec462cdae98c1dd7a697534b517d70a77a6447fd87",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_1/selected_mlp.pt": "553d2bed4dc2b388afd6c32c1f66dfeb9cfad2dc3ba0a18d477f255c5aa9bff6",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_0/probe_seed_2/selected_mlp.pt": "3d2a63f21f4729bdde3143d4ad47cf4adac9d4803b36d934f8f81e7e0ddb708f",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/best_checkpoint.pt": "3be9d6a7880f89aa8a02fc9d618741f991c5c3970f327944ec973c6e465612d9",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/selected_prediction_probe.npz": "a4ba838bf22e36d2acca271a404f45cbf063e8ccc2b13e31ab89eb402553304c",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_0/selected_mlp.pt": "228cfdb9c99a5bed6c3ab79ea9747183658097d61586d8762694d63c2ab7389e",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_1/selected_mlp.pt": "823e547b8ac89488906424a3efbf7bcc321c963adf967a3bfcf393ee94935e27",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_1/probe_seed_2/selected_mlp.pt": "ee5b87708ee27eb85144d982fafc85aacdd80354116be3be3687da096993349e",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/best_checkpoint.pt": "db7638a583c16fa9d8ed3b67a88d51a48ed5d0a605bfd762af0daddc68b2a130",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/selected_prediction_probe.npz": "666848aacaf0126316f3c42d640f0233526b48841d3a201b04f1d4022a340a54",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_0/selected_mlp.pt": "59111270b17e15b08816d231370daae6ed5a92e21d4470ba7379fa964d05842e",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_1/selected_mlp.pt": "474fcc704f1dd24b0193296fb0b4b30032801b272e0e1742e4571417ffcc7fff",
+  "analysis/v1/stage2_capacity/run_002/d16/both/encoder_seed_2/probe_seed_2/selected_mlp.pt": "c8307f1f392b47f0a1a48e62d86b71c9dc914ec4f82ce461f2431a676b2ec63e",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/best_checkpoint.pt": "6404e5be229714c68714a954feae82a3aa460e56a263c63f1885f171a38f613a",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/selected_prediction_probe.npz": "864e5203d1a7e64a4fad454aea895de432d28be5716758326001b2106c8062eb",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_0/selected_mlp.pt": "3eccc5e4f7eb49fa0e503cfbba5cd6b8b478fec50e1b7700908dc46e5c070457",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_1/selected_mlp.pt": "2dfa6068a1ef31bc397396e314295a44ca4f29e0ddf7b43b02c49f03a870aed2",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_0/probe_seed_2/selected_mlp.pt": "296de56313296a1e2d7b9e02bfafd43d3fb7fb48ddf4c4cdd0af5d9bbe8854fc",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/best_checkpoint.pt": "749fd877d25f235833f8708c4c5fb1e7ba5ab03ccbb29402555dae7ff9bac768",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/selected_prediction_probe.npz": "e5564e69129ffa9beaef2fd09f39596f534d07069360706124817eb8f5a509ed",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_0/selected_mlp.pt": "f41553201966a276f7a754d8355c50110dc8921ecc4341caf67a373141e53a23",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_1/selected_mlp.pt": "219dbd1003957c60d66ab06d8392e59fa29f062a212af10e4473b72fdf4ef638",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_1/probe_seed_2/selected_mlp.pt": "5b5a6916a0af08e6bed76fa79c9d8aa8720289a54b333a1daded43810a79a40c",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/best_checkpoint.pt": "8c72d8f2aa8a80975518c6cc4695fe8a0ff0abd3c5dd2e3e1b36dfe5fecd10ea",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/selected_prediction_probe.npz": "50430f6c93621f985e80d6071b7540615c446df74077c115adf1bb44bc8a4f4a",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_0/selected_mlp.pt": "56ef4550895b8d97e954990e15a3ac9cde45d72dc66e30315506e6aa191046bd",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_1/selected_mlp.pt": "ad5b0af51a0fbe4a24dbfe7faddde0916f5839116cce7ecbdee2f444cf14cd3f",
+  "analysis/v1/stage2_capacity/run_002/d64/both/encoder_seed_2/probe_seed_2/selected_mlp.pt": "499a56ea88ef5064dc80d1e5f8330364476b189aeab398bd2f0b111a66ef0ac5",
+  "analysis/jepa_attention_h7/normalization.json": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+  "analysis/baselines_h7/athlete_training_means.csv": "b4a54ae1c63ce1c463c5babadeb6aa51e938fa3748de66416195642cf38d73d5",
+  "analysis/v1/stage2_capacity/run_002/checkpoint_manifest.json": "8c381cdc64ac96586d49f71bee0bafee6dd16963e79191dfbb9c2b8f2167f8c5",
+  "synth/synth_v0/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "synth/synth_v0/attention_training.py": "9df0eb76109919889eee16f5a10fcfc7bb28e8b48a5ae4e9eb36f180d023a120",
+  "synth/synth_v0/baselines.py": "2071beb177b972f8df92839cba12b2c1082193d519b902fb828377918bec54f7",
+  "synth/synth_v0/calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+  "synth/synth_v0/calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+  "synth/synth_v0/calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+  "synth/synth_v0/calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+  "synth/synth_v0/config.py": "2813ff83da2ef5359854b3ffb108ab9e4e526ef4ac89eb9fbe6897d5769b2054",
+  "synth/synth_v0/data.py": "e3ef31551e6a3cca8bf0a6e6514cf40ef526023269bdd5c7d9eb520b94808130",
+  "synth/synth_v0/jepa_attention.py": "224afd27e842b46adf22ab2dedfa397d60c36800eb9cae97e9a8aa60b7788b0f",
+  "synth/synth_v0/jepa_probes.py": "048e34705aa282b30d0e7fa771e88901bf046fe0eed0563c46a3718fd620c4d2",
+  "synth/synth_v0/jepa_training.py": "89d22da1c5a2aaaf5058c475ebff4e6c6d2152c56b7934f03a0a3a30c17cbada",
+  "synth/synth_v0/locked_test.py": "cdcd260e83133b8cde4fcc654b309b535703b5e2b36945c097f1c2ce48dbdc70",
+  "synth/synth_v0/metrics.py": "71f1c928a8af2aba6b7f368c339a34f84c040cb8829ce51107709f5f73a07da8",
+  "synth/synth_v0/mlp_data.py": "de14756ffb81dd584ef4a2629f6bb5a1bec5cadc9cda49354bfa164f5cac4525",
+  "synth/synth_v0/models.py": "a5e88aba1a2717bd7e1f1e9e792e856fe0da87aac3556b10a20a6ecf8f77f361",
+  "synth/synth_v0/numerical_reproducibility.py": "5c40ea75aab6edd873a2c937902da4746d70992f6d9998a87ee1352462bd9cf1",
+  "synth/synth_v0/probes.py": "59ea7d44a660fce147c413a5aced8425a2abca5247e9b0128ea2d99d80b98813",
+  "synth/synth_v0/soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699",
+  "synth/synth_v0/supervised_attention.py": "66de2625d2a03597c9d115eb549df88ca48fab11f1991077a30aa9eabeed7029",
+  "synth/synth_v0/supervised_gru.py": "effff2221bb5f7ae9f7efdcd39e3707c52426d255116e3763bd88d71669e4213",
+  "synth/synth_v0/supervised_mlp.py": "85e3e7c9ced15e6acf989cf2b4e33bce830ef5fbc3fa3c10047882339112840c",
+  "synth/synth_v0/synthetic.py": "a01b51e119bb038b5346ef4f45be3596070886325ef9dfc30b21711381fd07d9",
+  "synth/synth_v0/training.py": "ecd31db6f2755786968d4617c716f05b57ef439831379d9bf9e695395669dd4e",
+  "synth/synth_v1/__init__.py": "64be3290530a8f6b5158fcb10d47a6d7e80d0646aef8b72b4b048c3fef2187c3",
+  "synth/synth_v1/stage1_artifacts.py": "f176573c019be5395b25bd89d05cf459e480df9fc84382f3e36dffa01d12ea9a",
+  "synth/synth_v1/stage1_metrics.py": "16506edc320c39df64c9457d66aebd492613bbb34dd7763032e4d44304c5bea0",
+  "synth/synth_v1/stage1_probe.py": "496daacc8e52795fe4a7208ada89cdec10d67e1c42aaeba012aaf498a8cb6605",
+  "synth/synth_v1/stage2/__init__.py": "4176b0750fa27e94e2e2e9d938654eb18ac94e670098ccbd8b951804381bc755",
+  "synth/synth_v1/stage2/artifacts.py": "ee740ca727b8985068182017b121a1ca160c2dbd4b81e388ceae956d5da88f1f",
+  "synth/synth_v1/stage2/config.py": "f274a2f5141b4051b60c02ff23665223d12125baf5d48dc43217b9f0453857ed",
+  "synth/synth_v1/stage2/data.py": "84d7ecb3b0fe3f2def29f43283b6f282cffb136974d51187ed53dfb16e189774",
+  "synth/synth_v1/stage2/evaluation.py": "5914a87529aadcda25e5fec231dca48770a36dbc69b490426d776fa2b28d0c3e",
+  "synth/synth_v1/stage2/losses.py": "4e9788c588da6f75fb6b4319e115490cf1b65d4fcd53c0e0ce08e4725aa48895",
+  "synth/synth_v1/stage2/models.py": "1d7a80cf255e1e4c926018f89179c6fb17870c6238e1038c33a196422ebf2b7b",
+  "synth/synth_v1/stage2/probes.py": "f713e4e743b7f7edd95a747cb4e7e0da19b94819527ef82da806bb54e2689415",
+  "synth/synth_v1/stage2/run.py": "14006ad3497127e45e69d31b8c597d11f38a0cf82a51d60c97e4872182de3cfb",
+  "synth/synth_v1/stage2/training.py": "cc091d71ad2601a4d22484b9bae52271224a1b042920bdce0b5320b4bab54070",
+  "synth/synth_v1/stage2/verification.py": "e2e408e94d2f55b824760a283ad7f93ec4a3234abd860d3fc64a9235dc8c194e",
+  "synth/synth_v1/stage3_covariance/__init__.py": "03f050087c0e1dca816fa5fd91aa649a1e5f0e75890660acebbd19845dbf9417",
+  "synth/synth_v1/stage3_covariance/artifacts.py": "7a3a265733d4952612caf537e5f139a6a60f12e060571b14308ecbf710d91e4d",
+  "synth/synth_v1/stage3_covariance/config.py": "bc4f599a9e6544f48e5417e68d78198b5bfb811fdec5e7f468719af92824199c",
+  "synth/synth_v1/stage3_covariance/diagnostics.py": "2144e242bf3f309d89478eeb69b3ac3997eaf98e49f1c30fcff11aa93f82dda3",
+  "synth/synth_v1/stage3_covariance/evaluation.py": "a7d7f9bdd273188732eb4ac94788699a47b9a035279a0d445b29870abefc7236",
+  "synth/synth_v1/stage3_covariance/losses.py": "1e52848c0f08b1e71c9571f23280734585ef5640efec5bd7ec6ca4c0816d3617",
+  "synth/synth_v1/stage3_covariance/replay.py": "127e041eee469e4e45c5fcaf4067c83138815514c10fac6d6b3f885215a8e72c",
+  "synth/synth_v1/stage3_covariance/run.py": "a07f7c81764c4172786a819306426aaeaaa02a31ad88de79bbf53df0eb320ceb",
+  "synth/synth_v1/stage3_covariance/training.py": "e50a8742f5398115987a2caa7163e84556f1f5ad7661569499dfa692fca77637",
+  "synth/synth_v1/stage3_covariance/verification.py": "88ce6b44d09287494217fe285baa25718d8df8aa47993d82ce3c91dd408cf0c3",
+  "synth/configs/v1/stage1_probe_audit.json": "1e8cde4ff68d68e2a58fff38842c6b122efc103d40c6e8fdf5fcafa0d3af3636",
+  "synth/configs/v1/stage2_16d_reference.json": "76db936d3b9209a4a3371e928b93db7bb0ceb46053d16e528750f469e6efc37d",
+  "synth/configs/v1/stage2_64d_core.json": "9b50fb9447ccac9b95e0ace04d3ac60bea1a196b24cfc1792b28bdfbe594c6bf",
+  "synth/configs/v1/stage2_inputs.json": "eb0af9848b43e49cc4019d9e741641cee27bd2e4187f9cff29778d7c95713f4f",
+  "synth/configs/v1/stage2_matrix.json": "6d20e9e310612ef3abb080862b683d282e5d8664af4d1a7e6b52ce9e379f96b5",
+  "analysis/pipeline_h7/athlete_days.csv": "9ea3cd718daa100589228e7b8276cd92f42c66fd3d648383df5df9dbfc61b6f2",
+  "analysis/pipeline_h7/verification.json": "26b3430590ef16e680722b955f5ae05a5235e2c42043aabdebb5da56fa52c9d0",
+  "analysis/pipeline_h7/pipeline_contract.json": "08bfad15a2e8b05d00c14d9042b77f02c223c15672e73f4c9f956345b3e16e5e",
+  "analysis/baselines_h7/validation_tensors.npz": "6e85039768f6d3f55a6684f4228ad6080f0a7c5d0a281c53d784b70e5e12d275",
+  "analysis/jepa_attention_h7/validation_window_manifest.csv": "81f1b4e6f641acbad771e1bbdac290afd2c2ac488f629fb557eb83a5ef8ee79e"
+ },
+ "artifacts_unchanged": true,
+ "manifest_pinned_artifacts_verified": 45,
+ "guard_denied_opens": 0,
+ "confirmation_gate": null,
+ "predictions_sha256": "4893b761bb0f709d5e34f8a761bf260990a5047a45ff8c0acafc8009352a7304"
+}

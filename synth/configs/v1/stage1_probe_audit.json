@@ -1,0 +1,427 @@
+{
+  "protocol_version": "stage1-frozen-v0-probe-audit-1",
+  "scope": "Development-only; Ridge remains the reference; stop before Stage 2.",
+  "input_root": "F:\\synth\\analysis\\jepa_attention_h7",
+  "baseline_root": "F:\\synth\\analysis\\baselines_h7",
+  "output_root": "F:\\synth\\analysis\\v1\\stage1_probe_audit",
+  "variables": [
+    "readiness",
+    "fatigue",
+    "sleep_duration",
+    "sleep_quality",
+    "stress",
+    "soreness",
+    "mood"
+  ],
+  "mlp": {
+    "input_dim": 16,
+    "hidden_dim": 32,
+    "output_dim": 7,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 15,
+    "gradient_clip": 1
+  },
+  "probe_seed": 0,
+  "sensitivity_seeds": [
+    1,
+    2
+  ],
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 1729
+  },
+  "promotion": {
+    "relative_improvement": 0.01,
+    "max_variable_deterioration": 0.05,
+    "require_all_encoder_seeds_improve": true,
+    "require_paired_delta_ci_below_zero": true
+  },
+  "sensitivity": {
+    "trigger": "probe-seed-0 variant mean relative improvement >= 0.01",
+    "robustness_description": "Favorable mean at each of the three fixed probe seeds AND pooled paired athlete delta CI wholly below zero; conditional development evidence, not generalization or scientific success."
+  },
+  "identity": {
+    "source_hashes": {
+      "F:\\synth\\synth\\run_jepa_attention.py": "a752aec977df3c29a7709f8e7078ed653319736335890c78b84067111158b700",
+      "F:\\synth\\synth\\run_supervised_attention.py": "00a6f1079d256870dc8e58e613678011232648f141a39f2475a70909c9fd9e94",
+      "F:\\synth\\synth\\run_supervised_mlp.py": "06786f5b140878980a0066d74475707a796c86cdd5d8d491c0bc7e5de2327805",
+      "F:\\synth\\synth\\tests\\test_jepa_attention.py": "1ac98e873278200374abe2c88b7976f80b23d7f4beca89342e11eb1c41e1999b",
+      "F:\\synth\\synth\\tools\\verify_jepa_artifacts.py": "deff7ccfebde1047ae600e567b259c22f514f183a72f6c16e589d8cf8e9ccea0",
+      "F:\\synth\\synth\\synth_v0\\jepa_attention.py": "224afd27e842b46adf22ab2dedfa397d60c36800eb9cae97e9a8aa60b7788b0f",
+      "F:\\synth\\synth\\synth_v0\\jepa_probes.py": "048e34705aa282b30d0e7fa771e88901bf046fe0eed0563c46a3718fd620c4d2",
+      "F:\\synth\\synth\\synth_v0\\jepa_training.py": "89d22da1c5a2aaaf5058c475ebff4e6c6d2152c56b7934f03a0a3a30c17cbada",
+      "F:\\synth\\synth\\synth_v0\\supervised_attention.py": "66de2625d2a03597c9d115eb549df88ca48fab11f1991077a30aa9eabeed7029",
+      "F:\\synth\\synth\\synth_v0\\supervised_gru.py": "effff2221bb5f7ae9f7efdcd39e3707c52426d255116e3763bd88d71669e4213",
+      "F:\\synth\\synth\\synth_v0\\supervised_mlp.py": "85e3e7c9ced15e6acf989cf2b4e33bce830ef5fbc3fa3c10047882339112840c",
+      "F:\\synth\\synth\\synth_v0\\mlp_data.py": "de14756ffb81dd584ef4a2629f6bb5a1bec5cadc9cda49354bfa164f5cac4525",
+      "F:\\synth\\synth\\synth_v0\\calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+      "F:\\synth\\synth\\synth_v0\\calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+      "F:\\synth\\synth\\synth_v0\\calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+      "F:\\synth\\synth\\synth_v0\\calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+      "F:\\synth\\synth\\synth_v0\\soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699"
+    },
+    "common_hashes": {
+      "F:\\synth\\analysis\\jepa_attention_h7\\protocol.json": "266fd951ab4c60154d3f9d474d07648588727cd210d9cd8dc828c3ff15f01684",
+      "F:\\synth\\analysis\\jepa_attention_h7\\training_config.json": "ddbaface46bddbe189c0e5ff4e4dac16719bbf8438e9c4dfbcb6fe440252bd95",
+      "F:\\synth\\analysis\\jepa_attention_h7\\checkpoint_manifest.json": "e50d8d21306adb3a118a1c69522cdc5e21e2d47f5d9f183ad7036352c31c11d5",
+      "F:\\synth\\analysis\\jepa_attention_h7\\verification.json": "396d70ea2fb2627e369e732576b126257de5a96dfd4f296229cde2602ea95206",
+      "F:\\synth\\analysis\\jepa_attention_h7\\artifact_validation.json": "f7cfa1248e1020e0a08b90e5b6864e1493a46cadd013f12095614b07ee197d1a",
+      "F:\\synth\\analysis\\jepa_attention_h7\\normalization.json": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+      "F:\\synth\\analysis\\jepa_attention_h7\\train_window_manifest.csv": "63ec0c39eaad1c448224a67bbf426e1f507425479aa8d8f078f1ef9a7535ea75",
+      "F:\\synth\\analysis\\jepa_attention_h7\\validation_window_manifest.csv": "81f1b4e6f641acbad771e1bbdac290afd2c2ac488f629fb557eb83a5ef8ee79e",
+      "F:\\synth\\analysis\\jepa_attention_h7\\seed_scores.csv": "c4e169d503e7005104820d144c3969fe4232bd721cad61b0c813eb4993792208",
+      "F:\\synth\\analysis\\baselines_h7\\train_tensors.npz": "f7b2fd6c3678ecc5f857404ca1225dd99e025951817bc31c934b961b3979ac99",
+      "F:\\synth\\analysis\\baselines_h7\\validation_tensors.npz": "6e85039768f6d3f55a6684f4228ad6080f0a7c5d0a281c53d784b70e5e12d275"
+    },
+    "splits": {
+      "train": {
+        "rows": 11775,
+        "athletes": 45,
+        "dates": [
+          "2020-01-16",
+          "2021-06-30"
+        ],
+        "split_labels": [
+          "train"
+        ],
+        "ordered_window_id_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7"
+      },
+      "validation": {
+        "rows": 2607,
+        "athletes": 47,
+        "dates": [
+          "2021-07-08",
+          "2021-09-30"
+        ],
+        "split_labels": [
+          "val"
+        ],
+        "ordered_window_id_sha256": "230cc28327d6d326b6942ddb68de3b60c8f443dc5cdaebae3271bc9017d28b1e"
+      }
+    },
+    "records": [
+      {
+        "variant": "both",
+        "seed": 0,
+        "epoch": 65,
+        "checkpoint_path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_0\\best_checkpoint.pt",
+        "checkpoint_sha256": "1e6f4486255491f39f34de5083f4690fc97d5c8eb4c13656d18a1d2894c61f16",
+        "selected_score": 0.5897134400157016,
+        "representations": [
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_0\\representations_train.npz",
+            "sha256": "11493e3a352f9dd1fda85b18be6b1d3ca76523ec862dda76b45b30487e1333b5",
+            "member": "prediction",
+            "shape": [
+              11775,
+              16
+            ],
+            "dtype": "float32",
+            "split": "train",
+            "row_key_label_checks": "exact"
+          },
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_0\\representations_validation.npz",
+            "sha256": "9855253e809042ce57026e898ef7f916e3169a382e8a008438232a01e58f84f8",
+            "member": "prediction",
+            "shape": [
+              2607,
+              16
+            ],
+            "dtype": "float32",
+            "split": "validation",
+            "row_key_label_checks": "exact"
+          }
+        ],
+        "ridge": {
+          "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_0\\selected_prediction_probe.npz",
+          "sha256": "664f5aa75cf46292fdd58a5cc2d6e9135ab23d4fbc7ad71b2a822f3dba0c5392",
+          "equivalent_probe_path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_0\\probe_prediction.npz",
+          "equivalent_probe_sha256": "4afe36a58f26b85aed62aa6a50ed5cdcac66c78371ad62edc4024ee71317a774",
+          "fit_keys_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7",
+          "alphas": [
+            0.01,
+            0.01,
+            1,
+            100,
+            0.01,
+            100,
+            0.01
+          ],
+          "scaler_recomputed_exact": true
+        },
+        "reference_predictions": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_0\\predictions_validation.csv",
+        "reference_predictions_sha256": "3ecd6e9bbe05162e95a87424381fb69b9ff3ec15993ab8405c7147f0d0a6b4b2"
+      },
+      {
+        "variant": "both",
+        "seed": 1,
+        "epoch": 95,
+        "checkpoint_path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_1\\best_checkpoint.pt",
+        "checkpoint_sha256": "3be9d6a7880f89aa8a02fc9d618741f991c5c3970f327944ec973c6e465612d9",
+        "selected_score": 0.5948560893422794,
+        "representations": [
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_1\\representations_train.npz",
+            "sha256": "c2c5ffbf8927540e22337ce3ab03606960e82cc6f9567c08ba6ce18af538d963",
+            "member": "prediction",
+            "shape": [
+              11775,
+              16
+            ],
+            "dtype": "float32",
+            "split": "train",
+            "row_key_label_checks": "exact"
+          },
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_1\\representations_validation.npz",
+            "sha256": "ea431332eac9d4940adb4ecba50db3d611691b631e6f34b2374ce911a37c3d8b",
+            "member": "prediction",
+            "shape": [
+              2607,
+              16
+            ],
+            "dtype": "float32",
+            "split": "validation",
+            "row_key_label_checks": "exact"
+          }
+        ],
+        "ridge": {
+          "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_1\\selected_prediction_probe.npz",
+          "sha256": "a4ba838bf22e36d2acca271a404f45cbf063e8ccc2b13e31ab89eb402553304c",
+          "equivalent_probe_path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_1\\probe_prediction.npz",
+          "equivalent_probe_sha256": "a1e8b020c75c4c44ea0b918bfe95f02274b2ff577a4bcb52d2d9c4e2dcd4dde9",
+          "fit_keys_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7",
+          "alphas": [
+            0.01,
+            0.01,
+            1000,
+            0.1,
+            0.1,
+            0.01,
+            1
+          ],
+          "scaler_recomputed_exact": true
+        },
+        "reference_predictions": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_1\\predictions_validation.csv",
+        "reference_predictions_sha256": "fae783b2703efd58d70dda5b40ef96d2e047eb56deec64481d0c04187dd3d3a5"
+      },
+      {
+        "variant": "both",
+        "seed": 2,
+        "epoch": 80,
+        "checkpoint_path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_2\\best_checkpoint.pt",
+        "checkpoint_sha256": "db7638a583c16fa9d8ed3b67a88d51a48ed5d0a605bfd762af0daddc68b2a130",
+        "selected_score": 0.5853048715029122,
+        "representations": [
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_2\\representations_train.npz",
+            "sha256": "cd22fa7b664c2f92c8f9e30b2097551c04c3ae50c952bec83e3820986a8af7f0",
+            "member": "prediction",
+            "shape": [
+              11775,
+              16
+            ],
+            "dtype": "float32",
+            "split": "train",
+            "row_key_label_checks": "exact"
+          },
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_2\\representations_validation.npz",
+            "sha256": "435950cbd87d6cc8e1418ad5d111237bb22ec74e505117c5cde66953d19a102d",
+            "member": "prediction",
+            "shape": [
+              2607,
+              16
+            ],
+            "dtype": "float32",
+            "split": "validation",
+            "row_key_label_checks": "exact"
+          }
+        ],
+        "ridge": {
+          "path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_2\\selected_prediction_probe.npz",
+          "sha256": "666848aacaf0126316f3c42d640f0233526b48841d3a201b04f1d4022a340a54",
+          "equivalent_probe_path": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_2\\probe_prediction.npz",
+          "equivalent_probe_sha256": "8fdbbbe21c4748f3a14d4066e1522d60508fc7a64b7fb8b5adaa00018d66e020",
+          "fit_keys_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7",
+          "alphas": [
+            0.01,
+            0.01,
+            0.1,
+            1,
+            0.01,
+            10,
+            1000
+          ],
+          "scaler_recomputed_exact": true
+        },
+        "reference_predictions": "F:\\synth\\analysis\\jepa_attention_h7\\both\\seed_2\\predictions_validation.csv",
+        "reference_predictions_sha256": "11dbdb54740b73cd56cc42f715ce384d6bcd693832a64035f1cd28148e0e0521"
+      },
+      {
+        "variant": "wellness_only",
+        "seed": 0,
+        "epoch": 65,
+        "checkpoint_path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_0\\best_checkpoint.pt",
+        "checkpoint_sha256": "6e92b9973ca64071c07ebd11628f84c82c30274fa1ce5207df99a5dae215f877",
+        "selected_score": 0.6017012366510229,
+        "representations": [
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_0\\representations_train.npz",
+            "sha256": "293e07fa7664a7b4563cecb7d0a181c799a963da554f4b9617e5c54473406913",
+            "member": "prediction",
+            "shape": [
+              11775,
+              16
+            ],
+            "dtype": "float32",
+            "split": "train",
+            "row_key_label_checks": "exact"
+          },
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_0\\representations_validation.npz",
+            "sha256": "09770d92d205a2f20b967279d7eedb30144df6c916858678d24f6579c8263b37",
+            "member": "prediction",
+            "shape": [
+              2607,
+              16
+            ],
+            "dtype": "float32",
+            "split": "validation",
+            "row_key_label_checks": "exact"
+          }
+        ],
+        "ridge": {
+          "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_0\\selected_prediction_probe.npz",
+          "sha256": "3d9227d5384d43d9d4a87852bea1c39452805290a505deddb16ed0074a4829de",
+          "equivalent_probe_path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_0\\probe_prediction.npz",
+          "equivalent_probe_sha256": "ff6f01c50a906b55cfdb24902d63261b63ab94e7aaa994f767c7aaf78846b045",
+          "fit_keys_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7",
+          "alphas": [
+            10,
+            0.01,
+            0.01,
+            100,
+            1,
+            0.1,
+            1000
+          ],
+          "scaler_recomputed_exact": true
+        },
+        "reference_predictions": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_0\\predictions_validation.csv",
+        "reference_predictions_sha256": "d4e439d790b77546598fb9e8b0ee9befe84775a128a7cb10530efce90b071d3c"
+      },
+      {
+        "variant": "wellness_only",
+        "seed": 1,
+        "epoch": 90,
+        "checkpoint_path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_1\\best_checkpoint.pt",
+        "checkpoint_sha256": "18199a89944ca396f50091972d6a731749f346939504225179beed2263c7b571",
+        "selected_score": 0.6026027988257486,
+        "representations": [
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_1\\representations_train.npz",
+            "sha256": "ce9a0015eafa2f3a39f861ef346b79f22f6d7174bb628240fae027f6e3712697",
+            "member": "prediction",
+            "shape": [
+              11775,
+              16
+            ],
+            "dtype": "float32",
+            "split": "train",
+            "row_key_label_checks": "exact"
+          },
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_1\\representations_validation.npz",
+            "sha256": "6deaf9786f105fc9907f745ccad3a3f568243f3a57c3127263517fa5d1a1f41b",
+            "member": "prediction",
+            "shape": [
+              2607,
+              16
+            ],
+            "dtype": "float32",
+            "split": "validation",
+            "row_key_label_checks": "exact"
+          }
+        ],
+        "ridge": {
+          "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_1\\selected_prediction_probe.npz",
+          "sha256": "3504685a071cc93602cbf1d8fa39e09d3d5b407444b875b0dd21f41313170df2",
+          "equivalent_probe_path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_1\\probe_prediction.npz",
+          "equivalent_probe_sha256": "2cd5661d0a9b89fdd015b52e4d817141d329f754a0a4a6c630f84980c4d9900e",
+          "fit_keys_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7",
+          "alphas": [
+            0.01,
+            1,
+            0.1,
+            0.1,
+            0.01,
+            0.1,
+            0.1
+          ],
+          "scaler_recomputed_exact": true
+        },
+        "reference_predictions": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_1\\predictions_validation.csv",
+        "reference_predictions_sha256": "2c8434428b9b62e76699b32d2270126e25b4a59d3260227c0e67b9700e99f2ef"
+      },
+      {
+        "variant": "wellness_only",
+        "seed": 2,
+        "epoch": 50,
+        "checkpoint_path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_2\\best_checkpoint.pt",
+        "checkpoint_sha256": "689812adad5b07fa5702bd072bf2dd4386509a717cd714712719cfa36ab7201d",
+        "selected_score": 0.5920832209252412,
+        "representations": [
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_2\\representations_train.npz",
+            "sha256": "03cf7ec9bb0e9c14384da4fb42f2cea9bafe5c35e6624138490a734b9bfc2b30",
+            "member": "prediction",
+            "shape": [
+              11775,
+              16
+            ],
+            "dtype": "float32",
+            "split": "train",
+            "row_key_label_checks": "exact"
+          },
+          {
+            "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_2\\representations_validation.npz",
+            "sha256": "46d0bc03afe83a81c4e03c8a578cf18b81965e040d29bf77a732af391921b94b",
+            "member": "prediction",
+            "shape": [
+              2607,
+              16
+            ],
+            "dtype": "float32",
+            "split": "validation",
+            "row_key_label_checks": "exact"
+          }
+        ],
+        "ridge": {
+          "path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_2\\selected_prediction_probe.npz",
+          "sha256": "08ecc1da4235e3a2f9bd212fb9850bf80825abcf7c95f7fb5ce1207d4de2f307",
+          "equivalent_probe_path": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_2\\probe_prediction.npz",
+          "equivalent_probe_sha256": "9e61dfb539cf6e0d036c51d0722d34980a1e6e78d0a2ddd789bfbc9ca16543c5",
+          "fit_keys_sha256": "47e4f705e35082a522e83955e5719f17e1d3d1d6b040494c77a8303b6ab2aed7",
+          "alphas": [
+            0.01,
+            0.01,
+            0.1,
+            100,
+            1,
+            0.01,
+            1
+          ],
+          "scaler_recomputed_exact": true
+        },
+        "reference_predictions": "F:\\synth\\analysis\\jepa_attention_h7\\wellness_only\\seed_2\\predictions_validation.csv",
+        "reference_predictions_sha256": "a640d4504876f68620db6bc1af4ae7c90474d964a8fe80a1890c36be614f095c"
+      }
+    ],
+    "status": "all checks passed; no neural inference or probe scoring/training; no test files opened"
+  }
+}

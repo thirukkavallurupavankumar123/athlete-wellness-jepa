@@ -1,0 +1,235 @@
+{
+ "gate": {
+  "protocol_commit": "a7b24eed326ed5a3219d869b395ff1d21ebdc2fd",
+  "protocol_sha256": "71b81fd7b96534aeddc81b57bf5ce56d47b0bce40c3aca39c8affb7b5849ca86",
+  "code_sha256": {
+   "paper/pmdata/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/pmdata/calendar.py": "7fad52719749d13a77592cc54602c08442ca50c5b792a525dd30db65af575490",
+   "paper/pmdata/folds.py": "f9f3ee2c6c1a1fe304d12063c251eda1c754a88e69c09b71ba9bb68e909597aa",
+   "paper/pmdata/model_m1.py": "7f9b0e3b1b5eac78395aafdec6ae350d40f78918a250607df8c0edee7c729389",
+   "paper/pmdata/score.py": "38fd2d2b012517f517cce13e7bd9a7bacbd6dde5a27c17531e01fca5d239d84f",
+   "paper/pmdata/run_pmdata.py": "39d0d36920efe6a4b118c7731f3174c1637eaecb068116fc170525624ac3dc9e",
+   "paper/pmdata/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/pmdata/tests/conftest.py": "fffb19acf24e3a5dc92c3314056c7220461ad38d8aa7b1bf0775078a6c39a50d",
+   "paper/pmdata/tests/test_pmdata_checks.py": "24b590ddbee84ea9f8f9f70073be585ab62027f4307fb431dd814f9f9fd63742"
+  }
+ },
+ "prefit": {
+  "returncode": 0,
+  "summary": "21 passed in 5.39s"
+ },
+ "counts": {
+  "passed": true,
+  "detail": {
+   "A-R1-A-Jan": {
+    "got": [
+     472,
+     135,
+     245,
+     369,
+     16,
+     16
+    ],
+    "expected": [
+     472,
+     135,
+     245,
+     369,
+     16,
+     16
+    ],
+    "match": true
+   },
+   "A-R1-A-Feb": {
+    "got": [
+     839,
+     505,
+     261,
+     359,
+     16,
+     16
+    ],
+    "expected": [
+     839,
+     505,
+     261,
+     359,
+     16,
+     16
+    ],
+    "match": true
+   },
+   "A-R1-A-Mar": {
+    "got": [
+     1189,
+     850,
+     255,
+     267,
+     15,
+     11
+    ],
+    "expected": [
+     1189,
+     850,
+     255,
+     267,
+     15,
+     11
+    ],
+    "match": true
+   },
+   "B-R1-B1": {
+    "got": [
+     1161,
+     985,
+     121,
+     385,
+     4,
+     4
+    ],
+    "expected": [
+     1161,
+     985,
+     121,
+     385,
+     4,
+     4
+    ],
+    "match": true
+   },
+   "B-R1-B2": {
+    "got": [
+     1163,
+     976,
+     131,
+     383,
+     4,
+     4
+    ],
+    "expected": [
+     1163,
+     976,
+     131,
+     383,
+     4,
+     4
+    ],
+    "match": true
+   },
+   "B-R1-B3": {
+    "got": [
+     1160,
+     972,
+     132,
+     386,
+     4,
+     4
+    ],
+    "expected": [
+     1160,
+     972,
+     132,
+     386,
+     4,
+     4
+    ],
+    "match": true
+   },
+   "B-R1-B4": {
+    "got": [
+     1154,
+     997,
+     108,
+     392,
+     4,
+     4
+    ],
+    "expected": [
+     1154,
+     997,
+     108,
+     392,
+     4,
+     4
+    ],
+    "match": true
+   },
+   "A-R0-A-Jan": {
+    "got": [
+     516,
+     152,
+     266,
+     376,
+     16,
+     16
+    ],
+    "expected": [
+     516,
+     152,
+     266,
+     376,
+     16,
+     16
+    ],
+    "match": true
+   },
+   "A-R0-A-Feb": {
+    "got": [
+     897,
+     552,
+     267,
+     360,
+     16,
+     16
+    ],
+    "expected": [
+     897,
+     552,
+     267,
+     360,
+     16,
+     16
+    ],
+    "match": true
+   },
+   "A-R0-A-Mar": {
+    "got": [
+     1248,
+     908,
+     256,
+     271,
+     15,
+     11
+    ],
+    "expected": [
+     1248,
+     908,
+     256,
+     271,
+     15,
+     11
+    ],
+    "match": true
+   },
+   "total-R1": {
+    "got": 1546,
+    "expected": 1546,
+    "match": true
+   },
+   "total-R0": {
+    "got": 1609,
+    "expected": 1609,
+    "match": true
+   }
+  }
+ },
+ "integrity": {
+  "max_calendar_date": "2020-03-31",
+  "cutoff": "2021-10-01",
+  "history_before_target": true,
+  "fitbit_scaler_rows_training_only": true,
+  "eval_disjoint_from_train": true,
+  "passed": true
+ },
+ "privacy": "clean"
+}

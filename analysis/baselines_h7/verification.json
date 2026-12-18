@@ -1,0 +1,52 @@
+{
+  "raw_input_hashes_checked": true,
+  "test_evaluation_performed": false,
+  "serialized_tensors_and_models": "passed",
+  "normalizer_roundtrip": "passed",
+  "raw_artifact_sha256": {
+    "athletes.csv": "0625b94a95c0cca48d942b9c5b5d4d11e21b14904aea756bce949d53db100f0e",
+    "sessions.csv": "995b02e633a7ba1964f3abb18b07d7d89d6315030725551508553c0f5cbba7b5",
+    "wellness.csv": "62b063bed9c2772e40785f2da41c44baf800797ef503fd27ef2f2f42a95d2fa0",
+    "athlete_days.csv": "9ea3cd718daa100589228e7b8276cd92f42c66fd3d648383df5df9dbfc61b6f2",
+    "window_manifest.csv": "d2ce12c3cfa9369f789762644c61a3ae024264386e27ffa177eab1025b4cc2a3",
+    "cohort_counts.csv": "8c9f013a64788676ca77721bfa3985a2ee27fe592609e7493b2e87f3b710c72a",
+    "athlete_fold_counts.csv": "270e989fc1920a5448417aee4866bd70eb2248136ba227f0d5169f623fd71534",
+    "quarantined_values.csv": "7ff1fd20069d51807da89b2bce5e2c1b521710623d326d190a64f42a397d7c11",
+    "supplied_load_discrepancies.csv": "1ba8be3fb83384a6a05c280c2206afc22e9c5582b66240f3b9dd66e31ea49a66",
+    "source_manifest.json": "59c973b792efc231ebbc88b538775e1385c7525709aa7125caccfcbb8bb48d03",
+    "data_quality.json": "8bdcc02fc06e56036f0eda4bf4843e876ccd4df6b619ca8caae5f5977fd02502",
+    "athlete_folds.json": "a0cafcf8c20d5a5196acc120f0e69d5c536b6f712fbacd2634ec066f69b4fe74",
+    "pipeline_contract.json": "08bfad15a2e8b05d00c14d9042b77f02c223c15672e73f4c9f956345b3e16e5e"
+  },
+  "code_sha256": {
+    "run_calendar_baselines.py": "d54c741a7ba785b57f4ebf372fd3b8cfe75fe728b99f6a0fb2e703c0bd430284",
+    "synth_v0\\calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+    "synth_v0\\soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699",
+    "synth_v0\\calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+    "synth_v0\\calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+    "synth_v0\\calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+    "tests\\test_calendar_baselines.py": "4a8df3809cd56384f358c20b69f436202f31d96d74dc1a218b39b94d73d143f3"
+  },
+  "artifact_sha256": {
+    "athlete_training_means.csv": "b4a54ae1c63ce1c463c5babadeb6aa51e938fa3748de66416195642cf38d73d5",
+    "baseline_protocol.json": "152ed4813ed95621f6904cf968717d61ef3abf33570da95bb1405d01d6c07926",
+    "coverage.csv": "af07fa261cd2cd5bfb08d9a17dc8818bf02e57d0edb73c50338c3e8d3d402c2f",
+    "gap_validation_metrics.csv": "f3b433e8186499814f46b8350dda2887b266fd5bab07af792b2d9443bea3e051",
+    "normalization.json": "1ed17900a4f31642b833429e1d6c10bcdbe2ca1e24af18d1fe0996b2c967ec33",
+    "paired_athlete_intervals.csv": "1069ae301173803373c2d0513579a3aad8bcdbcda4ef8343affdf7d44c1495fd",
+    "paired_calendar_block_intervals.csv": "070dfdceca9d36271de8c81f4b3ff0ddd69a17d0c2f3b78b899206fbbc0c66f8",
+    "paired_change_correlation_intervals.csv": "bef763d9981bbc9832fb308c8da5852d01c2e7d5b3c20fad43ccf7b9b96f617a",
+    "ridge_both.npz": "05ff666de819b19e7d6e5475ac7862d480f252139e5e184ce0a7fc6fd6bea850",
+    "ridge_metadata_only.npz": "6ddea03eac4952bbd91ec3feda8c98813faba278ba760a1b97da1fb11bf35282",
+    "ridge_validation_selection.csv": "08345198c4e8db87eb0448b639b93c52a75ac35165022d3bf4da9aca79569dfd",
+    "ridge_wellness_only.npz": "3e668c4c0c1f52cccf448b42d7b69086ef1126a57f15ba4ac087572af4704310",
+    "stratified_validation_metrics.csv": "808bcbe573b2cc2977cc7ad40ea2f2a043b032f2e8abf7ec76a4f0cbbf59ee57",
+    "train_tensors.npz": "f7b2fd6c3678ecc5f857404ca1225dd99e025951817bc31c934b961b3979ac99",
+    "train_window_manifest.csv": "63ec0c39eaad1c448224a67bbf426e1f507425479aa8d8f078f1ef9a7535ea75",
+    "validation_change_metrics.csv": "19a1686b6eb92a8ad850ca0cc1dcb0b016842ee3150ecacdaf081430f9250f0b",
+    "validation_metrics.csv": "ce9060fa1f0bd16759a22569aa5f7b98597c532cd4da5de1c0dfe4e466b6570e",
+    "validation_predictions.csv": "9d9d9f37d32766fce5b06af70bb49084e2836d69a7f64ebeea3a730330165a12",
+    "validation_tensors.npz": "6e85039768f6d3f55a6684f4228ad6080f0a7c5d0a281c53d784b70e5e12d275",
+    "validation_window_manifest.csv": "81f1b4e6f641acbad771e1bbdac290afd2c2ac488f629fb557eb83a5ef8ee79e"
+  }
+}

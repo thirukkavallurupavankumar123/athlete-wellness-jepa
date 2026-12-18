@@ -1,0 +1,49 @@
+{
+  "version": "calendar-h7-baselines-v1",
+  "fold": null,
+  "primary_endpoint": "mean over seven variables of equal-athlete MAE divided by unique-day training SD",
+  "rmse_convention": "average per-athlete RMSE; aggregate is mean of per-variable train-SD-standardized values",
+  "ridge_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "ridge_selection": "per-variable validation equal-athlete MAE",
+  "ridge_objective": "weighted SUM squared error + alpha * squared coefficients; intercept unpenalized",
+  "ridge_weights": "N/(number_of_training_athletes * athlete_window_count); sum=N",
+  "ridge_input_variants": {
+    "both": "182 inputs",
+    "wellness_only": "training values/masks and training observed/seen/gap metadata zero",
+    "metadata_only": "six reporting metadata fields; all physiological values and masks zero"
+  },
+  "training_cohort": "inclusive; subgroup reporting reuses these same fitted models",
+  "prediction_clipping": false,
+  "athlete_id_inputs": "only the explicit athlete-mean reference; never ridge features",
+  "history_references": "last observed per variable inside H7, then train athlete mean, then train population mean",
+  "test_evaluation_performed": false,
+  "test_predictions_or_tensors_written": false,
+  "test_targets_used_for_selection": false,
+  "neural_training_performed": false,
+  "change_correlation_caveat": "shared yesterday subtraction can induce correlation; compare both zero-change persistence and fixed train-athlete means",
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 1729,
+    "interval": "paired percentile 95%",
+    "primary_cluster": "whole athlete trajectory",
+    "sensitivity_cluster": "shared calendar week",
+    "interpretation": "exploratory validation uncertainty; not adjusted for model/alpha selection"
+  },
+  "train_windows": 11775,
+  "validation_windows": 2607,
+  "train_athletes": 45,
+  "validation_athletes": 47,
+  "raw_pipeline_sha256": "26b3430590ef16e680722b955f5ae05a5235e2c42043aabdebb5da56fa52c9d0",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  }
+}

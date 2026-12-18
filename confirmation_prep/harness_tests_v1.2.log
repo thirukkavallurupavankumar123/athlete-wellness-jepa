@@ -1,0 +1,10 @@
+....................................REFUSED: confirmation mode requires --annex <approved source-annex file>
+.............................
+----------------------------------------------------------------------
+Ran 65 tests in 3.681s
+
+OK
+
+[coverage] 500 studies, N=25, 150 days, R=2000: 0.936
+
+[sweep] 34848 grid points, each mapped to exactly one label

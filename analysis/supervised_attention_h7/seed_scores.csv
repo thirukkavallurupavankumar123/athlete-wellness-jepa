@@ -1,0 +1,13 @@
+variant,fusion_kind,seed,best_epoch,epochs_run,stop_reason,validation_primary_MAE,checkpoint_reload_exact,parameters,input_variant
+attention_both,attention,0,56,71,validation_patience,0.56671361805019,True,5479,both
+attention_both,attention,1,77,92,validation_patience,0.5608744104554219,True,5479,both
+attention_both,attention,2,36,51,validation_patience,0.5657809683756571,True,5479,both
+attention_wellness_only,attention,0,50,65,validation_patience,0.5768054551963467,True,5479,wellness_only
+attention_wellness_only,attention,1,77,92,validation_patience,0.5719892998400296,True,5479,wellness_only
+attention_wellness_only,attention,2,71,86,validation_patience,0.5737933659524586,True,5479,wellness_only
+concat_both,concat,0,56,71,validation_patience,0.5606824259032928,True,4167,both
+concat_both,concat,1,47,62,validation_patience,0.5641163503655291,True,4167,both
+concat_both,concat,2,37,52,validation_patience,0.5651789129403905,True,4167,both
+concat_wellness_only,concat,0,56,71,validation_patience,0.5720343186536508,True,4167,wellness_only
+concat_wellness_only,concat,1,62,77,validation_patience,0.5747765509116677,True,4167,wellness_only
+concat_wellness_only,concat,2,26,41,validation_patience,0.5749123994957197,True,4167,wellness_only

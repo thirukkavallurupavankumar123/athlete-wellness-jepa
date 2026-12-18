@@ -1,0 +1,145 @@
+{
+ "freeze_version": "retro-v1",
+ "frozen_utc": "2026-10-14T08:25:07.067057+00:00",
+ "status": "RETROSPECTIVE protocol locked; Phase 2 not run. Previously exposed test period; never confirmation.",
+ "sha256": {
+  "retro_prep/RETRO_PROTOCOL_v1.md": "27df761f09d210d52a1fa4d08bfe6dcfdae68c375ba66957b25240a085ff34dc",
+  "retro_prep/RETRO_PROTOCOL_v1_osf.md": "fa00ef51a923eeba5cbe0dc7270264a94e9de2a6583829a346e81f97d9c7fa32",
+  "retro_prep/preflight_manifest.json": "c711d5ac4b2a6b1ed408aa3d132e9170cc2a39beadb8671954a0b10f1573319b",
+  "retro_prep/smoke/dev_validation_001/smoke.json": "76517768fde2970a8d8c26a432c8f12877ee2187ffd5ee4117984efd50c590b2",
+  "retro_prep/retro_tests_v1.log": "5c36b8cd395f555c22d613f4a27708534df39a57737716e9b303ec1bce7bb94e",
+  "retro_prep/pre_snapshot.json": "5b81cafc9579b6364ebd54a1d0b38088e28f339af737f8e4cfe024b63c7ead6e",
+  "retro_prep/pre_env_tree.json": "45d5a237fc41f5034fa31ec451ea7fb29679a5d997b54be087c866b894b2c9a5"
+ },
+ "inclusion_table": {
+  "canonical_json_sha256": "366e715a2075156575595eece7bb162b7cf1b4e7f99bd9e12848e0c415ac965e",
+  "rows": [
+   {
+    "block": "2020-Q3",
+    "eval_targets": "2020-07-01..2020-09-30",
+    "eval_athletes_ge14": 32,
+    "eval_windows_all": 2373,
+    "eval_windows_athletes_ge14": 2351,
+    "training_side_targets": "..2020-06-23",
+    "training_side_first_target": "2020-01-16",
+    "training_side_windows": 2343,
+    "inner_val_targets": "2020-05-13..2020-06-23",
+    "inner_val_windows": 884,
+    "inner_train_windows": 1332,
+    "criterion_athletes_ge14_ge20": true,
+    "criterion_training_windows_ge3000": false,
+    "included": false
+   },
+   {
+    "block": "2020-Q4",
+    "eval_targets": "2020-10-01..2020-12-31",
+    "eval_athletes_ge14": 31,
+    "eval_windows_all": 1950,
+    "eval_windows_athletes_ge14": 1933,
+    "training_side_targets": "..2020-09-23",
+    "training_side_first_target": "2020-01-16",
+    "training_side_windows": 4672,
+    "inner_val_targets": "2020-08-13..2020-09-23",
+    "inner_val_windows": 1114,
+    "inner_train_windows": 3362,
+    "criterion_athletes_ge14_ge20": true,
+    "criterion_training_windows_ge3000": true,
+    "included": true
+   },
+   {
+    "block": "2021-Q1",
+    "eval_targets": "2021-01-01..2021-03-31",
+    "eval_athletes_ge14": 39,
+    "eval_windows_all": 2556,
+    "eval_windows_athletes_ge14": 2545,
+    "training_side_targets": "..2020-12-24",
+    "training_side_first_target": "2020-01-16",
+    "training_side_windows": 6759,
+    "inner_val_targets": "2020-11-13..2020-12-24",
+    "inner_val_windows": 759,
+    "inner_train_windows": 5824,
+    "criterion_athletes_ge14_ge20": true,
+    "criterion_training_windows_ge3000": true,
+    "included": true
+   },
+   {
+    "block": "2021-Q2",
+    "eval_targets": "2021-04-01..2021-06-30",
+    "eval_athletes_ge14": 39,
+    "eval_windows_all": 2397,
+    "eval_windows_athletes_ge14": 2372,
+    "training_side_targets": "..2021-03-24",
+    "training_side_first_target": "2020-01-16",
+    "training_side_windows": 9150,
+    "inner_val_targets": "2021-02-11..2021-03-24",
+    "inner_val_windows": 1278,
+    "inner_train_windows": 7657,
+    "criterion_athletes_ge14_ge20": true,
+    "criterion_training_windows_ge3000": true,
+    "included": true
+   },
+   {
+    "block": "2021-Q3",
+    "eval_targets": "2021-07-01..2021-09-30",
+    "eval_athletes_ge14": 44,
+    "eval_windows_all": 2830,
+    "eval_windows_athletes_ge14": 2802,
+    "training_side_targets": "..2021-06-23",
+    "training_side_first_target": "2020-01-16",
+    "training_side_windows": 11563,
+    "inner_val_targets": "2021-05-13..2021-06-23",
+    "inner_val_windows": 1110,
+    "inner_train_windows": 10261,
+    "criterion_athletes_ge14_ge20": true,
+    "criterion_training_windows_ge3000": true,
+    "included": true
+   },
+   {
+    "block": "2021-Q4",
+    "eval_targets": "2021-10-01..2021-12-31",
+    "eval_athletes_ge14": 37,
+    "eval_windows_all": 1908,
+    "eval_windows_athletes_ge14": 1844,
+    "training_side_targets": "..2021-09-23",
+    "training_side_first_target": "2020-01-16",
+    "training_side_windows": 14356,
+    "inner_val_targets": "2021-08-13..2021-09-23",
+    "inner_val_windows": 1419,
+    "inner_train_windows": 12697,
+    "criterion_athletes_ge14_ge20": true,
+    "criterion_training_windows_ge3000": true,
+    "included": true
+   }
+  ],
+  "included_blocks": [
+   "2020-Q4",
+   "2021-Q1",
+   "2021-Q2",
+   "2021-Q3",
+   "2021-Q4"
+  ],
+  "excluded_blocks": {
+   "2020-Q3": "training-side windows 2343 < 3000"
+  }
+ },
+ "code_sha256": {
+  "retro/__init__.py": "d7febcbf499c52ae9e7b4c0239c12df885a32d9454f715cbfc663e01234ee212",
+  "retro/analysis.py": "75b80379eeef1422350911a11d8a359f3ce7962e9383620bea93ca8605d9455f",
+  "retro/labels.py": "50bff6b096aef93283bea549689b5d935910ba52daf268b8ea51a8710b269181",
+  "retro/preflight.py": "9b9e7dfe62258e1555b62940fdbe62b15cc9549b66810cb40a5d728441ab2e28",
+  "retro/report.py": "9e8c911e68eb357e19b6e18de7c4448ca9cf4d1ae04fe28f8a43964660eb57b3",
+  "retro/run_historical_test.py": "0c1c18e1146583071d2757307c81236a56c8d0d6232e46099c5893515509d9d4",
+  "retro/smoke_dev.py": "0274b8042e9114eab748608d6381062186dffd218f83d57432641a84eca2c976",
+  "retro/snapshot.py": "9b262083ede54c4454e14bb425a3a870dcb4baf822ef23c85799099328383688",
+  "retro/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "retro/tests/test_analysis_report.py": "bcb26c21f43613799873e47bf4302cc9718915fb0dfe13a4329913c816484909",
+  "retro/tests/test_gate.py": "349f7aebe45d5b689de77a4bd72ffdb1b63e51e3c98fa76e246b88321ab5294a",
+  "retro/tests/test_labels.py": "189d9f8eec13eecbcb7868dd6ca5847ddb076f29e3a8571e5eab75b8fbe9aa17"
+ },
+ "builds_on": {
+  "confirmation_prep/FREEZE_v1.2.json": "52e3872067891329e05be584f5ec84e011b55e7c62ca5d56dee5b942c091d088",
+  "confirmation_prep/frozen_manifest.json": "d558a4d25bcd14638e6d4a31b06e7bab91556b45f6f7fbbfe4880162e983cfd2"
+ },
+ "phase2_entry": "retro/run_historical_test.py --run-historical-test --first-target 2021-10-08 --last-target 2021-12-31",
+ "phase2_authorized": false
+}

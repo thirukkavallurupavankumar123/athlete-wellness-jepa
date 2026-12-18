@@ -1,0 +1,44 @@
+{
+ "freeze_version": "v1.1",
+ "frozen_utc": "2026-10-10T09:56:52.550652+00:00",
+ "supersedes": {
+  "FREEZE_v1.json": "8d58534c63302f5eb3b25d5be9f12751eb3b488fa3cf225dde14715273dfcb35",
+  "PREREGISTRATION_v1.md": "1a066eb2fb8aebe5b1f8d89e56b2b0765556fa31cfedf019f9e2c2dc418f514f"
+ },
+ "amendment": "Amendment 1 (D3 exhaustive table; gatekeeping on either Confirmed variant). See PREREGISTRATION_v1.1.md section 18.",
+ "note": "Unchanged frozen files keep their v1 hashes. Any later change requires an Amendments-log entry and a new freeze version.",
+ "sha256": {
+  "confirmation_prep/PREREGISTRATION_v1.1.md": "59b6e8515e37922469a9d1e59cab4f09a173ce2baba391337081f6396a8be17f",
+  "confirmation_prep/frozen_manifest.json": "d558a4d25bcd14638e6d4a31b06e7bab91556b45f6f7fbbfe4880162e983cfd2",
+  "confirmation_prep/env_lock/discrepancies.json": "f10a717ac74b8a06a0c2fc1e78dceb9d2d52cd8b9d9f2287e72f33cad8ac7858",
+  "confirmation_prep/env_lock/discrepancies.md": "6ee32699d8c25e4dc0833df901217432d455412d254f2bca2a0a97814c894d24",
+  "confirmation_prep/env_lock/main_codex_runtime.json": "f5562fe45f4eb03452817816540a85996ede6a3632fba9e185ad70ebe2e376b4",
+  "confirmation_prep/env_lock/main_codex_runtime.txt": "c593ccea4f144f334f2f174b2255faea8af4b129670270ffbb923c84c9250b7d",
+  "confirmation_prep/env_lock/venv_mlp.json": "d6139c55f3cc28162f334e73ca944805d1bff7a203a54eec8e14367078a22f7b",
+  "confirmation_prep/env_lock/venv_mlp.txt": "bac0d106e5bd7db2c29988c1e78383e3eb55ce0f6580bbcd2dc2257e954369db",
+  "confirmation_prep/precision_calibrated.json": "4ddd36fd01d9874d5994192e88f47ab72449bffd7127fc56dc15c9f3feaea2a4"
+ },
+ "harness_sha256": {
+  "confirmation/__init__.py": "dc388ecbff8ed549f5e213ff39f7179f6634bc17c66c1b578e2563fc2aab765f",
+  "confirmation/_frozen.py": "b97c289841c378fcff237ca3d1f7345d410564d7dee43b35d25022b4ba4107b3",
+  "confirmation/analysis.py": "b1aa40d65eb3ea3673fc67d9c245aa8e9fc640a48099bb367d3f4ae4ffb68a28",
+  "confirmation/bootstrap.py": "5ab002faebb36ec3f30799804da21421291da88cc6ede168002e3a1648d33a7f",
+  "confirmation/decide.py": "c8c970fcfdf1da2bd198cbbcbf82827ee913f93bfa1a6bd30a14e79f190aa263",
+  "confirmation/eligibility.py": "3df6657101d75bfb277e6d57a50d939b1a03daa4a6c5ef5d243fdf90835fccc2",
+  "confirmation/io.py": "f9c50e4d513ccedd1b323f160a882427d772fd55b2b70e57a748a1402519c4c9",
+  "confirmation/metric.py": "fff677d80ff46b3375a76fef8f99ea8b3188e5449d8fb29e37afc91611ff8c3d",
+  "confirmation/projection.py": "a812a6db712295ff4d3cb5a8a7de4798fadbb6f73d3ecad158ba67d8aa5ba3df",
+  "confirmation/report.py": "23639508f7823f2ab610e096b961948c266e36abd6c66ccd9a265eaf45d7ed68",
+  "confirmation/seeds.py": "dfbfb2b5b11d2581202561bc810e5dc5d7d13b02c450ded995b4cbf29d30dd74",
+  "confirmation/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "confirmation/tests/_synth.py": "d8b5fbe3abb0ea8210abcdf6b4193aa4677699a0f2cdc4646c059634ae595fe1",
+  "confirmation/tests/test_analysis.py": "16214983cb67d5f011add33781150ae44b7cf7878d7eb85a42fb021e7d0ac9ed",
+  "confirmation/tests/test_bootstrap.py": "5653310d3b0ccd94a91967e00deada0b15a6af8c11e75b74314f177ebc4d89fc",
+  "confirmation/tests/test_decide.py": "8d09f49d3110897fcec2a15f5a5a10027321a77cbee8324a182d5c71dda1e3e5",
+  "confirmation/tests/test_eligibility.py": "5f2dfe0493ce37573a1a236ad40db49b5aa83960b2d6d97ac525bd2fd0b05e36",
+  "confirmation/tests/test_io.py": "035f8e3b9f6c77fe5e3884050adef8b18288c3ab378a89ca6bef493c8d7d8fb3",
+  "confirmation/tests/test_metric.py": "92ac147871fc12fb4e34c68047f83ad56799ef87f8c223cca5abe8198e28994a",
+  "confirmation/tests/test_projection.py": "c2ff150e751a67fd90f666c140f9bb7341bd658888633183687d149589f96291",
+  "confirmation/tests/test_seeds.py": "cfe6f8597e1fb86e0af64840a9608e70d7125f4e36ebf159b8e17e8f63d9d131"
+ }
+}

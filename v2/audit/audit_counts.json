@@ -1,0 +1,236 @@
+{
+ "calendar_rows": 23076,
+ "athletes": 50,
+ "athletes_per_team": {
+  "TeamA": 27,
+  "TeamB": 23
+ },
+ "date_range": [
+  "2020-01-09",
+  "2021-09-30"
+ ],
+ "first_record_dates": {
+  "min": "2020-01-09",
+  "max": "2021-08-30",
+  "n_after_2020_03_31": 20
+ },
+ "splits": {
+  "2020-Q4": {
+   "frozen_builder_H28": "ok",
+   "segments": {
+    "train": {
+     "H7": 4672,
+     "H7_with_<28_preceding_rows": 561,
+     "strict_H28_no_padding": 4127,
+     "extra_if_cohort_used_28d_wellness": 17
+    },
+    "eval": {
+     "H7": 1950,
+     "H7_with_<28_preceding_rows": 4,
+     "strict_H28_no_padding": 1951,
+     "strict_H28_athletes": 34,
+     "H7_athletes": 35,
+     "extra_if_cohort_used_28d_wellness": 5,
+     "H7_lost_if_purge_28": 563
+    },
+    "inner_fit": {
+     "H7": 3362,
+     "H7_with_<28_preceding_rows": 533
+    },
+    "inner_slice": {
+     "H7": 1114,
+     "H7_with_<28_preceding_rows": 15
+    }
+   }
+  },
+  "2021-Q1": {
+   "frozen_builder_H28": "ok",
+   "segments": {
+    "train": {
+     "H7": 6759,
+     "H7_with_<28_preceding_rows": 565,
+     "strict_H28_no_padding": 6216,
+     "extra_if_cohort_used_28d_wellness": 23
+    },
+    "eval": {
+     "H7": 2556,
+     "H7_with_<28_preceding_rows": 54,
+     "strict_H28_no_padding": 2514,
+     "strict_H28_athletes": 41,
+     "H7_athletes": 41,
+     "extra_if_cohort_used_28d_wellness": 14,
+     "H7_lost_if_purge_28": 412
+    },
+    "inner_fit": {
+     "H7": 5824,
+     "H7_with_<28_preceding_rows": 565
+    },
+    "inner_slice": {
+     "H7": 759,
+     "H7_with_<28_preceding_rows": 0
+    }
+   }
+  },
+  "2021-Q2": {
+   "frozen_builder_H28": "ok",
+   "segments": {
+    "train": {
+     "H7": 9150,
+     "H7_with_<28_preceding_rows": 619,
+     "strict_H28_no_padding": 8565,
+     "extra_if_cohort_used_28d_wellness": 37
+    },
+    "eval": {
+     "H7": 2397,
+     "H7_with_<28_preceding_rows": 28,
+     "strict_H28_no_padding": 2393,
+     "strict_H28_athletes": 40,
+     "H7_athletes": 42,
+     "extra_if_cohort_used_28d_wellness": 25,
+     "H7_lost_if_purge_28": 505
+    },
+    "inner_fit": {
+     "H7": 7657,
+     "H7_with_<28_preceding_rows": 600
+    },
+    "inner_slice": {
+     "H7": 1278,
+     "H7_with_<28_preceding_rows": 10
+    }
+   }
+  },
+  "2021-Q3": {
+   "frozen_builder_H28": "ok",
+   "segments": {
+    "train": {
+     "H7": 11563,
+     "H7_with_<28_preceding_rows": 633,
+     "strict_H28_no_padding": 10988,
+     "extra_if_cohort_used_28d_wellness": 62
+    },
+    "eval": {
+     "H7": 2830,
+     "H7_with_<28_preceding_rows": 69,
+     "strict_H28_no_padding": 2794,
+     "strict_H28_athletes": 47,
+     "H7_athletes": 47,
+     "extra_if_cohort_used_28d_wellness": 34,
+     "H7_lost_if_purge_28": 580
+    },
+    "inner_fit": {
+     "H7": 10261,
+     "H7_with_<28_preceding_rows": 619
+    },
+    "inner_slice": {
+     "H7": 1110,
+     "H7_with_<28_preceding_rows": 14
+    }
+   }
+  },
+  "dev": {
+   "frozen_builder_H28": "ok",
+   "segments": {
+    "train": {
+     "H7": 11775,
+     "H7_with_<28_preceding_rows": 647,
+     "strict_H28_no_padding": 11186,
+     "extra_if_cohort_used_28d_wellness": 62
+    },
+    "eval": {
+     "H7": 2607,
+     "H7_with_<28_preceding_rows": 59,
+     "strict_H28_no_padding": 2579,
+     "strict_H28_athletes": 47,
+     "H7_athletes": 47,
+     "extra_if_cohort_used_28d_wellness": 32,
+     "H7_lost_if_purge_28": 479
+    },
+    "inner_fit": {
+     "H7": 10453,
+     "H7_with_<28_preceding_rows": 619
+    },
+    "inner_slice": {
+     "H7": 1128,
+     "H7_with_<28_preceding_rows": 28
+    }
+   }
+  }
+ },
+ "game_performance": {
+  "rows": 155,
+  "players": 30,
+  "players_in_calendar": 155,
+  "TeamA": {
+   "rows": 104,
+   "players": 20,
+   "roster_in_calendar": 27,
+   "match_dates": 33,
+   "first": "2020-06-20",
+   "last": "2021-09-26",
+   "reports_per_match": {
+    "min": 1,
+    "median": 1.0,
+    "max": 11
+   },
+   "match_dates_by_month": {
+    "2020-06": 2,
+    "2020-07": 3,
+    "2020-08": 6,
+    "2020-09": 3,
+    "2020-10": 4,
+    "2020-11": 3,
+    "2021-04": 1,
+    "2021-08": 7,
+    "2021-09": 4
+   },
+   "gap_days": {
+    "median": 6.5,
+    "max": 158
+   },
+   "training_active_months": 20,
+   "training_months": [
+    "2020-01",
+    "2021-09"
+   ],
+   "training_days_athlete": 8477,
+   "wellness_dates": [
+    "2020-03-17",
+    "2021-09-30"
+   ]
+  },
+  "TeamB": {
+   "rows": 51,
+   "players": 10,
+   "roster_in_calendar": 23,
+   "match_dates": 25,
+   "first": "2020-08-12",
+   "last": "2021-09-27",
+   "reports_per_match": {
+    "min": 1,
+    "median": 1.0,
+    "max": 5
+   },
+   "match_dates_by_month": {
+    "2020-08": 6,
+    "2020-09": 3,
+    "2020-11": 1,
+    "2021-08": 9,
+    "2021-09": 6
+   },
+   "gap_days": {
+    "median": 3.5,
+    "max": 269
+   },
+   "training_active_months": 21,
+   "training_months": [
+    "2020-01",
+    "2021-09"
+   ],
+   "training_days_athlete": 4287,
+   "wellness_dates": [
+    "2020-01-09",
+    "2021-09-30"
+   ]
+  }
+ }
+}

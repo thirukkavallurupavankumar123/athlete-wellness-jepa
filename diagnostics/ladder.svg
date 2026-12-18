@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" font-family="sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="22" text-anchor="middle" font-size="14">Information ladder (validation MAE, probes refitted per stage)</text>
+<line x1="70" x2="570" y1="360.0" y2="360.0" stroke="#e5e5e5"/><text x="64" y="364.0" text-anchor="end">0.558</text>
+<line x1="70" x2="570" y1="296.0" y2="296.0" stroke="#e5e5e5"/><text x="64" y="300.0" text-anchor="end">0.573</text>
+<line x1="70" x2="570" y1="232.0" y2="232.0" stroke="#e5e5e5"/><text x="64" y="236.0" text-anchor="end">0.588</text>
+<line x1="70" x2="570" y1="168.0" y2="168.0" stroke="#e5e5e5"/><text x="64" y="172.0" text-anchor="end">0.603</text>
+<line x1="70" x2="570" y1="104.0" y2="104.0" stroke="#e5e5e5"/><text x="64" y="108.0" text-anchor="end">0.618</text>
+<line x1="70" x2="570" y1="40.0" y2="40.0" stroke="#e5e5e5"/><text x="64" y="44.0" text-anchor="end">0.634</text>
+<text x="70.0" y="378" text-anchor="middle">L0</text>
+<text x="153.3" y="378" text-anchor="middle">L1</text>
+<text x="236.7" y="378" text-anchor="middle">L2</text>
+<text x="320.0" y="378" text-anchor="middle">L2b</text>
+<text x="403.3" y="378" text-anchor="middle">L3</text>
+<text x="486.7" y="378" text-anchor="middle">L4</text>
+<text x="570.0" y="378" text-anchor="middle">L5</text>
+<text x="16" y="200.0" transform="rotate(-90 16 200.0)" text-anchor="middle">Validation MAE (standardized)</text>
+<line x1="70" x2="570" y1="337.9" y2="337.9" stroke="#7d3c98" stroke-dasharray="6 4"/><text x="576" y="341.9" fill="#7d3c98">concat 0.5633</text>
+<line x1="70" x2="570" y1="295.5" y2="295.5" stroke="#1e8449" stroke-dasharray="6 4"/><text x="576" y="299.5" fill="#1e8449">7-day mean 0.5733</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="2" points="70.0,223.1 153.3,178.6 236.7,248.4 320.0,118.2 403.3,306.1 486.7,320.7"/>
+<circle cx="70.0" cy="223.1" r="3.5" fill="#c0392b"/>
+<circle cx="153.3" cy="178.6" r="3.5" fill="#c0392b"/>
+<circle cx="236.7" cy="248.4" r="3.5" fill="#c0392b"/>
+<circle cx="320.0" cy="118.2" r="3.5" fill="#c0392b"/>
+<circle cx="403.3" cy="306.1" r="3.5" fill="#c0392b"/>
+<circle cx="486.7" cy="320.7" r="3.5" fill="#c0392b"/>
+<text x="576" y="56" fill="#c0392b">64D MLP probe</text>
+<polyline fill="none" stroke="#2471a3" stroke-width="2" points="70.0,269.1 153.3,242.0 236.7,257.8 320.0,130.1 403.3,292.3 486.7,294.0"/>
+<circle cx="70.0" cy="269.1" r="3.5" fill="#2471a3"/>
+<circle cx="153.3" cy="242.0" r="3.5" fill="#2471a3"/>
+<circle cx="236.7" cy="257.8" r="3.5" fill="#2471a3"/>
+<circle cx="320.0" cy="130.1" r="3.5" fill="#2471a3"/>
+<circle cx="403.3" cy="292.3" r="3.5" fill="#2471a3"/>
+<circle cx="486.7" cy="294.0" r="3.5" fill="#2471a3"/>
+<text x="576" y="72" fill="#2471a3">64D Ridge probe</text>
+<polyline fill="none" stroke="#e6a09a" stroke-width="2" points="70.0,223.1 153.3,206.2 236.7,211.4 320.0,67.6 403.3,244.4 486.7,260.0"/>
+<circle cx="70.0" cy="223.1" r="3.5" fill="#e6a09a"/>
+<circle cx="153.3" cy="206.2" r="3.5" fill="#e6a09a"/>
+<circle cx="236.7" cy="211.4" r="3.5" fill="#e6a09a"/>
+<circle cx="320.0" cy="67.6" r="3.5" fill="#e6a09a"/>
+<circle cx="403.3" cy="244.4" r="3.5" fill="#e6a09a"/>
+<circle cx="486.7" cy="260.0" r="3.5" fill="#e6a09a"/>
+<text x="576" y="88" fill="#e6a09a">16D MLP probe</text>
+<polyline fill="none" stroke="#9cc3e0" stroke-width="2" points="70.0,269.1 153.3,219.9 236.7,202.4 320.0,62.1 403.3,224.1 486.7,236.4"/>
+<circle cx="70.0" cy="269.1" r="3.5" fill="#9cc3e0"/>
+<circle cx="153.3" cy="219.9" r="3.5" fill="#9cc3e0"/>
+<circle cx="236.7" cy="202.4" r="3.5" fill="#9cc3e0"/>
+<circle cx="320.0" cy="62.1" r="3.5" fill="#9cc3e0"/>
+<circle cx="403.3" cy="224.1" r="3.5" fill="#9cc3e0"/>
+<circle cx="486.7" cy="236.4" r="3.5" fill="#9cc3e0"/>
+<text x="576" y="104" fill="#9cc3e0">16D Ridge probe</text>
+</svg>

@@ -1,0 +1,662 @@
+{
+ "data": {
+  "final_code_pin": {
+   "files": 11,
+   "mismatched": [],
+   "passed": true
+  },
+  "grids": {
+   "2020-Q4": {
+    "targets": {
+     "readiness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       10.0
+      ],
+      "TeamB_range": [
+       1.0,
+       10.0
+      ],
+      "TeamA_points": 10,
+      "TeamB_points": 10,
+      "standard_range": [
+       1.0,
+       10.0
+      ]
+     },
+     "fatigue": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "sleep_duration": {
+      "identical": false,
+      "TeamA_range": [
+       2.0,
+       12.0
+      ],
+      "TeamB_range": [
+       2.0,
+       11.0
+      ],
+      "TeamA_points": 121,
+      "TeamB_points": 109,
+      "standard_range": [
+       2.0,
+       12.0
+      ]
+     },
+     "sleep_quality": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "stress": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "soreness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "mood": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "identical": false,
+    "integer_scales_identical": true,
+    "standard_equals_standard_fold": true
+   },
+   "2021-Q1": {
+    "targets": {
+     "readiness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       10.0
+      ],
+      "TeamB_range": [
+       1.0,
+       10.0
+      ],
+      "TeamA_points": 10,
+      "TeamB_points": 10,
+      "standard_range": [
+       1.0,
+       10.0
+      ]
+     },
+     "fatigue": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "sleep_duration": {
+      "identical": false,
+      "TeamA_range": [
+       2.0,
+       12.0
+      ],
+      "TeamB_range": [
+       1.0,
+       11.0
+      ],
+      "TeamA_points": 121,
+      "TeamB_points": 121,
+      "standard_range": [
+       1.0,
+       12.0
+      ]
+     },
+     "sleep_quality": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "stress": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "soreness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "mood": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "identical": false,
+    "integer_scales_identical": true,
+    "standard_equals_standard_fold": true
+   },
+   "2021-Q2": {
+    "targets": {
+     "readiness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       10.0
+      ],
+      "TeamB_range": [
+       1.0,
+       10.0
+      ],
+      "TeamA_points": 10,
+      "TeamB_points": 10,
+      "standard_range": [
+       1.0,
+       10.0
+      ]
+     },
+     "fatigue": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "sleep_duration": {
+      "identical": false,
+      "TeamA_range": [
+       2.0,
+       12.0
+      ],
+      "TeamB_range": [
+       1.0,
+       11.0
+      ],
+      "TeamA_points": 121,
+      "TeamB_points": 121,
+      "standard_range": [
+       1.0,
+       12.0
+      ]
+     },
+     "sleep_quality": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "stress": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "soreness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "mood": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "identical": false,
+    "integer_scales_identical": true,
+    "standard_equals_standard_fold": true
+   },
+   "2021-Q3": {
+    "targets": {
+     "readiness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       10.0
+      ],
+      "TeamB_range": [
+       1.0,
+       10.0
+      ],
+      "TeamA_points": 10,
+      "TeamB_points": 10,
+      "standard_range": [
+       1.0,
+       10.0
+      ]
+     },
+     "fatigue": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "sleep_duration": {
+      "identical": false,
+      "TeamA_range": [
+       2.0,
+       12.0
+      ],
+      "TeamB_range": [
+       1.0,
+       11.0
+      ],
+      "TeamA_points": 121,
+      "TeamB_points": 121,
+      "standard_range": [
+       1.0,
+       12.0
+      ]
+     },
+     "sleep_quality": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "stress": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "soreness": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     },
+     "mood": {
+      "identical": true,
+      "TeamA_range": [
+       1.0,
+       5.0
+      ],
+      "TeamB_range": [
+       1.0,
+       5.0
+      ],
+      "TeamA_points": 5,
+      "TeamB_points": 5,
+      "standard_range": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "identical": false,
+    "integer_scales_identical": true,
+    "standard_equals_standard_fold": true
+   }
+  },
+  "folds": {
+   "A->B 2020-Q4": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 2650,
+    "n_eval": 569,
+    "train_athletes": 23,
+    "eval_athletes": 12,
+    "passed": true
+   },
+   "B->A 2020-Q4": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 2022,
+    "n_eval": 1381,
+    "train_athletes": 13,
+    "eval_athletes": 23,
+    "passed": true
+   },
+   "A->B 2021-Q1": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 4109,
+    "n_eval": 846,
+    "train_athletes": 23,
+    "eval_athletes": 17,
+    "passed": true
+   },
+   "B->A 2021-Q1": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 2650,
+    "n_eval": 1710,
+    "train_athletes": 14,
+    "eval_athletes": 24,
+    "passed": true
+   },
+   "A->B 2021-Q2": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 5737,
+    "n_eval": 859,
+    "train_athletes": 24,
+    "eval_athletes": 16,
+    "passed": true
+   },
+   "B->A 2021-Q2": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 3413,
+    "n_eval": 1538,
+    "train_athletes": 18,
+    "eval_athletes": 26,
+    "passed": true
+   },
+   "A->B 2021-Q3": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 7270,
+    "n_eval": 918,
+    "train_athletes": 26,
+    "eval_athletes": 21,
+    "passed": true
+   },
+   "B->A 2021-Q3": {
+    "train_all_train_team": true,
+    "eval_all_eval_team": true,
+    "eval_keys_equal_standard_eval_team": true,
+    "train_keys_equal_standard_train_team": true,
+    "normalizer_equals_direct_fit": true,
+    "dates_before_2021_10_01": true,
+    "split_dates_standard": true,
+    "inner_slice_nonempty": true,
+    "n_train": 4293,
+    "n_eval": 1912,
+    "train_athletes": 19,
+    "eval_athletes": 26,
+    "passed": true
+   }
+  },
+  "transparency": {
+   "2020-Q4": true,
+   "2021-Q1": true,
+   "2021-Q2": true,
+   "2021-Q3": true
+  },
+  "grids_ok": true,
+  "guard_denied": 0,
+  "passed": true
+ },
+ "transparency_fit": {
+  "predictions_identical": true,
+  "max_abs_prediction_diff": 0.0,
+  "fields_identical": {
+   "encoder_best_epoch": true,
+   "encoder_epochs_run": true,
+   "readout_stop_epoch": true,
+   "blend_weights": true,
+   "inner_score": true,
+   "inner_fit_score": true,
+   "train_score": true,
+   "encoder_history": true
+  },
+  "passed": true
+ },
+ "passed": true
+}

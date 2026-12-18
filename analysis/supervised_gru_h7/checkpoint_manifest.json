@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "both",
+    "seed": 0,
+    "best_epoch": 23,
+    "epochs_run": 38,
+    "stop_reason": "validation_patience",
+    "validation_primary_MAE": 0.5674284935500375,
+    "checkpoint_reload_exact": true,
+    "parameters": 2231,
+    "path": "both\\seed_0\\best_checkpoint.pt",
+    "sha256": "ba7695353e646b4c6f6e15728f5860ddd54f00905281de7baef17a4dd9479d19"
+  },
+  {
+    "variant": "both",
+    "seed": 1,
+    "best_epoch": 25,
+    "epochs_run": 40,
+    "stop_reason": "validation_patience",
+    "validation_primary_MAE": 0.5691488155387772,
+    "checkpoint_reload_exact": true,
+    "parameters": 2231,
+    "path": "both\\seed_1\\best_checkpoint.pt",
+    "sha256": "72ad9beb7460ea0f3e2a337ba2bf624d643fed6f39394ecbb7ae63a598a6a470"
+  },
+  {
+    "variant": "both",
+    "seed": 2,
+    "best_epoch": 40,
+    "epochs_run": 55,
+    "stop_reason": "validation_patience",
+    "validation_primary_MAE": 0.5668209424672447,
+    "checkpoint_reload_exact": true,
+    "parameters": 2231,
+    "path": "both\\seed_2\\best_checkpoint.pt",
+    "sha256": "55020b8ce47b0095acf6bf4d2a5d0907d36861619774665e27c0c8f0fc156cf5"
+  },
+  {
+    "variant": "wellness_only",
+    "seed": 0,
+    "best_epoch": 27,
+    "epochs_run": 42,
+    "stop_reason": "validation_patience",
+    "validation_primary_MAE": 0.5741485911977611,
+    "checkpoint_reload_exact": true,
+    "parameters": 2231,
+    "path": "wellness_only\\seed_0\\best_checkpoint.pt",
+    "sha256": "b066240b312ef364f75b803787ecc114834af8a527d29479700d87669968f862"
+  },
+  {
+    "variant": "wellness_only",
+    "seed": 1,
+    "best_epoch": 25,
+    "epochs_run": 40,
+    "stop_reason": "validation_patience",
+    "validation_primary_MAE": 0.5754087243374559,
+    "checkpoint_reload_exact": true,
+    "parameters": 2231,
+    "path": "wellness_only\\seed_1\\best_checkpoint.pt",
+    "sha256": "a266d40be463a54b4b3f3686176a6708f0d6a52e471cfc12f75d91d9e39fdcbf"
+  },
+  {
+    "variant": "wellness_only",
+    "seed": 2,
+    "best_epoch": 40,
+    "epochs_run": 55,
+    "stop_reason": "validation_patience",
+    "validation_primary_MAE": 0.5730954785648948,
+    "checkpoint_reload_exact": true,
+    "parameters": 2231,
+    "path": "wellness_only\\seed_2\\best_checkpoint.pt",
+    "sha256": "d1be02ffb1b9c239e722e7beb6a5a585889f7f95ebbd6480482a8d4501ce55e5"
+  }
+]

@@ -1,0 +1,51 @@
+{
+ "gate": {
+  "passed": true,
+  "freeze_sha256": "66eebf8a3e89d8400083e73a3d35d310dd3d8ce27514e8c4cf6d223fcd4b046f",
+  "final_code_pin": {
+   "files": 11,
+   "mismatched": [],
+   "passed": true
+  }
+ },
+ "data_equivalence": {
+  "rows_dev": 23076,
+  "rows_full_truncated": 23076,
+  "rows_full_total": 27676,
+  "max_date_full": "2021-12-31",
+  "identical": true
+ },
+ "counts": {
+  "eval_windows": 1671,
+  "eval_athletes": 45,
+  "train_windows": 14605,
+  "inner_fit": 12937,
+  "inner_slice": 1426,
+  "eval_first": "2021-10-08",
+  "eval_last": "2021-12-31",
+  "train_last": "2021-09-30",
+  "passed": true
+ },
+ "reproduction_2021Q3_seed0": {
+  "V2INC": {
+   "primary": 0.4941736339669471,
+   "primary_committed": 0.4941736339669471,
+   "secondary": 0.7621273011240479,
+   "secondary_committed": 0.7621273011240479,
+   "abs_diff_max": 0.0,
+   "encoder_best_epoch": 10,
+   "readout_stop_epoch": 11
+  },
+  "V1F": {
+   "primary": 0.49944839867246676,
+   "primary_committed": 0.49944839867246676,
+   "secondary": 0.7694469887108514,
+   "secondary_committed": 0.7694469887108514,
+   "abs_diff_max": 0.0,
+   "encoder_best_epoch": 5,
+   "readout_stop_epoch": 22
+  },
+  "passed": true
+ },
+ "guard_denied": 0
+}

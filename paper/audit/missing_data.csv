@@ -1,0 +1,50 @@
+dataset,scope,validity_rule,answer,participants,calendar_rows,report_days,complete_days,n_valid,n_invalid,n_item_missing,n_no_report,pct_valid_of_calendar_rows,pct_invalid_of_calendar_rows,pct_item_missing_of_calendar_rows,pct_no_report_of_calendar_rows,pct_valid_of_report_days,pct_invalid_of_report_days,pct_item_missing_of_report_days,pct_no_report_of_report_days,eligible_targets,evaluation_windows
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,readiness,50,23076,15072,14998,15061,0,11,8004,65.3,0.0,0.0,34.7,99.9,0.0,0.1,n/a,14605,9733
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,fatigue,50,23076,15072,14998,15056,0,16,8004,65.2,0.0,0.1,34.7,99.9,0.0,0.1,n/a,14605,9733
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,sleep_duration,50,23076,15072,14998,15048,0,24,8004,65.2,0.0,0.1,34.7,99.8,0.0,0.2,n/a,14605,9733
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,sleep_quality,50,23076,15072,14998,15058,0,14,8004,65.3,0.0,0.1,34.7,99.9,0.0,0.1,n/a,14605,9733
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,stress,50,23076,15072,14998,15061,0,11,8004,65.3,0.0,0.0,34.7,99.9,0.0,0.1,n/a,14605,9733
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,soreness,50,23076,15072,14998,15063,0,9,8004,65.3,0.0,0.0,34.7,99.9,0.0,0.1,n/a,14605,9733
+SoccerMon,development calendar (first evidence .. 2021-09-30),SoccerMon adapter,mood,50,23076,15072,14998,15063,0,9,8004,65.3,0.0,0.0,34.7,99.9,0.0,0.1,n/a,14605,9733
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,readiness,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,fatigue,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,sleep_duration,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,sleep_quality,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,stress,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,soreness,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2020-Q4,SoccerMon adapter,mood,38,3496,1958,1956,1957,0,1,1538,56.0,0.0,0.0,44.0,99.9,0.0,0.1,n/a,1950,1950
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,readiness,43,3767,2633,2607,2630,0,3,1134,69.8,0.0,0.1,30.1,99.9,0.0,0.1,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,fatigue,43,3767,2633,2607,2627,0,6,1134,69.7,0.0,0.2,30.1,99.8,0.0,0.2,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,sleep_duration,43,3767,2633,2607,2624,0,9,1134,69.7,0.0,0.2,30.1,99.7,0.0,0.3,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,sleep_quality,43,3767,2633,2607,2629,0,4,1134,69.8,0.0,0.1,30.1,99.8,0.0,0.2,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,stress,43,3767,2633,2607,2630,0,3,1134,69.8,0.0,0.1,30.1,99.9,0.0,0.1,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,soreness,43,3767,2633,2607,2630,0,3,1134,69.8,0.0,0.1,30.1,99.9,0.0,0.1,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q1,SoccerMon adapter,mood,43,3767,2633,2607,2631,0,2,1134,69.8,0.0,0.1,30.1,99.9,0.0,0.1,n/a,2556,2556
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,readiness,46,3986,2456,2438,2456,0,0,1530,61.6,0.0,0.0,38.4,100.0,0.0,0.0,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,fatigue,46,3986,2456,2438,2453,0,3,1530,61.5,0.0,0.1,38.4,99.9,0.0,0.1,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,sleep_duration,46,3986,2456,2438,2450,0,6,1530,61.5,0.0,0.2,38.4,99.8,0.0,0.2,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,sleep_quality,46,3986,2456,2438,2454,0,2,1530,61.6,0.0,0.1,38.4,99.9,0.0,0.1,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,stress,46,3986,2456,2438,2454,0,2,1530,61.6,0.0,0.1,38.4,99.9,0.0,0.1,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,soreness,46,3986,2456,2438,2453,0,3,1530,61.5,0.0,0.1,38.4,99.9,0.0,0.1,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q2,SoccerMon adapter,mood,46,3986,2456,2438,2454,0,2,1530,61.6,0.0,0.1,38.4,99.9,0.0,0.1,n/a,2397,2397
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,readiness,50,4463,2898,2893,2898,0,0,1565,64.9,0.0,0.0,35.1,100.0,0.0,0.0,n/a,2830,2830
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,fatigue,50,4463,2898,2893,2898,0,0,1565,64.9,0.0,0.0,35.1,100.0,0.0,0.0,n/a,2830,2830
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,sleep_duration,50,4463,2898,2893,2893,0,5,1565,64.8,0.0,0.1,35.1,99.8,0.0,0.2,n/a,2830,2830
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,sleep_quality,50,4463,2898,2893,2898,0,0,1565,64.9,0.0,0.0,35.1,100.0,0.0,0.0,n/a,2830,2830
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,stress,50,4463,2898,2893,2898,0,0,1565,64.9,0.0,0.0,35.1,100.0,0.0,0.0,n/a,2830,2830
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,soreness,50,4463,2898,2893,2898,0,0,1565,64.9,0.0,0.0,35.1,100.0,0.0,0.0,n/a,2830,2830
+SoccerMon,evaluation quarter 2021-Q3,SoccerMon adapter,mood,50,4463,2898,2893,2898,0,0,1565,64.9,0.0,0.0,35.1,100.0,0.0,0.0,n/a,2830,2830
+PMData,study calendar 2019-11-01..2020-03-31,R1,readiness,16,2299,1724,1651,1653,71,0,575,71.9,3.1,0.0,25.0,95.9,4.1,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R1,fatigue,16,2299,1724,1651,1722,2,0,575,74.9,0.1,0.0,25.0,99.9,0.1,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R1,sleep_duration,16,2299,1724,1651,1724,0,0,575,75.0,0.0,0.0,25.0,100.0,0.0,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R1,sleep_quality,16,2299,1724,1651,1722,2,0,575,74.9,0.1,0.0,25.0,99.9,0.1,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R1,stress,16,2299,1724,1651,1721,3,0,575,74.9,0.1,0.0,25.0,99.8,0.2,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R1,soreness,16,2299,1724,1651,1722,2,0,575,74.9,0.1,0.0,25.0,99.9,0.1,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R1,mood,16,2299,1724,1651,1721,3,0,575,74.9,0.1,0.0,25.0,99.8,0.2,0.0,n/a,1546,995
+PMData,study calendar 2019-11-01..2020-03-31,R0,readiness,16,2299,1724,1720,1724,0,0,575,75.0,0.0,0.0,25.0,100.0,0.0,0.0,n/a,n/a,n/a
+PMData,study calendar 2019-11-01..2020-03-31,R0,fatigue,16,2299,1724,1720,1722,2,0,575,74.9,0.1,0.0,25.0,99.9,0.1,0.0,n/a,n/a,n/a
+PMData,study calendar 2019-11-01..2020-03-31,R0,sleep_duration,16,2299,1724,1720,1724,0,0,575,75.0,0.0,0.0,25.0,100.0,0.0,0.0,n/a,n/a,n/a
+PMData,study calendar 2019-11-01..2020-03-31,R0,sleep_quality,16,2299,1724,1720,1722,2,0,575,74.9,0.1,0.0,25.0,99.9,0.1,0.0,n/a,n/a,n/a
+PMData,study calendar 2019-11-01..2020-03-31,R0,stress,16,2299,1724,1720,1721,3,0,575,74.9,0.1,0.0,25.0,99.8,0.2,0.0,n/a,n/a,n/a
+PMData,study calendar 2019-11-01..2020-03-31,R0,soreness,16,2299,1724,1720,1722,2,0,575,74.9,0.1,0.0,25.0,99.9,0.1,0.0,n/a,n/a,n/a
+PMData,study calendar 2019-11-01..2020-03-31,R0,mood,16,2299,1724,1720,1721,3,0,575,74.9,0.1,0.0,25.0,99.8,0.2,0.0,n/a,n/a,n/a

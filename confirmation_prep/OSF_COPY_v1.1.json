@@ -1,0 +1,8 @@
+{
+ "osf_copy": "confirmation_prep/PREREGISTRATION_v1.1_osf.md",
+ "sha256": "923bfed7134c7d18e2e28407bfd5782235635cca38d248608875fadbbad3d9c7",
+ "derived_from": "confirmation_prep/PREREGISTRATION_v1.1.md",
+ "derived_from_sha256": "59b6e8515e37922469a9d1e59cab4f09a173ce2baba391337081f6396a8be17f",
+ "pdf": "not produced: pandoc is not installed",
+ "uploaded": false
+}

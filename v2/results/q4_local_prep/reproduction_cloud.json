@@ -1,0 +1,22 @@
+{
+ "V2INC": {
+  "primary": 0.4941736339669471,
+  "primary_committed": 0.4941736339669471,
+  "secondary": 0.7621273011240479,
+  "secondary_committed": 0.7621273011240479,
+  "abs_diff_max": 0.0,
+  "encoder_best_epoch": 10,
+  "readout_stop_epoch": 11
+ },
+ "V1F": {
+  "primary": 0.49944839867246676,
+  "primary_committed": 0.49944839867246676,
+  "secondary": 0.7694469887108514,
+  "secondary_committed": 0.7694469887108514,
+  "abs_diff_max": 0.0,
+  "encoder_best_epoch": 5,
+  "readout_stop_epoch": 22
+ },
+ "passed": true,
+ "note": "cloud (Linux) dry run of the Q4_LOCAL \u00a76.3 reproduction check on development data (2021-Q3, seed 0); no 2021-Q4 data involved"
+}

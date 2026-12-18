@@ -1,0 +1,67 @@
+{
+  "version": "supervised-mlp-h7-v1",
+  "architecture": [
+    "Linear(182,16)",
+    "GELU",
+    "LayerNorm(16)",
+    "Dropout(0.1)",
+    "Linear(16,7)"
+  ],
+  "day_order": "training6, wellness14, metadata6; oldest to newest",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "both",
+    "wellness_only"
+  ],
+  "config": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 15
+  },
+  "optimizer": "AdamW",
+  "loss": "per-row seven-variable standardized MSE, multiplied by N/(A*n_athlete), batch arithmetic mean",
+  "weighting": "inverse-athlete weights have mean 1; shuffle without replacement each epoch; no batch weight renormalization",
+  "early_stopping": "evaluate every epoch; strictly lower equal-athlete standardized seven-variable mean MAE; patience 15; max 100; restore best checkpoint",
+  "normalization": "reuse verified baseline normalization.json without refitting",
+  "strict_wellness_only": "training6 and metadata slots 0/2/4 zero; no availability arrays or IDs fed to model",
+  "paired_seeds": "same initialization, CPU shuffle generator seed and dropout RNG seed for the two variants",
+  "parameter_count": 3079,
+  "train_windows": 11775,
+  "validation_windows": 2607,
+  "train_athletes": 45,
+  "validation_athletes": 47,
+  "test_keys_loaded_into_model_data": false,
+  "test_evaluation_performed": false,
+  "prediction_clipping": false,
+  "seed_std_ddof": 1,
+  "device": "cpu",
+  "torch_threads": 1,
+  "deterministic_algorithms": true,
+  "data_fingerprint": "41bba09b55c02f1ce1ccb1a925c5d205c37669c0c1e47b5ec7d521a5f9d0fc66",
+  "runtime": {
+    "python": "3.12.14",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  },
+  "code_sha256": {
+    "run_supervised_mlp.py": "06786f5b140878980a0066d74475707a796c86cdd5d8d491c0bc7e5de2327805",
+    "synth_v0\\supervised_mlp.py": "85e3e7c9ced15e6acf989cf2b4e33bce830ef5fbc3fa3c10047882339112840c",
+    "synth_v0\\mlp_data.py": "de14756ffb81dd584ef4a2629f6bb5a1bec5cadc9cda49354bfa164f5cac4525",
+    "synth_v0\\calendar_features.py": "55dab319d0f779e41650c850dc1c28f695d60d1146a87d14caa750b3a787d0e6",
+    "synth_v0\\calendar_baselines.py": "0d43158df27f66319d701464dcad527a602aa4c63f4f779a3a80f6399dda6845",
+    "synth_v0\\calendar_metrics.py": "23f20c88e875be6bb34eef9916bf22478d0aa730553766daed1fbfe601dffa4c",
+    "synth_v0\\calendar_pipeline.py": "7f1c5de40fce7ec01922e62da5e47622bd1280949978f07852d352a9c731d411",
+    "synth_v0\\soccermon.py": "334be9cfccc65d87de049d9f553725fb97f5e53af2271c9b6de809413213e699",
+    "tests\\test_supervised_mlp.py": "c4ad5632f444571464f2a229fcf5627cde37536557922c6deb36e7981f8a0bbf",
+    "requirements-mlp.txt": "2bbafdd6b2d2c2924f78973b4a53ec374cbe69d4736f6ba25f3f6ec2ce0dfcba"
+  },
+  "uncertainty": "1000 paired athlete draws, seed 1729; conditional exploratory validation intervals, not selection-adjusted"
+}

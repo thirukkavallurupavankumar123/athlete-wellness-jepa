@@ -1,0 +1,16 @@
+{
+ "freeze_version": "v1",
+ "frozen_utc": "2026-10-10T09:35:18.826673+00:00",
+ "note": "Nothing in Step 3 or later may change these files. Any change requires an Amendments-log entry in PREREGISTRATION and a new freeze version.",
+ "sha256": {
+  "confirmation_prep/PREREGISTRATION_v1.md": "1a066eb2fb8aebe5b1f8d89e56b2b0765556fa31cfedf019f9e2c2dc418f514f",
+  "confirmation_prep/frozen_manifest.json": "d558a4d25bcd14638e6d4a31b06e7bab91556b45f6f7fbbfe4880162e983cfd2",
+  "confirmation_prep/env_lock/discrepancies.json": "f10a717ac74b8a06a0c2fc1e78dceb9d2d52cd8b9d9f2287e72f33cad8ac7858",
+  "confirmation_prep/env_lock/discrepancies.md": "6ee32699d8c25e4dc0833df901217432d455412d254f2bca2a0a97814c894d24",
+  "confirmation_prep/env_lock/main_codex_runtime.json": "f5562fe45f4eb03452817816540a85996ede6a3632fba9e185ad70ebe2e376b4",
+  "confirmation_prep/env_lock/main_codex_runtime.txt": "c593ccea4f144f334f2f174b2255faea8af4b129670270ffbb923c84c9250b7d",
+  "confirmation_prep/env_lock/venv_mlp.json": "d6139c55f3cc28162f334e73ca944805d1bff7a203a54eec8e14367078a22f7b",
+  "confirmation_prep/env_lock/venv_mlp.txt": "bac0d106e5bd7db2c29988c1e78383e3eb55ce0f6580bbcd2dc2257e954369db",
+  "confirmation_prep/precision_calibrated.json": "4ddd36fd01d9874d5994192e88f47ab72449bffd7127fc56dc15c9f3feaea2a4"
+ }
+}

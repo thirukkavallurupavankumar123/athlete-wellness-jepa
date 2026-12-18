@@ -1,0 +1,637 @@
+{
+ "gate": {
+  "protocol_commit": "803b509d7ded8ebb0a5d256f515b845008ed718d",
+  "protocol_sha256": "06513715a7387a1e0bfadaad5e6f6acf7ce860991ce21e35c2248f0af0f1a7ba",
+  "amendment": 2,
+  "code_sha256": {
+   "paper/supp_baselines/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/supp_baselines/ablation.py": "fdc0cae149f10d81d9bd09c36c2a84edc9fcd279e0ab4b1275a9121425653af8",
+   "paper/supp_baselines/common.py": "d476f76ba75f0d5bfbd204fddd102aaa437a48f1eec16bba9ab342fdfa9a1a8a",
+   "paper/supp_baselines/features.py": "2c0855412c1adccfd428eb100523386400957a01c41a1eaffe8888b96971090e",
+   "paper/supp_baselines/tabular.py": "eb91b86c45de768f136b70b018fc0647c15ef06d654a13d04601eb22530c946c",
+   "paper/supp_baselines/stage1_v2.py": "c517348bc41e117c177fe54ce8d00dc17c0c4ab0f16205dc5bac8d3d1f43ce1c",
+   "paper/supp_baselines/stage2_tab.py": "8223ba623e75058b7d729e97697383373cd8f38ca3aec7bc2c950b1c942f8e12",
+   "paper/supp_baselines/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/supp_baselines/tests/conftest.py": "fffb19acf24e3a5dc92c3314056c7220461ad38d8aa7b1bf0775078a6c39a50d",
+   "paper/supp_baselines/tests/test_v2_parts.py": "d11ec371f37a781936ddc96224a6c9255bd353eb2c17d75e60ce4440d316d160",
+   "paper/supp_baselines/tests/test_tab_parts.py": "7b544e98d37cafaff23bbeedb92fefb501e83cfe9857c820ae5914b0cb8c24b9"
+  },
+  "wheel_sha256": {
+   "cloudpickle-3.1.3-py3-none-any.whl": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+   "joblib-1.6.0-py3-none-any.whl": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+   "lightgbm-4.7.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "d23e922acd891e77212e4d0fbcee9ba973c96dee479491341d05ba595357ebb7",
+   "narwhals-2.30.0-py3-none-any.whl": "b46b33de7b34d75af41bfcb1e1c4cebf9f0426e2c5d1a72a88e57adae9ffefba",
+   "scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e",
+   "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218",
+   "threadpoolctl-3.8.0-py3-none-any.whl": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+  },
+  "final_pin_files": 11,
+  "pmdata_pin_files": 9
+ },
+ "env": {
+  "versions": {
+   "numpy": "2.3.5",
+   "pandas": "3.0.1",
+   "torch": "2.8.0+cpu",
+   "lightgbm": "4.7.0",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.18.1"
+  },
+  "recorded": {
+   "joblib": "1.6.0",
+   "threadpoolctl": "3.8.0",
+   "cloudpickle": "3.1.3",
+   "narwhals": "2.30.0"
+  },
+  "prefix": "/home/user/venvs/supp",
+  "venv_v2_unmodified": true
+ },
+ "stage1": {
+  "prefit_v2": {
+   "returncode": 0,
+   "summary": "5 passed in 93.02s (0:01:33)",
+   "c_prime": "(c') summary: {'enc_steps': [1350, 740], 'readout_clips': 2325, 'fail_i': 0, 'fail_iii': 0, 'fail_ret': 0, 'max_rel_norm': 2.026242268872623e-07, 'max_rel_factor_clipped': 1.2313023657504874e-07, 'clipped_steps': 48, 'norm_not_bit_identical': 622} {'draws': 6, 'identical': True}"
+  },
+  "reproduction_soccermon": {
+   "per_seed": {
+    "2020-Q4": {
+     "primary": [
+      0.4904200093461025,
+      0.48893962913969424,
+      0.48711043789869224
+     ],
+     "secondary": [
+      0.7374836573428031,
+      0.738516453796285,
+      0.7378619221376747
+     ],
+     "max_abs_diff_primary": 0.0,
+     "max_abs_diff_secondary": 0.0,
+     "passed": true
+    },
+    "2021-Q1": {
+     "primary": [
+      0.4591410255515571,
+      0.4706205444240572,
+      0.4583771829630835
+     ],
+     "secondary": [
+      0.7017109861960242,
+      0.7144540793158197,
+      0.7054586792254987
+     ],
+     "max_abs_diff_primary": 0.0,
+     "max_abs_diff_secondary": 0.0,
+     "passed": true
+    },
+    "2021-Q2": {
+     "primary": [
+      0.43712066078475953,
+      0.4537405061017488,
+      0.4461637704751869
+     ],
+     "secondary": [
+      0.6677712920980549,
+      0.6842099237782389,
+      0.675040724383477
+     ],
+     "max_abs_diff_primary": 0.0,
+     "max_abs_diff_secondary": 0.0,
+     "passed": true
+    },
+    "2021-Q3": {
+     "primary": [
+      0.4941736339669471,
+      0.49180832738260116,
+      0.48830799983310863
+     ],
+     "secondary": [
+      0.7621273011240479,
+      0.7625568794471487,
+      0.7580476063511562
+     ],
+     "max_abs_diff_primary": 0.0,
+     "max_abs_diff_secondary": 0.0,
+     "passed": true
+    }
+   },
+   "means": {
+    "primary": 0.4721603106556282,
+    "secondary": 0.7204366254330191
+   },
+   "means_match_final": true,
+   "passed": true
+  },
+  "reproduction_pmdata": {
+   "per_seed": {
+    "primary": [
+     0.5335135937800226,
+     0.5366140865215078,
+     0.5321178656236405
+    ],
+    "secondary": [
+     0.772226382291623,
+     0.769297624879215,
+     0.7754450625112991
+    ]
+   },
+   "max_abs_diff": {
+    "primary": 1.1102230246251565e-16,
+    "secondary": 1.1102230246251565e-16
+   },
+   "passed": true
+  },
+  "counts": {
+   "passed": true,
+   "soccermon": {
+    "2020-Q4": {
+     "got": [
+      4672,
+      3362,
+      1114,
+      1950
+     ],
+     "expected": [
+      4672,
+      3362,
+      1114,
+      1950
+     ],
+     "match": true
+    },
+    "2020-Q4 D": {
+     "got": 267,
+     "expected": 267,
+     "match": true
+    },
+    "2020-Q4 25%": {
+     "got": [
+      1766,
+      456,
+      1114,
+      1950,
+      "2020-07-19"
+     ],
+     "expected": [
+      1766,
+      456,
+      1114,
+      1950,
+      "2020-07-19"
+     ],
+     "match": true
+    },
+    "2020-Q4 50%": {
+     "got": [
+      3213,
+      1903,
+      1114,
+      1950,
+      "2020-05-13"
+     ],
+     "expected": [
+      3213,
+      1903,
+      1114,
+      1950,
+      null
+     ],
+     "match": true
+    },
+    "2020-Q4 75%": {
+     "got": [
+      4324,
+      3014,
+      1114,
+      1950,
+      "2020-03-07"
+     ],
+     "expected": [
+      4324,
+      3014,
+      1114,
+      1950,
+      null
+     ],
+     "match": true
+    },
+    "2021-Q1": {
+     "got": [
+      6759,
+      5824,
+      759,
+      2556
+     ],
+     "expected": [
+      6759,
+      5824,
+      759,
+      2556
+     ],
+     "match": true
+    },
+    "2021-Q1 D": {
+     "got": 359,
+     "expected": 359,
+     "match": true
+    },
+    "2021-Q1 25%": {
+     "got": [
+      2031,
+      1096,
+      759,
+      2556,
+      "2020-09-26"
+     ],
+     "expected": [
+      2031,
+      1096,
+      759,
+      2556,
+      "2020-09-26"
+     ],
+     "match": true
+    },
+    "2021-Q1 50%": {
+     "got": [
+      4327,
+      3392,
+      759,
+      2556,
+      "2020-06-28"
+     ],
+     "expected": [
+      4327,
+      3392,
+      759,
+      2556,
+      null
+     ],
+     "match": true
+    },
+    "2021-Q1 75%": {
+     "got": [
+      6148,
+      5213,
+      759,
+      2556,
+      "2020-03-30"
+     ],
+     "expected": [
+      6148,
+      5213,
+      759,
+      2556,
+      null
+     ],
+     "match": true
+    },
+    "2021-Q2": {
+     "got": [
+      9150,
+      7657,
+      1278,
+      2397
+     ],
+     "expected": [
+      9150,
+      7657,
+      1278,
+      2397
+     ],
+     "match": true
+    },
+    "2021-Q2 D": {
+     "got": 449,
+     "expected": 449,
+     "match": true
+    },
+    "2021-Q2 25%": {
+     "got": [
+      2697,
+      1204,
+      1278,
+      2397,
+      "2020-12-02"
+     ],
+     "expected": [
+      2697,
+      1204,
+      1278,
+      2397,
+      "2020-12-02"
+     ],
+     "match": true
+    },
+    "2021-Q2 50%": {
+     "got": [
+      5622,
+      4129,
+      1278,
+      2397,
+      "2020-08-12"
+     ],
+     "expected": [
+      5622,
+      4129,
+      1278,
+      2397,
+      null
+     ],
+     "match": true
+    },
+    "2021-Q2 75%": {
+     "got": [
+      8080,
+      6587,
+      1278,
+      2397,
+      "2020-04-22"
+     ],
+     "expected": [
+      8080,
+      6587,
+      1278,
+      2397,
+      null
+     ],
+     "match": true
+    },
+    "2021-Q3": {
+     "got": [
+      11563,
+      10261,
+      1110,
+      2830
+     ],
+     "expected": [
+      11563,
+      10261,
+      1110,
+      2830
+     ],
+     "match": true
+    },
+    "2021-Q3 D": {
+     "got": 540,
+     "expected": 540,
+     "match": true
+    },
+    "2021-Q3 25%": {
+     "got": [
+      3751,
+      2449,
+      1110,
+      2830,
+      "2021-02-09"
+     ],
+     "expected": [
+      3751,
+      2449,
+      1110,
+      2830,
+      "2021-02-09"
+     ],
+     "match": true
+    },
+    "2021-Q3 50%": {
+     "got": [
+      6807,
+      5505,
+      1110,
+      2830,
+      "2020-09-27"
+     ],
+     "expected": [
+      6807,
+      5505,
+      1110,
+      2830,
+      null
+     ],
+     "match": true
+    },
+    "2021-Q3 75%": {
+     "got": [
+      10067,
+      8765,
+      1110,
+      2830,
+      "2020-05-15"
+     ],
+     "expected": [
+      10067,
+      8765,
+      1110,
+      2830,
+      null
+     ],
+     "match": true
+    }
+   },
+   "pmdata": {
+    "A-Jan": {
+     "got": [
+      472,
+      135,
+      245,
+      369
+     ],
+     "expected": [
+      472,
+      135,
+      245,
+      369
+     ],
+     "history_14_28_identical": true,
+     "match": true
+    },
+    "A-Feb": {
+     "got": [
+      839,
+      505,
+      261,
+      359
+     ],
+     "expected": [
+      839,
+      505,
+      261,
+      359
+     ],
+     "history_14_28_identical": true,
+     "match": true
+    },
+    "A-Mar": {
+     "got": [
+      1189,
+      850,
+      255,
+      267
+     ],
+     "expected": [
+      1189,
+      850,
+      255,
+      267
+     ],
+     "history_14_28_identical": true,
+     "match": true
+    },
+    "total-R1": {
+     "got": 1546,
+     "expected": 1546,
+     "match": true
+    }
+   }
+  },
+  "forecasts_verified": 78
+ },
+ "pmdata_copy": {
+  "zip_sha256": "1a97dda9c86c943a88d904c1767c75ca73b87eb0c27c3296fa36bfe07c464fe7",
+  "zip_bytes": 24864681,
+  "members_equal": 237
+ },
+ "prefit_tab": {
+  "returncode": 0,
+  "summary": "6 passed in 3.23s"
+ },
+ "counts": {
+  "passed": true
+ },
+ "features": {
+  "sm 2020-Q4 1.0": [
+   4672,
+   420
+  ],
+  "sm 2021-Q1 1.0": [
+   6759,
+   420
+  ],
+  "sm 2021-Q2 1.0": [
+   9150,
+   420
+  ],
+  "sm 2021-Q3 1.0": [
+   11563,
+   420
+  ],
+  "sm 2020-Q4 0.25": [
+   1766,
+   420
+  ],
+  "sm 2021-Q1 0.25": [
+   2031,
+   420
+  ],
+  "sm 2021-Q2 0.25": [
+   2697,
+   420
+  ],
+  "sm 2021-Q3 0.25": [
+   3751,
+   420
+  ],
+  "sm 2020-Q4 0.5": [
+   3213,
+   420
+  ],
+  "sm 2021-Q1 0.5": [
+   4327,
+   420
+  ],
+  "sm 2021-Q2 0.5": [
+   5622,
+   420
+  ],
+  "sm 2021-Q3 0.5": [
+   6807,
+   420
+  ],
+  "sm 2020-Q4 0.75": [
+   4324,
+   420
+  ],
+  "sm 2021-Q1 0.75": [
+   6148,
+   420
+  ],
+  "sm 2021-Q2 0.75": [
+   8080,
+   420
+  ],
+  "sm 2021-Q3 0.75": [
+   10067,
+   420
+  ],
+  "pm A-Jan 1.0": [
+   472,
+   420
+  ],
+  "pm A-Feb 1.0": [
+   839,
+   420
+  ],
+  "pm A-Mar 1.0": [
+   1189,
+   420
+  ]
+ },
+ "leakage": {
+  "SoccerMon 2020-Q4": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  },
+  "SoccerMon 2021-Q1": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  },
+  "SoccerMon 2021-Q2": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  },
+  "SoccerMon 2021-Q3": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  },
+  "PMData A-Jan": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  },
+  "PMData A-Feb": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  },
+  "PMData A-Mar": {
+   "targets": 200,
+   "unchanged": 200,
+   "control_changed": 200,
+   "batch_equal": 200,
+   "passed": true
+  }
+ },
+ "fit_counts": {
+  "en_fits": 784,
+  "lgb_trainings": 1995
+ },
+ "max_date": "2021-09-30",
+ "cutoff": "2021-10-01"
+}

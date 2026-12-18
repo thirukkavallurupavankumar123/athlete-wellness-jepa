@@ -1,0 +1,7 @@
+{
+ "repo_changed": [
+  "confirmation_prep/build_manifest.py"
+ ],
+ "outside_allowed": [],
+ "env_trees_identical": true
+}

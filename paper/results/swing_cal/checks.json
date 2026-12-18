@@ -1,0 +1,92 @@
+{
+ "gate": {
+  "protocol_commit": "76b80077ffa7435c0b498308acba1a2c2fd80571",
+  "protocol_sha256": "9959ea27c52bc38bf728ad29dd9645fdc201e05fe314cafd9a65b727f7368c2c",
+  "code_sha256": {
+   "paper/swing_cal/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/swing_cal/lib.py": "30cdb14c2d83dc031ad2c29922575a89f10cfcdb8f531bc20ce6a6e282a0e0c7",
+   "paper/swing_cal/run_swing_cal.py": "a729ac581fa3ba111b08d100a0521357de2af7199dc31ea6f759bb2c89ccdd6d",
+   "paper/swing_cal/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "paper/swing_cal/tests/conftest.py": "fffb19acf24e3a5dc92c3314056c7220461ad38d8aa7b1bf0775078a6c39a50d",
+   "paper/swing_cal/tests/test_swing_cal.py": "02a442ce4203768a2eee380813e81f34d74a2949508eefed3ffa53f719d1d37a"
+  },
+  "final_pin_files": 11
+ },
+ "prefit": {
+  "returncode": 0,
+  "summary": "10 passed in 0.29s"
+ },
+ "reproduction": {
+  "per_seed": {
+   "2020-Q4": {
+    "primary": [
+     0.4904200093461025,
+     0.48893962913969424,
+     0.48711043789869224
+    ],
+    "secondary": [
+     0.7374836573428031,
+     0.738516453796285,
+     0.7378619221376747
+    ],
+    "max_abs_diff_primary": 0.0,
+    "max_abs_diff_secondary": 0.0,
+    "passed": true
+   },
+   "2021-Q1": {
+    "primary": [
+     0.4591410255515571,
+     0.4706205444240572,
+     0.4583771829630835
+    ],
+    "secondary": [
+     0.7017109861960242,
+     0.7144540793158197,
+     0.7054586792254987
+    ],
+    "max_abs_diff_primary": 0.0,
+    "max_abs_diff_secondary": 0.0,
+    "passed": true
+   },
+   "2021-Q2": {
+    "primary": [
+     0.43712066078475953,
+     0.4537405061017488,
+     0.4461637704751869
+    ],
+    "secondary": [
+     0.6677712920980549,
+     0.6842099237782389,
+     0.675040724383477
+    ],
+    "max_abs_diff_primary": 0.0,
+    "max_abs_diff_secondary": 0.0,
+    "passed": true
+   },
+   "2021-Q3": {
+    "primary": [
+     0.4941736339669471,
+     0.49180832738260116,
+     0.48830799983310863
+    ],
+    "secondary": [
+     0.7621273011240479,
+     0.7625568794471487,
+     0.7580476063511562
+    ],
+    "max_abs_diff_primary": 0.0,
+    "max_abs_diff_secondary": 0.0,
+    "passed": true
+   }
+  },
+  "means": {
+   "primary": 0.4721603106556282,
+   "secondary": 0.7204366254330191
+  },
+  "means_match_final": true,
+  "check2_passed": true,
+  "passed": true
+ },
+ "max_date": "2021-09-30",
+ "cutoff": "2021-10-01"
+}

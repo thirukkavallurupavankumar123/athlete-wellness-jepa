@@ -1,0 +1,1229 @@
+{
+ "protocol_sha256": "6a3c1fa4e15843f834fbffdda5f49ce077515b9aff84e8f6ef41a67e8aa8d4c3",
+ "code_sha256": {
+  "v2/r0/run_r0.py": "2f644d8880a1215d117203d84f3f4975030aab4d9012118623e8956dc2337eba",
+  "v2/r0/adapter.py": "ea8a8c65871853e265d25d91c4448037e4af5aafac142afe33aded33c014ef9a",
+  "v2/data/__init__.py": "fef2668116f6d8b00432b269eb53b29957f68bc93694501e0671b5b303b0116d",
+  "v2/data/calendar.py": "f19d167500949ae7a8fdf181989f86726107a0f1147f6eda4641a104a27b4631",
+  "v2/data/folds.py": "2741ee1aa82a3a2ffa9389127692addb992f72beba6ffc9b5667f41561db9a3a",
+  "v2/data/normalize.py": "aef3da9f53d949bd40bc338f39f416e465e904d03726860c59ac030d129f3fa5",
+  "v2/data/windows.py": "a6e703a7336df0249906383f886bda2c9f25c0f11b0ea4360d3ad5a1ec717cd8",
+  "experiments/robustness_dev/run.py": "926d4245d8edb27a2dd721ca495d91fb29ba0e366b172e2024a0ef0155d4ccff",
+  "experiments/improve/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "experiments/improve/encoders.py": "8d5f33892727afc57bc2c663362c4b8e47244f08b3e7f23b0461e73aed606beb",
+  "experiments/improve/readouts.py": "66a958a088dd8fd34aa6a803a633019093c7b86057f8c65cf4eab5a491edda39",
+  "experiments/improve/report.py": "5c9572745ff94d7f25ba4241328929e67ebddaec28179caa9a11529cb4f133db",
+  "experiments/improve/run.py": "1154c70398fa0e9967651c15ab1fd90b7172cc5a27b851db41ca68aef873dff7"
+ },
+ "guard_denied": 0,
+ "tolerance": 0.001,
+ "quarters": {
+  "2020-Q4": {
+   "counts_all_arms": {
+    "train_windows": 4672,
+    "inner_fit": 3362,
+    "inner_slice": 1114,
+    "eval_windows": 1950,
+    "eval_athletes": 35,
+    "athletes_ge14": 31,
+    "windows_ge14": 1933,
+    "eval_targets": [
+     "2020-10-01",
+     "2020-12-31"
+    ]
+   },
+   "arms": {
+    "aux_0.3": {
+     "score": 0.5488001879683798,
+     "per_seed": [
+      0.5485491375593291,
+      0.5492573201209224,
+      0.548594106224888
+     ],
+     "per_variable": [
+      0.48803833078130726,
+      0.5810552077189972,
+      0.678801809231938,
+      0.5917766710323835,
+      0.40838193871477885,
+      0.6350619568110977,
+      0.4584854014881566
+     ],
+     "reference_score": 0.5488001879683785,
+     "reference_per_seed": [
+      0.5485491375593277,
+      0.5492573201209202,
+      0.5485941062248875
+     ],
+     "score_diffs": [
+      1.4432899320127035e-15,
+      2.220446049250313e-15,
+      5.551115123125783e-16,
+      1.3322676295501878e-15
+     ],
+     "max_abs_score_diff": 2.220446049250313e-15,
+     "max_abs_prediction_diff_raw_units": 1.2434497875801753e-13,
+     "selection": [
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 30,
+        "blend_weights": [
+         0.4,
+         0.3,
+         0.5,
+         0.6,
+         1.0,
+         1.0,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5340700268738302,
+       "ref_inner_score": 0.5340700268738302
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 30,
+        "blend_weights": [
+         0.7,
+         0.3,
+         0.3,
+         0.5,
+         1.0,
+         1.0,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5342297139947089,
+       "ref_inner_score": 0.5342297139947089
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 15,
+        "readout_stop_epoch": 30,
+        "blend_weights": [
+         0.3,
+         0.2,
+         0.7,
+         0.6,
+         1.0,
+         0.9,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5353762837559273,
+       "ref_inner_score": 0.5353762837559273
+      }
+     ]
+    },
+    "concat_blend": {
+     "score": 0.5528862726357636,
+     "per_seed": [
+      0.5529191951983513,
+      0.5560572594648331,
+      0.5496823632441065
+     ],
+     "per_variable": [
+      0.4862731106456086,
+      0.6041324381020236,
+      0.6748745310475961,
+      0.601648929573683,
+      0.40838193871477885,
+      0.6364075588784989,
+      0.4584854014881566
+     ],
+     "reference_score": 0.5528862726357636,
+     "reference_per_seed": [
+      0.5529191951983513,
+      0.5560572594648331,
+      0.5496823632441065
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "blend_weights": [
+         0.6,
+         0.2,
+         0.4,
+         0.6,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 33
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5334723845610136,
+       "ref_inner_score": 0.5334723845610136
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.7,
+         0.5,
+         0.5,
+         0.5,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 37
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5356871439585739,
+       "ref_inner_score": 0.5356871439585739
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.6,
+         0.4,
+         0.4,
+         0.4,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 56
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5312510363224675,
+       "ref_inner_score": 0.5312510363224675
+      }
+     ]
+    },
+    "r7": {
+     "score": 0.5608792553250269,
+     "per_seed": [
+      0.5608792553250269
+     ],
+     "per_variable": [
+      0.4972735112356254,
+      0.6310119880374188,
+      0.6995258925097245,
+      0.5950684964109852,
+      0.4083819387147788,
+      0.6364075588784989,
+      0.4584854014881566
+     ],
+     "reference_score": 0.5608792553250269,
+     "reference_per_seed": [
+      0.5608792553250269
+     ],
+     "score_diffs": [
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": null,
+     "selection": [
+      {}
+     ]
+    },
+    "concat": {
+     "score": 0.5809766573143925,
+     "per_seed": [
+      0.5831185724425384,
+      0.5893858898409351,
+      0.5704255096597043
+     ],
+     "per_variable": [
+      0.5263386055695976,
+      0.6142293520040872,
+      0.6768452732922937,
+      0.6398872455199796,
+      0.46751425207446884,
+      0.6358344946479774,
+      0.5061873780923442
+     ],
+     "reference_score": 0.5809766573143925,
+     "reference_per_seed": [
+      0.5831185724425384,
+      0.5893858898409351,
+      0.5704255096597043
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "best_epoch": 33
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5776511216473263,
+       "ref_inner_score": 0.5776511216473263
+      },
+      {
+       "fields": {
+        "best_epoch": 37
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5834775503173624,
+       "ref_inner_score": 0.5834775503173624
+      },
+      {
+       "fields": {
+        "best_epoch": 56
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5693403538297239,
+       "ref_inner_score": 0.5693403538297239
+      }
+     ]
+    }
+   }
+  },
+  "2021-Q1": {
+   "counts_all_arms": {
+    "train_windows": 6759,
+    "inner_fit": 5824,
+    "inner_slice": 759,
+    "eval_windows": 2556,
+    "eval_athletes": 41,
+    "athletes_ge14": 39,
+    "windows_ge14": 2545,
+    "eval_targets": [
+     "2021-01-01",
+     "2021-03-31"
+    ]
+   },
+   "arms": {
+    "aux_0.3": {
+     "score": 0.5358914583894817,
+     "per_seed": [
+      0.536285477598619,
+      0.5353370230849189,
+      0.5360518744849074
+     ],
+     "per_variable": [
+      0.4774250516611957,
+      0.5850116007914349,
+      0.663784651853366,
+      0.5818477138585871,
+      0.3948886215422518,
+      0.6132267721937251,
+      0.43505579682581214
+     ],
+     "reference_score": 0.5358914583894782,
+     "reference_per_seed": [
+      0.5362854775986146,
+      0.5353370230849173,
+      0.5360518744849027
+     ],
+     "score_diffs": [
+      4.440892098500626e-15,
+      1.6653345369377348e-15,
+      4.773959005888173e-15,
+      3.552713678800501e-15
+     ],
+     "max_abs_score_diff": 4.773959005888173e-15,
+     "max_abs_prediction_diff_raw_units": 1.8474111129762605e-13,
+     "selection": [
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 24,
+        "blend_weights": [
+         0.3,
+         0.2,
+         0.1,
+         0.3,
+         1.0,
+         0.1,
+         0.3
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5755135087964903,
+       "ref_inner_score": 0.5755135087964903
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 5,
+        "readout_stop_epoch": 41,
+        "blend_weights": [
+         0.4,
+         0.3,
+         0.2,
+         0.7,
+         1.0,
+         0.0,
+         0.2
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5782898372360259,
+       "ref_inner_score": 0.5782898372360259
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 11,
+        "blend_weights": [
+         0.5,
+         0.2,
+         0.0,
+         0.4,
+         1.0,
+         0.0,
+         0.4
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5767592405623505,
+       "ref_inner_score": 0.5767592405623505
+      }
+     ]
+    },
+    "concat_blend": {
+     "score": 0.5396948912241445,
+     "per_seed": [
+      0.5427144248376856,
+      0.5353941256102617,
+      0.540976123224486
+     ],
+     "per_variable": [
+      0.47358429977070343,
+      0.5950383763751464,
+      0.6718009091866838,
+      0.5791833172824691,
+      0.3948886215422518,
+      0.6411553176013817,
+      0.42221339681037495
+     ],
+     "reference_score": 0.5396948912241445,
+     "reference_per_seed": [
+      0.5427144248376856,
+      0.5353941256102617,
+      0.540976123224486
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "blend_weights": [
+         0.3,
+         0.2,
+         0.2,
+         1.0,
+         1.0,
+         0.0,
+         0.5
+        ],
+        "concat_best_epoch": 35
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5784894429513857,
+       "ref_inner_score": 0.5784894429513857
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.4,
+         0.4,
+         0.1,
+         0.5,
+         1.0,
+         0.0,
+         1.0
+        ],
+        "concat_best_epoch": 36
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5806972119322428,
+       "ref_inner_score": 0.5806972119322428
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.3,
+         0.4,
+         0.1,
+         0.4,
+         1.0,
+         0.0,
+         0.6
+        ],
+        "concat_best_epoch": 43
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5766352972057334,
+       "ref_inner_score": 0.5766352972057334
+      }
+     ]
+    },
+    "r7": {
+     "score": 0.5270092235375067,
+     "per_seed": [
+      0.5270092235375067
+     ],
+     "per_variable": [
+      0.49443968038023756,
+      0.5793166450185314,
+      0.6681282742376613,
+      0.573120609402048,
+      0.3948886215422518,
+      0.5708019608527245,
+      0.4083687733290923
+     ],
+     "reference_score": 0.5270092235375067,
+     "reference_per_seed": [
+      0.5270092235375067
+     ],
+     "score_diffs": [
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": null,
+     "selection": [
+      {}
+     ]
+    },
+    "concat": {
+     "score": 0.5575674377617713,
+     "per_seed": [
+      0.5586030589613811,
+      0.5532788301055918,
+      0.560820424218341
+     ],
+     "per_variable": [
+      0.48281841715896867,
+      0.6183641301210439,
+      0.67968707920935,
+      0.6020671181389251,
+      0.4197912433157369,
+      0.6411553176013817,
+      0.4590887587869923
+     ],
+     "reference_score": 0.5575674377617713,
+     "reference_per_seed": [
+      0.5586030589613811,
+      0.5532788301055918,
+      0.560820424218341
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "best_epoch": 35
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5962604541551958,
+       "ref_inner_score": 0.5962604541551958
+      },
+      {
+       "fields": {
+        "best_epoch": 36
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5987206653350249,
+       "ref_inner_score": 0.5987206653350249
+      },
+      {
+       "fields": {
+        "best_epoch": 43
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5900530212110627,
+       "ref_inner_score": 0.5900530212110627
+      }
+     ]
+    },
+    "control": {
+     "score": 0.5536664190854489,
+     "per_seed": [
+      0.5541838509301718,
+      0.5489857202010955,
+      0.5578296861250794
+     ],
+     "per_variable": [
+      0.5010935549604626,
+      0.5999520475514654,
+      0.6683253973698365,
+      0.6132200116958321,
+      0.41209204371881425,
+      0.6244350884640081,
+      0.45654678983772307
+     ],
+     "reference_score": 0.5536664190854412,
+     "reference_per_seed": [
+      0.5541838509301638,
+      0.5489857202010893,
+      0.5578296861250706
+     ],
+     "score_diffs": [
+      7.993605777301127e-15,
+      6.217248937900877e-15,
+      8.881784197001252e-15,
+      7.66053886991358e-15
+     ],
+     "max_abs_score_diff": 8.881784197001252e-15,
+     "max_abs_prediction_diff_raw_units": 1.8474111129762605e-13,
+     "selection": [
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 24,
+        "blend_weights": null
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5880911329608123,
+       "ref_inner_score": 0.5880911329608123
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 20,
+        "readout_stop_epoch": 11,
+        "blend_weights": null
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5880468305147419,
+       "ref_inner_score": 0.5880468305147419
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 14,
+        "blend_weights": null
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5874644144403309,
+       "ref_inner_score": 0.5874644144403309
+      }
+     ]
+    }
+   }
+  },
+  "2021-Q2": {
+   "counts_all_arms": {
+    "train_windows": 9150,
+    "inner_fit": 7657,
+    "inner_slice": 1278,
+    "eval_windows": 2397,
+    "eval_athletes": 42,
+    "athletes_ge14": 39,
+    "windows_ge14": 2372,
+    "eval_targets": [
+     "2021-04-01",
+     "2021-06-30"
+    ]
+   },
+   "arms": {
+    "aux_0.3": {
+     "score": 0.5004113883991151,
+     "per_seed": [
+      0.5013728056136006,
+      0.4977350381608692,
+      0.5021263214228755
+     ],
+     "per_variable": [
+      0.4842059597523734,
+      0.6054731274098607,
+      0.5497629322103923,
+      0.5323087711247187,
+      0.33683099206128236,
+      0.5808001228601825,
+      0.413497813374996
+     ],
+     "reference_score": 0.5004113883991174,
+     "reference_per_seed": [
+      0.5013728056136023,
+      0.4977350381608711,
+      0.5021263214228788
+     ],
+     "score_diffs": [
+      -1.6653345369377348e-15,
+      -1.887379141862766e-15,
+      -3.3306690738754696e-15,
+      -2.220446049250313e-15
+     ],
+     "max_abs_score_diff": 3.3306690738754696e-15,
+     "max_abs_prediction_diff_raw_units": 4.085620730620576e-14,
+     "selection": [
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 6,
+        "blend_weights": [
+         0.4,
+         1.0,
+         0.3,
+         0.7,
+         1.0,
+         1.0,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.498397337370569,
+       "ref_inner_score": 0.498397337370569
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 10,
+        "readout_stop_epoch": 25,
+        "blend_weights": [
+         0.5,
+         0.6,
+         0.4,
+         0.6,
+         1.0,
+         0.8,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.49880297745832186,
+       "ref_inner_score": 0.49880297745832186
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 5,
+        "readout_stop_epoch": 11,
+        "blend_weights": [
+         0.4,
+         0.6,
+         0.5,
+         0.4,
+         1.0,
+         1.0,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.4993898698142962,
+       "ref_inner_score": 0.4993898698142962
+      }
+     ]
+    },
+    "concat_blend": {
+     "score": 0.5018791681571805,
+     "per_seed": [
+      0.5006262118119088,
+      0.5002480815336912,
+      0.5047632111259418
+     ],
+     "per_variable": [
+      0.4814837472984321,
+      0.6122261206900644,
+      0.5490565064953357,
+      0.5374553066197375,
+      0.33683099206128236,
+      0.582603690560416,
+      0.413497813374996
+     ],
+     "reference_score": 0.5018791681571805,
+     "reference_per_seed": [
+      0.5006262118119088,
+      0.5002480815336912,
+      0.5047632111259418
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "blend_weights": [
+         0.5,
+         1.0,
+         0.5,
+         0.7,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 43
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.49926265509825074,
+       "ref_inner_score": 0.49926265509825074
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.5,
+         1.0,
+         0.5,
+         0.5,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 58
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.499211373214214,
+       "ref_inner_score": 0.499211373214214
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.5,
+         1.0,
+         0.5,
+         0.5,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 49
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.49950654356544766,
+       "ref_inner_score": 0.49950654356544766
+      }
+     ]
+    },
+    "r7": {
+     "score": 0.5031712041818411,
+     "per_seed": [
+      0.5031712041818411
+     ],
+     "per_variable": [
+      0.49755192624442185,
+      0.6122261206900644,
+      0.5556454692816908,
+      0.5238424170600159,
+      0.33683099206128236,
+      0.582603690560416,
+      0.413497813374996
+     ],
+     "reference_score": 0.5031712041818411,
+     "reference_per_seed": [
+      0.5031712041818411
+     ],
+     "score_diffs": [
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": null,
+     "selection": [
+      {}
+     ]
+    },
+    "concat": {
+     "score": 0.5303261972420992,
+     "per_seed": [
+      0.5286540915991865,
+      0.5250474059634964,
+      0.5372770941636146
+     ],
+     "per_variable": [
+      0.49728201256728627,
+      0.6083023806629884,
+      0.5635962847530945,
+      0.5640175914398697,
+      0.41760355836571383,
+      0.6022745110376367,
+      0.4592070418681047
+     ],
+     "reference_score": 0.5303261972420992,
+     "reference_per_seed": [
+      0.5286540915991865,
+      0.5250474059634964,
+      0.5372770941636146
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "best_epoch": 43
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5300983399357466,
+       "ref_inner_score": 0.5300983399357466
+      },
+      {
+       "fields": {
+        "best_epoch": 58
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5338499897941322,
+       "ref_inner_score": 0.5338499897941322
+      },
+      {
+       "fields": {
+        "best_epoch": 49
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5290532822189805,
+       "ref_inner_score": 0.5290532822189805
+      }
+     ]
+    }
+   }
+  },
+  "2021-Q3": {
+   "counts_all_arms": {
+    "train_windows": 11563,
+    "inner_fit": 10261,
+    "inner_slice": 1110,
+    "eval_windows": 2830,
+    "eval_athletes": 47,
+    "athletes_ge14": 44,
+    "windows_ge14": 2802,
+    "eval_targets": [
+     "2021-07-01",
+     "2021-09-30"
+    ]
+   },
+   "arms": {
+    "aux_0.3": {
+     "score": 0.5588434647626593,
+     "per_seed": [
+      0.5599323502563734,
+      0.5602724838809872,
+      0.5563255601506171
+     ],
+     "per_variable": [
+      0.553052917079207,
+      0.6156332365209233,
+      0.7517882228739708,
+      0.6781248339709672,
+      0.31380257143579077,
+      0.5879035824219989,
+      0.41159888903575653
+     ],
+     "reference_score": 0.558843464762657,
+     "reference_per_seed": [
+      0.5599323502563702,
+      0.5602724838809842,
+      0.5563255601506165
+     ],
+     "score_diffs": [
+      3.219646771412954e-15,
+      2.9976021664879227e-15,
+      5.551115123125783e-16,
+      2.3314683517128287e-15
+     ],
+     "max_abs_score_diff": 3.219646771412954e-15,
+     "max_abs_prediction_diff_raw_units": 1.8474111129762605e-13,
+     "selection": [
+      {
+       "fields": {
+        "encoder_best_epoch": 5,
+        "readout_stop_epoch": 22,
+        "blend_weights": [
+         0.3,
+         0.1,
+         0.4,
+         1.0,
+         1.0,
+         0.5,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.4919494219313569,
+       "ref_inner_score": 0.4919494219313569
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 5,
+        "readout_stop_epoch": 32,
+        "blend_weights": [
+         0.3,
+         0.0,
+         0.4,
+         1.0,
+         1.0,
+         0.4,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.49209081205681454,
+       "ref_inner_score": 0.49209081205681454
+      },
+      {
+       "fields": {
+        "encoder_best_epoch": 5,
+        "readout_stop_epoch": 22,
+        "blend_weights": [
+         0.3,
+         0.0,
+         0.2,
+         1.0,
+         1.0,
+         0.6,
+         1.0
+        ]
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.49202917935141394,
+       "ref_inner_score": 0.49202917935141394
+      }
+     ]
+    },
+    "concat_blend": {
+     "score": 0.5613479234916937,
+     "per_seed": [
+      0.5573756712671772,
+      0.5621074903971834,
+      0.5645606088107202
+     ],
+     "per_variable": [
+      0.5474542720296219,
+      0.6298063549188893,
+      0.7563364485046141,
+      0.6781248339709672,
+      0.31380257143579077,
+      0.5923120945462155,
+      0.41159888903575653
+     ],
+     "reference_score": 0.5613479234916937,
+     "reference_per_seed": [
+      0.5573756712671772,
+      0.5621074903971834,
+      0.5645606088107202
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "blend_weights": [
+         0.2,
+         0.2,
+         0.4,
+         1.0,
+         1.0,
+         0.8,
+         1.0
+        ],
+        "concat_best_epoch": 27
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.4924546672017742,
+       "ref_inner_score": 0.4924546672017742
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.2,
+         0.3,
+         0.5,
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 37
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.4947998992566975,
+       "ref_inner_score": 0.4947998992566975
+      },
+      {
+       "fields": {
+        "blend_weights": [
+         0.2,
+         0.2,
+         0.6,
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "concat_best_epoch": 32
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.4942538573015541,
+       "ref_inner_score": 0.4942538573015541
+      }
+     ]
+    },
+    "r7": {
+     "score": 0.5718773807106314,
+     "per_seed": [
+      0.5718773807106314
+     ],
+     "per_variable": [
+      0.5647134643334671,
+      0.6528334033264466,
+      0.7883675119702285,
+      0.6781248339709672,
+      0.31380257143579077,
+      0.5937009909017628,
+      0.4115988890357566
+     ],
+     "reference_score": 0.5718773807106314,
+     "reference_per_seed": [
+      0.5718773807106314
+     ],
+     "score_diffs": [
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": null,
+     "selection": [
+      {}
+     ]
+    },
+    "concat": {
+     "score": 0.5735559117006482,
+     "per_seed": [
+      0.5672766770258567,
+      0.5746189704105875,
+      0.5787720876655004
+     ],
+     "per_variable": [
+      0.5522453182587532,
+      0.6362566568552973,
+      0.7439865802576265,
+      0.6603304492305794,
+      0.37279396912198504,
+      0.6074957776075061,
+      0.4417826305727901
+     ],
+     "reference_score": 0.5735559117006482,
+     "reference_per_seed": [
+      0.5672766770258567,
+      0.5746189704105875,
+      0.5787720876655004
+     ],
+     "score_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_abs_score_diff": 0.0,
+     "max_abs_prediction_diff_raw_units": 0.0,
+     "selection": [
+      {
+       "fields": {
+        "best_epoch": 27
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5147295993924689,
+       "ref_inner_score": 0.5147295993924689
+      },
+      {
+       "fields": {
+        "best_epoch": 37
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5200996760814137,
+       "ref_inner_score": 0.5200996760814137
+      },
+      {
+       "fields": {
+        "best_epoch": 32
+       },
+       "identical_to_reference": true,
+       "inner_score": 0.5199682544650478,
+       "ref_inner_score": 0.5199682544650478
+      }
+     ]
+    }
+   }
+  }
+ },
+ "max_abs_diff": {
+  "2020-Q4/aux_0.3": 2.220446049250313e-15,
+  "2020-Q4/concat_blend": 0.0,
+  "2020-Q4/r7": 0.0,
+  "2020-Q4/concat": 0.0,
+  "2021-Q1/aux_0.3": 4.773959005888173e-15,
+  "2021-Q1/concat_blend": 0.0,
+  "2021-Q1/r7": 0.0,
+  "2021-Q1/concat": 0.0,
+  "2021-Q1/control": 8.881784197001252e-15,
+  "2021-Q2/aux_0.3": 3.3306690738754696e-15,
+  "2021-Q2/concat_blend": 0.0,
+  "2021-Q2/r7": 0.0,
+  "2021-Q2/concat": 0.0,
+  "2021-Q3/aux_0.3": 3.219646771412954e-15,
+  "2021-Q3/concat_blend": 0.0,
+  "2021-Q3/r7": 0.0,
+  "2021-Q3/concat": 0.0
+ },
+ "stop": false,
+ "mean_over_quarters": {
+  "aux_0.3": {
+   "score": 0.535986624879909,
+   "per_seed": [
+    0.5365349427569805,
+    0.5356504663119244,
+    0.535774465570822
+   ]
+  },
+  "concat_blend": {
+   "score": 0.5389520638771956,
+   "per_seed": [
+    0.5384088757787808,
+    0.5384517392514923,
+    0.5399955766013136
+   ]
+  },
+  "r7": {
+   "score": 0.5407342659387515,
+   "per_seed": [
+    0.5407342659387515
+   ]
+  },
+  "concat": {
+   "score": 0.5606065510047278,
+   "per_seed": [
+    0.5594131000072406,
+    0.5605827740801527,
+    0.5618237789267901
+   ]
+  }
+ }
+}
