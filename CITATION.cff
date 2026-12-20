@@ -29,6 +29,14 @@ authors:
     given-names: Ganesh
     orcid: "https://orcid.org/0009-0007-4658-9948"
     affiliation: "Geethanjali College of Engineering and Technology"
+  - family-names: Gosula
+    given-names: Abishai
+    orcid: "https://orcid.org/0009-0006-6010-8453"
+    affiliation: "Elsheph Systems India Private Limited"
+  - family-names: Cheerla
+    given-names: Shruthi
+    orcid: "https://orcid.org/0009-0003-6792-0477"
+    affiliation: "Geethanjali College of Engineering and Technology"
 keywords:
   - athlete wellness forecasting
   - joint-embedding predictive architecture
